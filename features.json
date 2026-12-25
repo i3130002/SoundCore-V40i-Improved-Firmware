@@ -30,6 +30,28 @@
       "verification": "Bit-exact cfg_tool.bin record checksum verified against stock V0.30 & V0.22."
     },
     {
+      "id": "silent-active-prompts",
+      "name": "Mute Headphone Chimes During Calls & Media",
+      "status": "nightly",
+      "category": "audio-focus",
+      "type": "c_patch",
+      "patch_dir": "patches/silent_active_prompts",
+      "default": false,
+      "summary": "Silently suppresses connect/disconnect/pairing/status earbud chimes whenever a call (HFP/SCO) or active media stream (A2DP + live AVRCP status) is playing so prompts never mute your voice or interrupt playback. Incoming call rings and FindMe still play normally; pausing re-enables chimes immediately.",
+      "verification": "Live-tested on V40i V0.30 (nightly): suppresses connect chimes during active playback/calls, re-enables immediately on pause via live AVRCP status check (dev[14] >> 4), zero crashes or OTA issues."
+    },
+    {
+      "id": "smart-avrcp-multipoint",
+      "name": "Smart AVRCP Multipoint + Hard Call Shield",
+      "status": "nightly",
+      "category": "connectivity",
+      "type": "c_patch",
+      "patch_dir": "patches/smart_avrcp_multipoint",
+      "default": false,
+      "summary": "Hard-blocks A2DP preemption during active HFP calls, ignores short notifications/non-AVRCP pings on the other device without interrupting playback, switches cleanly (~300ms debounce) when the other device reports live AVRCP PLAYING status (symmetric laptop <-> phone), and disables stock 7s auto-resume so pausing your active device never starts the old device playing again.",
+      "verification": "Live-tested on V40i V0.30 (nightly): blocks notifications and protects active calls while switching cleanly between media players. Known quirk: social apps like Instagram Stories/Reels declare a real OS MediaSession (AVRCP PLAYING), so unmuted Stories can still trigger a switch."
+    },
+    {
       "id": "sbc-bitpool-53",
       "name": "SBC Max Bitpool Unlock (38 -> 53)",
       "status": "researched",
@@ -48,16 +70,6 @@
       "default": false,
       "summary": "Reduces A2DP jitter buffer latency (stock 150-260 ms SBC / 100-250 ms AAC) and improves pause/resume responsiveness.",
       "research_notes": "Built-in Game Mode (FUN_0600b9e8, DAT_001472e5=1) disables baseband pacing (0x0603ef4a), disables sniff (FUN_06004f1a(0)), and drains jitter buffer (FUN_060110e0)."
-    },
-    {
-      "id": "multipoint-seamless-audio",
-      "name": "Improved Multipoint & Notification Handling",
-      "status": "planned",
-      "category": "connectivity",
-      "type": "planned",
-      "default": false,
-      "summary": "Prevent brief phone/laptop notifications from interrupting active video/calls while allowing intentional media playback on either device to seamlessly take over.",
-      "research_notes": "Multipoint / Soundcore group 0x0b dispatcher mapped in FUN_060238c8. Needs A2DP preemption timer / focus state machine reverse engineering."
     },
     {
       "id": "fast-hfp-mic-switch",

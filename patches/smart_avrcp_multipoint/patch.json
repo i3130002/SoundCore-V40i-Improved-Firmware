@@ -1,0 +1,28 @@
+{
+  "id": "smart-avrcp-multipoint",
+  "target_version": "00.30",
+  "sources_c": ["smart_avrcp.c"],
+  "sources_asm": ["trampolines.S"],
+  "cflags": ["-Os", "-ffreestanding", "-fno-builtin", "-fno-stack-protector"],
+  "hooks": [
+    {
+      "section": ".hook_smart_avrcp",
+      "va": "0x060116a2",
+      "size": 14,
+      "description": "1t2 energy detector: Hard Call Shield + Pure Smart AVRCP playback-status preemption gate"
+    },
+    {
+      "section": ".hook_no_auto_resume",
+      "va": "0x0601709e",
+      "size": 2,
+      "description": "Disable stock 7s multipoint auto-resume (AVRCP PLAY to previously paused device)"
+    },
+    {
+      "section": ".hook_no_silence_escape",
+      "va": "0x0601175e",
+      "size": 4,
+      "description": "Close 34-silent-frame (~0.7s) escape hatch in 0x060115ba that bypassed Smart AVRCP on notification tails"
+    }
+  ],
+  "pc_limit_hi": "0x060cb000"
+}

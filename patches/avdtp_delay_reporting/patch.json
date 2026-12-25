@@ -5,6 +5,9 @@
   "sources_asm": ["trampolines.S"],
   "linker_script": "link.ld",
   "cflags": ["-Os", "-ffreestanding", "-fno-builtin", "-fno-stack-protector"],
+  "provides": {
+    "fun_06034948": "0x06034948"
+  },
   "hooks": [
     {
       "section": ".hook1",

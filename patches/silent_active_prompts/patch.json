@@ -1,0 +1,16 @@
+{
+  "id": "silent-active-prompts",
+  "target_version": "00.30",
+  "sources_c": ["silent_prompts.c"],
+  "sources_asm": ["trampolines.S"],
+  "cflags": ["-Os", "-ffreestanding", "-fno-builtin", "-fno-stack-protector"],
+  "hooks": [
+    {
+      "section": ".hook_silent_prompts",
+      "va": "0x06015f4e",
+      "size": 16,
+      "description": "tws_play_tone_list_sync: mute connect/disconnect/status prompts while call or A2DP is active"
+    }
+  ],
+  "pc_limit_hi": "0x060cb000"
+}

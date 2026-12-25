@@ -3,7 +3,8 @@
 Machine-readable source of truth: [`features.json`](features.json).
 
 Status legend:
-- **Verified** — Compiled with official JieLi toolchain, offline-audited, and live-tested on Anker Soundcore V40i (`A3878`, `V0.30`). Available in `tools/build.py` and GitHub Actions.
+- **Verified (Stable)** — Compiled with official JieLi toolchain, offline-audited, and live-tested on Anker Soundcore V40i (`A3878`, `V0.30`). Included in the `stable` release.
+- **Nightly** — Live-tested on V40i hardware and working well, while still under active refinement / edge-case tuning. Selectable in `tools/build.py` and GitHub Actions.
 - **Researched** — Relevant V0.30 functions/flags located in `app.bin`; needs C/config patch implementation, offline xref audit, and live hardware validation.
 - **Planned** — Desired improvement tracked for future reverse-engineering.
 
@@ -28,14 +29,38 @@ Status legend:
 
 ---
 
+## Nightly (Live-Tested, Active Refinement)
+
+### 3. `silent-active-prompts` — Mute Headphone Chimes During Calls & Media
+- **Status**: **Nightly** (live-tested on V40i V0.30)
+- **What it fixes**: Stock V0.30 plays earbud status chimes (`bt_conn.*`, `bt_dconn.*`, `pairing.*`, etc.) over active calls and videos, briefly ducking/muting your call or interrupting media.
+- **Implementation**: [`patches/silent_active_prompts/`](patches/silent_active_prompts/)
+  - Hooks `tws_play_tone_list_sync` (`0x06015f4e..0x06015f5d`, 16 bytes) via a `goto r0` dispatch trampoline.
+  - Checks `APP_VAR[636]` (`esco_player_runing`, HFP call active) and `APP_VAR[632]` (`a2dp_player`) combined with the active device's live AVRCP status (`dev[14] >> 4` via `0x060114b6`), so pausing playback immediately re-enables chimes without waiting for Chrome/PipeWire's 15–20 s `AVDTP_SUSPEND` timeout.
+  - Always allows incoming call ringtones (`tone_type == 96`) and `tone_en/FindMe.*`.
+  - Cleanly exits via `0x060160ba` so caller timers/callbacks still clean up properly.
+
+### 4. `smart-avrcp-multipoint` — Smart AVRCP Multipoint + Hard Call Shield
+- **Status**: **Nightly** (live-tested on V40i V0.30)
+- **What it fixes**: In stock V0.30 multipoint (`1t2`), any brief notification chime from the inactive device can trigger the raw A2DP energy detector (`0x060115ba`) and pause/hijack your active video or interrupt a call.
+- **Implementation**: [`patches/smart_avrcp_multipoint/`](patches/smart_avrcp_multipoint/)
+  - Hooks the shared SBC/AAC convergence point in the `1t2` energy detector (`0x060116a2..0x060116af`, 14 bytes).
+  - **Hard Call Shield**: While `APP_VAR[636] != 0` (active HFP/SCO call), resets the preemption counter and drains incoming A2DP from the other device so nothing can interrupt a call.
+  - **Pure Smart AVRCP**: Queries the interrupting device's live AVRCP playback state (`dev[14] >> 4`, populated by stock `0x06030ac0` on `EVENT_PLAYBACK_STATUS_CHANGED`). Only allows switching when `AVRCP == PLAYING (1)` with a fast ~300 ms (15-frame) debounce — symmetric across laptop ↔ phone.
+  - **No Auto-Resume (`0x0601709e` → `rts`)**: Disables stock V0.30's 7-second interrupted-device auto-resume timer (`0x0601709e` → `0x0602f460` → `AVRCP PLAY`), while keeping `AVRCP PAUSE` (`0x06017018`) intact on switch. Stopping/pausing your active device to take a break will never cause the previously paused device to start playing on its own (phone call resume is untouched).
+  - **No Silence-Tail Escape (`0x0601175e` → `nop; nop`)**: Closes a stock 34-silent-frame (~0.7 s) fallback in `0x060115ba` that otherwise bypassed the Smart AVRCP gate after a notification's trailing silence and released Device B (even sending `cmd 66` when `energy_cnt == 0`).
+- **Known limitation / quirk**: Social apps such as Instagram Stories/Reels register a genuine OS MediaSession (`AVRCP PLAYING`) when unmuted, and V0.30's AVRCP controller does not implement AVRCP Browsing (app name metadata), so unmuted Stories can still trigger a switch. Muting Instagram Stories on the phone (or using OS per-app audio routing) avoids this.
+
+---
+
 ## Researched (Next Candidates)
 
-### 3. `sbc-bitpool-53` — SBC Max Bitpool Unlock (`38 → 53`)
+### 5. `sbc-bitpool-53` — SBC Max Bitpool Unlock (`38 → 53`)
 - **Status**: **Researched**
 - **Findings**: Stock SBC capability advertises max bitpool `0x26` (`38`), limiting SBC/SBC-XQ bitrate. At `0x0603626c`, a 1-byte flag `DAT_00146bc0` selects between `38` and `53` (`0x35`).
 - **Next steps**: Audit all readers/writers of `DAT_00146bc0` and `0x0603626c`, verify TWS relay bandwidth stability at bitpool 53, build and test.
 
-### 4. `low-latency-tuning` — Low-Latency / Jitter Buffer Tuning
+### 6. `low-latency-tuning` — Low-Latency / Jitter Buffer Tuning
 - **Status**: **Researched**
 - **Findings**: Built-in Game Mode (`FUN_0600b9e8`, `DAT_001472e5 = 1`) disables baseband pacing (`0x0603ef4a`), disables sniff (`FUN_06004f1a(0)`), and drains the A2DP jitter buffer (`FUN_060110e0`, stock normal 150–260 ms SBC / 100–250 ms AAC).
 - **Next steps**: Measure real audio latency in normal vs game mode, check if Delay Reporting should dynamically report a lower delay when Game Mode is active.
@@ -46,7 +71,6 @@ Status legend:
 
 | Feature ID | Goal | Current Notes |
 |---|---|---|
-| `multipoint-seamless-audio` | Ignore brief notifications from the inactive device during active media/calls, while seamlessly switching when intentional playback starts on either device (no fixed primary device). | Soundcore multipoint group `0x0b` mapped in `FUN_060238c8`; needs A2DP preemption timer / focus state-machine analysis. |
 | `fast-hfp-mic-switch` | Reduce the ~5-second lag when opening the microphone on a computer (A2DP → HFP/mSBC switch). | Investigate SCO link setup, sniff exit timing, and A2DP suspend handshake. |
 | `touch-power-on` | Allow powering earbuds back on by touch after auto-off without placing them back in the case. | Inspect `p11_code.bin` wake sources and soft-off vs power-down mode. |
 | `idle-battery-optimization` | Lower battery drain when connected and idle. | Inspect `cfg_tool.bin` record `0x20`, sniff intervals, and idle clock scaling. |

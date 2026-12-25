@@ -4,9 +4,17 @@ on:
   workflow_dispatch:
     inputs:
       avdtp_delay_reporting:
-        description: "Enable AVDTP 1.3 Delay Reporting (250ms SBC / 340ms AAC auto lip-sync)"
+        description: "[Stable] Enable AVDTP 1.3 Delay Reporting (250ms SBC / 340ms AAC auto lip-sync)"
         type: boolean
         default: true
+      silent_active_prompts:
+        description: "[Nightly] Mute earbud connect/status chimes during active calls & media playback"
+        type: boolean
+        default: false
+      smart_avrcp_multipoint:
+        description: "[Nightly] Smart AVRCP Multipoint + Hard Call Shield (ignore notifications, switch on AVRCP PLAYING)"
+        type: boolean
+        default: false
       bt_name:
         description: "Optional custom Bluetooth name (leave empty to keep 'soundcore V40i', max 31 chars)"
         type: string
@@ -51,17 +59,26 @@ jobs:
           if [[ "${{ github.event_name }}" != "workflow_dispatch" || "${{ inputs.avdtp_delay_reporting }}" == "true" ]]; then
             FEATURES="$FEATURES avdtp-delay-reporting"
           fi
+          if [[ "${{ github.event_name }}" == "workflow_dispatch" && "${{ inputs.silent_active_prompts }}" == "true" ]]; then
+            FEATURES="$FEATURES silent-active-prompts"
+          fi
+          if [[ "${{ github.event_name }}" == "workflow_dispatch" && "${{ inputs.smart_avrcp_multipoint }}" == "true" ]]; then
+            FEATURES="$FEATURES smart-avrcp-multipoint"
+          fi
           BT_ARGS=()
           if [[ -n "${{ inputs.bt_name }}" ]]; then
             BT_ARGS=(--bt-name "${{ inputs.bt_name }}")
           fi
           python3 tools/build.py --features $FEATURES "${BT_ARGS[@]}" --out build/A3878_V0.30_custom.ufw --disasm
 
-      - name: Verify reproducible release match (default build)
+      - name: Verify reproducible stable & nightly release matches
         if: github.event_name != 'workflow_dispatch'
         run: |
           cmp build/A3878_V0.30_custom.ufw firmware/releases/A3878_V0.30_avdtp-delay-reporting.ufw
-          echo "100% bit-exact match with firmware/releases/A3878_V0.30_avdtp-delay-reporting.ufw!"
+          echo "100% bit-exact match with stable release!"
+          python3 tools/build.py --nightly --out build/A3878_V0.30_nightly_check.ufw
+          cmp build/A3878_V0.30_nightly_check.ufw firmware/releases/A3878_V0.30_nightly_avdtp_silent-prompts_smart-avrcp.ufw
+          echo "100% bit-exact match with nightly release!"
 
       - name: Upload built firmware artifact
         uses: actions/upload-artifact@v4

@@ -10,11 +10,13 @@ Open reverse-engineering toolkit, C-compiled firmware patches, modular feature b
 
 ## What's Working Today
 
-| Feature | Status | Description |
+| Feature | Channel / Status | Description |
 |---|---|---|
-| **AVDTP 1.3 Delay Reporting (Auto Lip-Sync)** | **Verified (Live-Tested)** | Advertises `DelayReporting` (`0x08 0x00`) on `GET_ALL_CAPABILITIES` and sends live `AVDTP_DELAY_REPORT` (**250.0 ms SBC** / **340.0 ms AAC**) right after `SET_CONFIGURATION`, so laptops and phones automatically lip-sync video with audio. |
-| **Custom Bluetooth Advertising Name** | **Verified** | Customize the device's Bluetooth name (up to 31 bytes) in `cfg_tool.bin` with automatic CRC-8 and outer CRC-16 updates. |
-| **SBC Bitpool 53, Low-Latency, Multipoint, HFP Mic, Battery…** | **Researched / Planned** | Tracked in [FEATURES.md](FEATURES.md) & [features.json](features.json). |
+| **AVDTP 1.3 Delay Reporting (Auto Lip-Sync)** | **Stable (Verified)** | Advertises `DelayReporting` (`0x08 0x00`) on `GET_ALL_CAPABILITIES` and sends live `AVDTP_DELAY_REPORT` (**250.0 ms SBC** / **340.0 ms AAC**) right after `SET_CONFIGURATION`, so laptops and phones automatically lip-sync video with audio. |
+| **Custom Bluetooth Advertising Name** | **Stable (Verified)** | Customize the device's Bluetooth name (up to 31 bytes) in `cfg_tool.bin` with automatic CRC-8 and outer CRC-16 updates. |
+| **Mute Chimes During Calls & Media** | **Nightly (Live-Tested)** | Suppresses connect/disconnect/status chimes while a call or active media is playing; pausing re-enables chimes immediately via live AVRCP status. Incoming calls and `FindMe` still play. |
+| **Smart AVRCP Multipoint + Hard Call Shield** | **Nightly (Live-Tested)** | Hard-protects active calls from A2DP preemption, ignores brief notification pings on the other device, and switches smoothly (~300 ms) only when the other device reports live `AVRCP PLAYING`. |
+| **SBC Bitpool 53, Low-Latency, HFP Mic, Battery…** | **Researched / Planned** | Tracked in [FEATURES.md](FEATURES.md) & [features.json](features.json). |
 
 All custom builds **keep the firmware version at `00.30`** so you can always re-flash stock `V0.30` or another custom build cleanly over OTA.
 
@@ -23,13 +25,14 @@ All custom builds **keep the firmware version at `00.30`** so you can always re-
 ## Quick Start: Pick Features, Download, and Flash
 
 ### Option A — Download Ready-to-Flash Firmware (Fastest)
-Grab the pre-built, live-verified image directly from this repo:
-- **AVDTP 1.3 Delay Reporting (Lip-Sync)**: [`firmware/releases/A3878_V0.30_avdtp-delay-reporting.ufw`](firmware/releases/A3878_V0.30_avdtp-delay-reporting.ufw)
+Grab a pre-built, live-tested image directly from this repo:
+- **Stable — AVDTP 1.3 Delay Reporting (Lip-Sync)**: [`firmware/releases/A3878_V0.30_avdtp-delay-reporting.ufw`](firmware/releases/A3878_V0.30_avdtp-delay-reporting.ufw) (tagged `stable` / `v0.30-avdtp-stable`)
+- **Nightly — AVDTP + Silent Active Prompts + Smart AVRCP Multipoint**: [`firmware/releases/A3878_V0.30_nightly_avdtp_silent-prompts_smart-avrcp.ufw`](firmware/releases/A3878_V0.30_nightly_avdtp_silent-prompts_smart-avrcp.ufw) (tagged `nightly`)
 - **Original Stock V0.30 (Recovery)**: [`firmware/stock/A3878_Soundcore-v40i_release_V0.30_20250425.ufw`](firmware/stock/A3878_Soundcore-v40i_release_V0.30_20250425.ufw)
 
 ### Option B — Choose Features on GitHub (No Local Compiler Needed)
 1. Go to the **Actions** tab → **Build Custom V40i Firmware** → **Run workflow**.
-2. Check the features you want (e.g., AVDTP Delay Reporting, optional custom Bluetooth name) and click **Run workflow**.
+2. Check any combination of Stable and Nightly features you want (plus optional custom Bluetooth name) and click **Run workflow**.
 3. Download the `soundcore-v40i-custom-firmware` artifact (`.ufw`), already compiled with JieLi's official `pi32v2` toolchain and verified by the automated offline auditor.
 
 ### Option C — Interactive Local Builder (Linux)
@@ -41,7 +44,8 @@ Grab the pre-built, live-verified image directly from this repo:
 python3 tools/build.py --list
 python3 tools/build.py --interactive
 # Or non-interactive:
-python3 tools/build.py --features avdtp-delay-reporting --out build/my_v40i.ufw
+python3 tools/build.py --all-verified --out build/my_v40i_stable.ufw
+python3 tools/build.py --nightly --out build/my_v40i_nightly.ufw
 ```
 
 ### Flashing Over Bluetooth (Linux, Python 3 stdlib only — no extra pip packages!)
@@ -78,7 +82,9 @@ See [docs/FLASHING_GUIDE.md](docs/FLASHING_GUIDE.md) for detailed instructions, 
 │   ├── stock/                             # Original Anker V0.30 & V0.22 .ufw images + SHA256SUMS
 │   └── releases/                          # Pre-built, live-verified custom .ufw images + SHA256SUMS
 ├── patches/
-│   └── avdtp_delay_reporting/             # Clean C + PI32v2 ASM source, linker script, patch.json
+│   ├── avdtp_delay_reporting/             # [Stable] AVDTP 1.3 Delay Reporting (C + PI32v2 ASM)
+│   ├── silent_active_prompts/             # [Nightly] Mute status chimes during active calls & media
+│   └── smart_avrcp_multipoint/            # [Nightly] Hard Call Shield + Pure Smart AVRCP multipoint
 ├── tools/
 │   ├── build.py                           # Modular feature selector, compiler & offline auditor
 │   ├── ufw_tool.py                        # Bit-exact AC701N .ufw v4 unpacker & repacker

@@ -1,1 +1,2 @@
 41949e1e22575e4e03d4d1e9f85107658f77a021b446a3ddccdfeb5cfececaef  A3878_V0.30_avdtp-delay-reporting.ufw
+fe8eb40d00ffba24ee851ef364281ea298b7fbd608c577b8cbec1abfee940f2e  A3878_V0.30_nightly_avdtp_silent-prompts_smart-avrcp.ufw

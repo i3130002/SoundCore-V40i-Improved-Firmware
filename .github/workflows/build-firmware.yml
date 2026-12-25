@@ -1,0 +1,70 @@
+name: Build Custom V40i Firmware
+
+on:
+  workflow_dispatch:
+    inputs:
+      avdtp_delay_reporting:
+        description: "Enable AVDTP 1.3 Delay Reporting (250ms SBC / 340ms AAC auto lip-sync)"
+        type: boolean
+        default: true
+      bt_name:
+        description: "Optional custom Bluetooth name (leave empty to keep 'soundcore V40i', max 31 chars)"
+        type: string
+        default: ""
+  push:
+    branches: [main]
+    paths:
+      - "patches/**"
+      - "tools/**"
+      - "features.json"
+      - ".github/workflows/build-firmware.yml"
+  pull_request:
+    paths:
+      - "patches/**"
+      - "tools/**"
+      - "features.json"
+
+jobs:
+  build-and-audit:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Cache official JieLi PI32v2 toolchain
+        uses: actions/cache@v4
+        with:
+          path: .toolchain
+          key: jieli-linux-toolchains-20260730.1
+
+      - name: Install official JieLi PI32v2 toolchain
+        run: chmod +x tools/setup_toolchain.sh && ./tools/setup_toolchain.sh
+
+      - name: Build & offline-audit custom firmware
+        run: |
+          FEATURES=""
+          if [[ "${{ github.event_name }}" != "workflow_dispatch" || "${{ inputs.avdtp_delay_reporting }}" == "true" ]]; then
+            FEATURES="$FEATURES avdtp-delay-reporting"
+          fi
+          BT_ARGS=()
+          if [[ -n "${{ inputs.bt_name }}" ]]; then
+            BT_ARGS=(--bt-name "${{ inputs.bt_name }}")
+          fi
+          python3 tools/build.py --features $FEATURES "${BT_ARGS[@]}" --out build/A3878_V0.30_custom.ufw --disasm
+
+      - name: Verify reproducible release match (default build)
+        if: github.event_name != 'workflow_dispatch'
+        run: |
+          cmp build/A3878_V0.30_custom.ufw firmware/releases/A3878_V0.30_avdtp-delay-reporting.ufw
+          echo "100% bit-exact match with firmware/releases/A3878_V0.30_avdtp-delay-reporting.ufw!"
+
+      - name: Upload built firmware artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: soundcore-v40i-custom-firmware
+          path: build/A3878_V0.30_custom.ufw

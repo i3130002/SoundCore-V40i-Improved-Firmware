@@ -1,0 +1,2 @@
+952edb7dd8b6c37ef29f1d7e194186bd7dad06eca4a4d0f467a158f3d21455ed  A3878_Soundcore-v40i_release_V0.22_20250117.ufw
+b4f59f8e80b02a8956d75cd8db0dcdf251c586db90725825edc0cfa15268a5ed  A3878_Soundcore-v40i_release_V0.30_20250425.ufw

@@ -1,0 +1,103 @@
+{
+  "target_device": {
+    "name": "Anker Soundcore V40i",
+    "model": "A3878",
+    "soc": "JieLi AC701N (BR28 / PI32v2)",
+    "base_firmware": "firmware/stock/A3878_Soundcore-v40i_release_V0.30_20250425.ufw",
+    "base_version": "00.30",
+    "base_sha256": "b4f59f8e80b02a8956d75cd8db0dcdf251c586db90725825edc0cfa15268a5ed"
+  },
+  "features": [
+    {
+      "id": "avdtp-delay-reporting",
+      "name": "AVDTP 1.3 Delay Reporting (Auto Lip-Sync)",
+      "status": "verified",
+      "category": "audio-sync",
+      "type": "c_patch",
+      "patch_dir": "patches/avdtp_delay_reporting",
+      "default": true,
+      "summary": "Advertises AVDTP 1.3 Delay Reporting (category 0x08) on GET_ALL_CAPABILITIES and reports live latency (250.0 ms SBC / 340.0 ms AAC) after SET_CONFIGURATION so phones and laptops automatically sync video with audio.",
+      "verification": "Live-tested on V40i V0.30: BlueZ sep1-sep5 DelayReporting=true, MediaTransport1.Delay=2500 (SBC) / 3400 (AAC), clean SBC/AAC switching, zero errors."
+    },
+    {
+      "id": "custom-bt-name",
+      "name": "Custom Bluetooth Advertising Name",
+      "status": "verified",
+      "category": "config",
+      "type": "cfg_tool",
+      "default": false,
+      "summary": "Changes the Bluetooth device name (record 0x65 in cfg_tool.bin, up to 31 UTF-8 bytes) with full CRC-8 and multi-layer CRC-16 recomputation.",
+      "verification": "Bit-exact cfg_tool.bin record checksum verified against stock V0.30 & V0.22."
+    },
+    {
+      "id": "sbc-bitpool-53",
+      "name": "SBC Max Bitpool Unlock (38 -> 53)",
+      "status": "researched",
+      "category": "audio-quality",
+      "type": "planned",
+      "default": false,
+      "summary": "Raises the SBC max bitpool cap from 38 to 53 for higher-bitrate SBC / SBC-XQ audio.",
+      "research_notes": "1-byte flag DAT_00146bc0 checked at 0x0603626c controls whether SBC cap advertises 38 (0x26) or 53 (0x35). Needs offline xref audit + live hardware test."
+    },
+    {
+      "id": "low-latency-tuning",
+      "name": "Low-Latency / Jitter Buffer Tuning",
+      "status": "researched",
+      "category": "audio-sync",
+      "type": "planned",
+      "default": false,
+      "summary": "Reduces A2DP jitter buffer latency (stock 150-260 ms SBC / 100-250 ms AAC) and improves pause/resume responsiveness.",
+      "research_notes": "Built-in Game Mode (FUN_0600b9e8, DAT_001472e5=1) disables baseband pacing (0x0603ef4a), disables sniff (FUN_06004f1a(0)), and drains jitter buffer (FUN_060110e0)."
+    },
+    {
+      "id": "multipoint-seamless-audio",
+      "name": "Improved Multipoint & Notification Handling",
+      "status": "planned",
+      "category": "connectivity",
+      "type": "planned",
+      "default": false,
+      "summary": "Prevent brief phone/laptop notifications from interrupting active video/calls while allowing intentional media playback on either device to seamlessly take over.",
+      "research_notes": "Multipoint / Soundcore group 0x0b dispatcher mapped in FUN_060238c8. Needs A2DP preemption timer / focus state machine reverse engineering."
+    },
+    {
+      "id": "fast-hfp-mic-switch",
+      "name": "Faster HFP Microphone Switching",
+      "status": "planned",
+      "category": "connectivity",
+      "type": "planned",
+      "default": false,
+      "summary": "Reduce the ~5-second delay when a computer opens the earbud microphone (A2DP -> HFP/mSBC transition).",
+      "research_notes": "Investigate SCO setup delay / sniff exit / A2DP suspend handshake in app.bin."
+    },
+    {
+      "id": "touch-power-on",
+      "name": "Touch-to-Power-On After Auto-Off",
+      "status": "planned",
+      "category": "controls",
+      "type": "planned",
+      "default": false,
+      "summary": "Allow waking earbuds via touch sensor after auto power-off without returning them to the charging case.",
+      "research_notes": "Investigate P11 low-power coprocessor (p11_code.bin) wake source mask and soft-off vs deep-off mode."
+    },
+    {
+      "id": "idle-battery-optimization",
+      "name": "Idle Battery Optimization",
+      "status": "planned",
+      "category": "power",
+      "type": "planned",
+      "default": false,
+      "summary": "Lower standby power draw when connected with no audio playing.",
+      "research_notes": "Investigate sniff interval / clock scaling / cfg_tool.bin record 0x20 power parameters."
+    },
+    {
+      "id": "charging-case-led",
+      "name": "Charging Case LED Behavior",
+      "status": "planned",
+      "category": "hardware",
+      "type": "planned",
+      "default": false,
+      "summary": "Investigate whether charging case LED behavior is controlled by the earbud firmware or a separate case MCU.",
+      "research_notes": "Earbud pilot_lamp_io is PB03 (cfg_tool.bin record 0x27); charging case has its own MCU communicating over 1-wire charge-box protocol."
+    }
+  ]
+}

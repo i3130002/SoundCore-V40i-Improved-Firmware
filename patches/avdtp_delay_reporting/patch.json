@@ -1,0 +1,36 @@
+{
+  "id": "avdtp-delay-reporting",
+  "target_version": "00.30",
+  "sources_c": ["avdtp_delay.c"],
+  "sources_asm": ["trampolines.S"],
+  "linker_script": "link.ld",
+  "cflags": ["-Os", "-ffreestanding", "-fno-builtin", "-fno-stack-protector"],
+  "hooks": [
+    {
+      "section": ".hook1",
+      "va": "0x06034848",
+      "size": 12,
+      "description": "FUN_0603480c: append DelayReporting (0x08 0x00) on GET_ALL_CAPABILITIES (0x0C)"
+    },
+    {
+      "section": ".hook2",
+      "va": "0x06034914",
+      "size": 18,
+      "description": "FUN_06034882: post-SET_CONFIGURATION ACCEPT state updates + AVDTP_DELAY_REPORT (0x0D)"
+    }
+  ],
+  "patch_section": {
+    "section": ".patch",
+    "va": "0x060cadf4",
+    "max_size": 448,
+    "jlfs_name": "patch.bin"
+  },
+  "pc_limit_hi": "0x060cb000",
+  "verify_untouched_ranges": [
+    ["0x060371e6", "0x06037300"],
+    ["0x0600013e", "0x06000142"],
+    ["0x06002030", "0x06002034"],
+    ["0x06002142", "0x06002146"],
+    ["0x0600e716", "0x0600e71a"]
+  ]
+}

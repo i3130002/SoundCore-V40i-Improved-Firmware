@@ -12,13 +12,25 @@ Open reverse-engineering toolkit, C-compiled firmware patches, modular feature b
 
 | Feature | Channel / Status | Description |
 |---|---|---|
-| **AVDTP 1.3 Delay Reporting (Auto Lip-Sync)** | **Stable (Verified)** | Advertises `DelayReporting` (`0x08 0x00`) on `GET_ALL_CAPABILITIES` and sends live `AVDTP_DELAY_REPORT` (**250.0 ms SBC** / **340.0 ms AAC**) right after `SET_CONFIGURATION`, so laptops and phones automatically lip-sync video with audio. |
+| **AVDTP 1.3 Delay Reporting** | **Stable / Nightly** | Reports 250 ms for SBC or 340 ms for AAC so compatible players can compensate for Bluetooth audio delay. |
 | **Custom Bluetooth Advertising Name** | **Stable (Verified)** | Customize the device's Bluetooth name (up to 31 bytes) in `cfg_tool.bin` with automatic CRC-8 and outer CRC-16 updates. |
-| **Mute Chimes During Calls & Media** | **Nightly (Live-Tested)** | Suppresses connect/disconnect/status chimes while a call or active media is playing; pausing re-enables chimes immediately via live AVRCP status. Incoming calls and `FindMe` still play. |
-| **Smart AVRCP Multipoint + Hard Call Shield** | **Nightly (Offline-Tested)** | Requires live AVRCP `PLAYING` and at least 300 ms of qualifying audio before switching devices. A start request sent before `PLAYING` may need a retry. |
+| **Mute chimes during calls and media** | **Nightly** | Mutes connection and status chimes during playback and calls. Incoming call rings and FindMe alerts remain audible. |
+| **Smart AVRCP Multipoint + Hard Call Shield** | **Nightly** | Filters brief interruptions, protects calls and keeps both earbuds on the same source. Pausing a video no longer tells the previous device to resume. [See the test checklist](#nightly-test-checklist). |
 | **SBC Bitpool 53, Low-Latency, HFP Mic, Battery…** | **Researched / Planned** | Tracked in [FEATURES.md](FEATURES.md) & [features.json](features.json). |
 
 All custom builds **keep the firmware version at `00.30`** so you can always re-flash stock `V0.30` or another custom build cleanly over OTA.
+
+---
+
+## What's new in the V0.30 nightly
+
+When a second device tries to take over, the earbuds check that it reports `AVRCP PLAYING` and continues sending audible media for **at least 300 ms**. The detector checks every 80 ms, so a switch normally qualifies about **320 ms** after the first qualifying check. Silence, a pause, a call or a gap over 120 ms resets the timer.
+
+Both earbuds register the competing stream. The primary earbud makes the decision, then coordinates the switch and pauses the previous device. The nightly also disables the stock seven-second media auto-resume timer.
+
+**Hardware testing so far** — Both earbuds passed the update checks and reconnected. In one WhatsApp test, the notification stayed silent during laptop playback, including on the phone. Bluetooth audio rejection cannot force Android to play the sound through its speaker.
+
+**Known limits** — A long notification that reports `PLAYING` can still trigger a switch. Quiet intros can delay switching. If a device requests audio before reporting `PLAYING`, it may need a second press of Play.
 
 ---
 
@@ -27,7 +39,7 @@ All custom builds **keep the firmware version at `00.30`** so you can always re-
 ### Option A — Download Ready-to-Flash Firmware (Fastest)
 Choose a pre-built image from this repository.
 - **Stable — AVDTP 1.3 Delay Reporting (Lip-Sync)**: [`firmware/releases/A3878_V0.30_avdtp-delay-reporting.ufw`](firmware/releases/A3878_V0.30_avdtp-delay-reporting.ufw) (tagged `stable` / `v0.30-avdtp-stable`)
-- **Nightly — AVDTP + Silent Active Prompts + Smart AVRCP Multipoint**: [`firmware/releases/A3878_V0.30_nightly_avdtp_silent-prompts_smart-avrcp.ufw`](firmware/releases/A3878_V0.30_nightly_avdtp_silent-prompts_smart-avrcp.ufw) (300 ms debounce candidate, pending hardware validation)
+- **Nightly — AVDTP + Silent Active Prompts + Smart AVRCP Multipoint**: [`firmware/releases/A3878_V0.30_nightly_avdtp_silent-prompts_smart-avrcp.ufw`](firmware/releases/A3878_V0.30_nightly_avdtp_silent-prompts_smart-avrcp.ufw) ([checksums](firmware/releases/SHA256SUMS.txt) · limited hardware testing)
 - **Original Stock V0.30 (Recovery)**: [`firmware/stock/A3878_Soundcore-v40i_release_V0.30_20250425.ufw`](firmware/stock/A3878_Soundcore-v40i_release_V0.30_20250425.ufw)
 
 ### Option B — Choose Features on GitHub (No Local Compiler Needed)
@@ -55,7 +67,7 @@ python3 tools/build.py --nightly --out build/my_v40i_nightly.ufw
    python3 tools/jl_ota.py --mac XX:XX:XX:XX:XX:XX status
    python3 tools/jl_ota.py --mac XX:XX:XX:XX:XX:XX probe
    ```
-3. Flash the firmware (takes ~2.5 minutes, verifies CRC on **both** earbuds before rebooting):
+3. Flash the chosen image. The example uses **stable**. For the multipoint changes, substitute the **nightly** file from Option A. Both earbuds verify the image before rebooting.
    ```bash
    python3 tools/jl_ota.py --mac XX:XX:XX:XX:XX:XX flash firmware/releases/A3878_V0.30_avdtp-delay-reporting.ufw --confirm
    ```
@@ -66,6 +78,22 @@ python3 tools/build.py --nightly --out build/my_v40i_nightly.ufw
    ```
 
 See [docs/FLASHING_GUIDE.md](docs/FLASHING_GUIDE.md) for detailed instructions, troubleshooting, and stock recovery.
+
+---
+
+## Nightly test checklist
+
+After the update and reboot, turn Bluetooth back on and connect **both a laptop and a phone** to the V40i. These are expected results for testing.
+
+| Test | What to try | Expected result |
+|---|---|---|
+| Lip-sync | Watch a close-up of someone speaking in a compatible player. | Speech lines up with lip movement. |
+| Short notifications | Play a laptop video and receive a WhatsApp message on the phone. Repeat with the devices reversed. | The video keeps playing without an audio switch. |
+| Intentional switching | Start a video on the other device and let it play. Try both directions. | Both earbuds switch together and the previous player pauses. |
+| Early stop | Stop the second clip before 300 ms. | The original audio continues in both ears. |
+| No unwanted resume | After a switch, pause the new video and wait at least seven seconds. | The original player stays paused. |
+| Call protection and recovery | Answer a phone call during laptop playback. Try playing laptop audio during the call, then hang up. | The call stays audible in both ears. Check that the original player follows its usual call-resume behavior. |
+| Connection chimes | Reconnect the second device during media playback, during a call and while idle. | Chimes stay muted during playback and calls, then return when idle. |
 
 ---
 

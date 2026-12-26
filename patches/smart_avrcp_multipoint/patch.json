@@ -4,12 +4,27 @@
   "sources_c": ["smart_avrcp.c"],
   "sources_asm": ["trampolines.S"],
   "cflags": ["-Os", "-ffreestanding", "-fno-builtin", "-fno-stack-protector"],
+  "provides": {
+    "stock_060315fa": "0x060315fa",
+    "stock_06035cc6": "0x06035cc6",
+    "stock_millis": "0x06064156",
+    "stock_play_done": "0x0602f5f0",
+    "stock_timer_add": "0x06064106",
+    "bt_find_dev_by_mac": "0x060114b6",
+    "stock_send_competing": "0x06017294",
+    "stock_open_detector": "0x0601694e",
+    "stock_active_mac": "0x0600f114",
+    "stock_is_active": "0x06016ae0",
+    "stock_handover": "0x0602f43e",
+    "stock_detector_done": "0x0601188c",
+    "stock_release_media": "0x060117f4"
+  },
   "hooks": [
     {
       "section": ".hook_smart_avrcp",
       "va": "0x060116a2",
       "size": 14,
-      "description": "1t2 energy detector: Hard Call Shield + Pure Smart AVRCP playback-status preemption gate"
+      "description": "Require 300 ms of active audio and live AVRCP PLAYING outside calls"
     },
     {
       "section": ".hook_no_auto_resume",
@@ -21,7 +36,43 @@
       "section": ".hook_no_silence_escape",
       "va": "0x0601175e",
       "size": 4,
-      "description": "Close 34-silent-frame (~0.7s) escape hatch in 0x060115ba that bypassed Smart AVRCP on notification tails"
+      "description": "Clear the debounce window on silence and suppress silence-triggered handover"
+    },
+    {
+      "section": ".hook_avdtp_start_reject",
+      "va": "0x06035cc2",
+      "size": 4,
+      "description": "AVDTP sep->ops->start: reject AVDTP_START (0x13 SEP_IN_USE) from non-AVRCP Device B during active media or HFP call"
+    },
+    {
+      "section": ".hook_defer_play",
+      "va": "0x0602f544",
+      "size": 6,
+      "description": "Defer competing PLAY events to the audio detector"
+    },
+    {
+      "section": ".hook_competing_start",
+      "va": "0x0601723c",
+      "size": 6,
+      "description": "Send a competing A2DP start to both earbuds via TWS command 2"
+    },
+    {
+      "section": ".hook_tws_detector",
+      "va": "0x06016a48",
+      "size": 8,
+      "description": "Register a mode-2 detector on both peers in place of the command-2 packet dropper"
+    },
+    {
+      "section": ".hook_confirmed_media",
+      "va": "0x06011870",
+      "size": 24,
+      "description": "Hand confirmed audio to the stock TWS switch and pause callback"
+    },
+    {
+      "section": ".hook_detector_init",
+      "va": "0x0601699c",
+      "size": 10,
+      "description": "Reset the debounce window before starting the stock detector timer"
     }
   ],
   "pc_limit_hi": "0x060cb000"

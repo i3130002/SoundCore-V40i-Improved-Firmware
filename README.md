@@ -15,7 +15,7 @@ Open reverse-engineering toolkit, C-compiled firmware patches, modular feature b
 | **AVDTP 1.3 Delay Reporting (Auto Lip-Sync)** | **Stable (Verified)** | Advertises `DelayReporting` (`0x08 0x00`) on `GET_ALL_CAPABILITIES` and sends live `AVDTP_DELAY_REPORT` (**250.0 ms SBC** / **340.0 ms AAC**) right after `SET_CONFIGURATION`, so laptops and phones automatically lip-sync video with audio. |
 | **Custom Bluetooth Advertising Name** | **Stable (Verified)** | Customize the device's Bluetooth name (up to 31 bytes) in `cfg_tool.bin` with automatic CRC-8 and outer CRC-16 updates. |
 | **Mute Chimes During Calls & Media** | **Nightly (Live-Tested)** | Suppresses connect/disconnect/status chimes while a call or active media is playing; pausing re-enables chimes immediately via live AVRCP status. Incoming calls and `FindMe` still play. |
-| **Smart AVRCP Multipoint + Hard Call Shield** | **Nightly (Live-Tested)** | Hard-protects active calls from A2DP preemption, ignores brief notification pings on the other device, and switches smoothly (~300 ms) only when the other device reports live `AVRCP PLAYING`. |
+| **Smart AVRCP Multipoint + Hard Call Shield** | **Nightly (Offline-Tested)** | Requires live AVRCP `PLAYING` and at least 300 ms of qualifying audio before switching devices. A start request sent before `PLAYING` may need a retry. |
 | **SBC Bitpool 53, Low-Latency, HFP Mic, Battery…** | **Researched / Planned** | Tracked in [FEATURES.md](FEATURES.md) & [features.json](features.json). |
 
 All custom builds **keep the firmware version at `00.30`** so you can always re-flash stock `V0.30` or another custom build cleanly over OTA.
@@ -25,9 +25,9 @@ All custom builds **keep the firmware version at `00.30`** so you can always re-
 ## Quick Start: Pick Features, Download, and Flash
 
 ### Option A — Download Ready-to-Flash Firmware (Fastest)
-Grab a pre-built, live-tested image directly from this repo:
+Choose a pre-built image from this repository.
 - **Stable — AVDTP 1.3 Delay Reporting (Lip-Sync)**: [`firmware/releases/A3878_V0.30_avdtp-delay-reporting.ufw`](firmware/releases/A3878_V0.30_avdtp-delay-reporting.ufw) (tagged `stable` / `v0.30-avdtp-stable`)
-- **Nightly — AVDTP + Silent Active Prompts + Smart AVRCP Multipoint**: [`firmware/releases/A3878_V0.30_nightly_avdtp_silent-prompts_smart-avrcp.ufw`](firmware/releases/A3878_V0.30_nightly_avdtp_silent-prompts_smart-avrcp.ufw) (tagged `nightly`)
+- **Nightly — AVDTP + Silent Active Prompts + Smart AVRCP Multipoint**: [`firmware/releases/A3878_V0.30_nightly_avdtp_silent-prompts_smart-avrcp.ufw`](firmware/releases/A3878_V0.30_nightly_avdtp_silent-prompts_smart-avrcp.ufw) (300 ms debounce candidate, pending hardware validation)
 - **Original Stock V0.30 (Recovery)**: [`firmware/stock/A3878_Soundcore-v40i_release_V0.30_20250425.ufw`](firmware/stock/A3878_Soundcore-v40i_release_V0.30_20250425.ufw)
 
 ### Option B — Choose Features on GitHub (No Local Compiler Needed)

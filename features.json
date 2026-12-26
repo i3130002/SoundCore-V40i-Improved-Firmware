@@ -48,8 +48,8 @@
       "type": "c_patch",
       "patch_dir": "patches/smart_avrcp_multipoint",
       "default": false,
-      "summary": "Hard-blocks A2DP preemption during active HFP calls, ignores short notifications/non-AVRCP pings on the other device without interrupting playback, switches cleanly (~300ms debounce) when the other device reports live AVRCP PLAYING status (symmetric laptop <-> phone), and disables stock 7s auto-resume so pausing your active device never starts the old device playing again.",
-      "verification": "Live-tested on V40i V0.30 (nightly): blocks notifications and protects active calls while switching cleanly between media players. Known quirk: social apps like Instagram Stories/Reels declare a real OS MediaSession (AVRCP PLAYING), so unmuted Stories can still trigger a switch."
+      "summary": "Require live AVRCP PLAYING and at least 300 ms of qualifying audio before switching to a competing stream and pausing the previous device. Reject competing non-playing starts during playback and A2DP starts during calls. Disable the 7-second media auto-resume.",
+      "verification": "V0.30 nightly candidate, offline tested only. Check both START/PLAYING orders, deliberate switches, calls, notification routing and both earbuds when playback stops during debounce. A rejected START may require a retry."
     },
     {
       "id": "sbc-bitpool-53",

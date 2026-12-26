@@ -41,15 +41,14 @@ Status legend:
   - Cleanly exits via `0x060160ba` so caller timers/callbacks still clean up properly.
 
 ### 4. `smart-avrcp-multipoint` — Smart AVRCP Multipoint + Hard Call Shield
-- **Status**: **Nightly** (live-tested on V40i V0.30)
-- **What it fixes**: In stock V0.30 multipoint (`1t2`), any brief notification chime from the inactive device can trigger the raw A2DP energy detector (`0x060115ba`) and pause/hijack your active video or interrupt a call.
-- **Implementation**: [`patches/smart_avrcp_multipoint/`](patches/smart_avrcp_multipoint/)
-  - Hooks the shared SBC/AAC convergence point in the `1t2` energy detector (`0x060116a2..0x060116af`, 14 bytes).
-  - **Hard Call Shield**: While `APP_VAR[636] != 0` (active HFP/SCO call), resets the preemption counter and drains incoming A2DP from the other device so nothing can interrupt a call.
-  - **Pure Smart AVRCP**: Queries the interrupting device's live AVRCP playback state (`dev[14] >> 4`, populated by stock `0x06030ac0` on `EVENT_PLAYBACK_STATUS_CHANGED`). Only allows switching when `AVRCP == PLAYING (1)` with a fast ~300 ms (15-frame) debounce — symmetric across laptop ↔ phone.
-  - **No Auto-Resume (`0x0601709e` → `rts`)**: Disables stock V0.30's 7-second interrupted-device auto-resume timer (`0x0601709e` → `0x0602f460` → `AVRCP PLAY`), while keeping `AVRCP PAUSE` (`0x06017018`) intact on switch. Stopping/pausing your active device to take a break will never cause the previously paused device to start playing on its own (phone call resume is untouched).
-  - **No Silence-Tail Escape (`0x0601175e` → `nop; nop`)**: Closes a stock 34-silent-frame (~0.7 s) fallback in `0x060115ba` that otherwise bypassed the Smart AVRCP gate after a notification's trailing silence and released Device B (even sending `cmd 66` when `energy_cnt == 0`).
-- **Known limitation / quirk**: Social apps such as Instagram Stories/Reels register a genuine OS MediaSession (`AVRCP PLAYING`) when unmuted, and V0.30's AVRCP controller does not implement AVRCP Browsing (app name metadata), so unmuted Stories can still trigger a switch. Muting Instagram Stories on the phone (or using OS per-app audio routing) avoids this.
+- **Nightly** (V0.30). This revision has only been tested offline.
+- [Implementation](patches/smart_avrcp_multipoint/) applies the same rules in both directions.
+  - At `0x06035cc2`, reject AVDTP START during a call or when another device is playing and the requester has yet to report AVRCP PLAYING. The sender decides where to route rejected audio. Intentional playback may require a retry if START arrives first.
+  - At `0x0602f544`, defer a competing PLAY event to the audio detector so the event alone cannot trigger the stock pause path.
+  - At `0x0601723c`, send a competing start to both earbuds using TWS command 2. Its handler at `0x06016a48` registers the mode-2 detector on both peers. Only the primary evaluates incoming audio. After confirmation, `0x06011870` calls the stock handover and pause routine for distinct devices. If the old stream has stopped or the requester is already active, use stock event 36 to release the detector.
+  - At `0x060116a2`, require AVRCP PLAYING on qualifying packets spanning at least 300 ms. The stock 80 ms polling interval normally puts the decision at 320 ms after the first qualifying poll. A call, missing PLAYING status, silence (`0x0601175e`), a packet gap over 120 ms, or detector setup (`0x0601699c`) resets the window.
+  - At `0x0601709e`, disable the stock seven-second media auto-resume.
+- Longer notifications that report PLAYING may still switch devices. Check both event orders, calls and sustained media handover on hardware.
 
 ---
 

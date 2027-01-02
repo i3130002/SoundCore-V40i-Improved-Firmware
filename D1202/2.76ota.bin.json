@@ -1,0 +1,46 @@
+{
+  "envs_seen": [
+    "cn-beta"
+  ],
+  "file_name": "2.76ota.bin",
+  "latest_update_time": 1758602462,
+  "md5": "084c607a7f7f660f7e4f43bd9222092b",
+  "primary_version": "2.76",
+  "product_code": "D1202",
+  "product_component": "ALL",
+  "product_names": [
+    "P31i"
+  ],
+  "rel_path": "D1202/2.76ota.bin",
+  "sha256": "176af40df86a8a075496695a08febd52418000f0404f684b1ad7b8d42705323f",
+  "size": 539678,
+  "sources": [
+    {
+      "change_log": "【Beta】【Test】We've upgraded to the latest sound effects, resolved some rare issues, and improved the user experience.",
+      "env": "cn-beta",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 5,
+        "base_version": "",
+        "desc": "",
+        "file_name": "2.76ota.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 5,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-api-beta.anker-in.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1758602462,
+      "url": "https://cn-soundcore.oss-cn-shenzhen.aliyuncs.com/upgrade/ci/1758592484758759_2.76ota.bin",
+      "version": "2.76"
+    }
+  ],
+  "urls": [
+    "https://cn-soundcore.oss-cn-shenzhen.aliyuncs.com/upgrade/ci/1758592484758759_2.76ota.bin"
+  ],
+  "versions_seen": [
+    "2.76"
+  ]
+}

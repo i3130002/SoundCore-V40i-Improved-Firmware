@@ -1,0 +1,46 @@
+{
+  "envs_seen": [
+    "ci"
+  ],
+  "file_name": "OTA_424_DEBUG.bin",
+  "latest_update_time": 1743647681,
+  "md5": "2849d9ca004b8d413ac5d9cc8f659fe4",
+  "primary_version": "04.24",
+  "product_code": "A3330",
+  "product_component": "ALL",
+  "product_names": [
+    "C20i"
+  ],
+  "rel_path": "A3330/OTA_424_DEBUG.bin",
+  "sha256": "e46e7f7b8de078ca86d004d25093e3e60845dd4aff4b03f596259fc285a492a3",
+  "size": 797237,
+  "sources": [
+    {
+      "change_log": "OTA_424_DEBUG.bin",
+      "env": "ci",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 3,
+        "base_version": "",
+        "desc": "",
+        "file_name": "OTA_424_DEBUG.bin",
+        "instruction_set": null,
+        "ios_upgrade_time": 5,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-ci.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1743647681,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1727418222156024_OTA_424_DEBUG.bin",
+      "version": "04.24"
+    }
+  ],
+  "urls": [
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1727418222156024_OTA_424_DEBUG.bin"
+  ],
+  "versions_seen": [
+    "04.24"
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "envs_seen": [
+    "cn-beta",
+    "beta"
+  ],
+  "file_name": "update.ufw",
+  "latest_update_time": 1727330511,
+  "md5": "881884635d11d9686f1febafeae6eca2",
+  "primary_version": "01.28",
+  "product_code": "A3331",
+  "product_component": "ALL",
+  "product_names": [
+    "soundcore C40i"
+  ],
+  "rel_path": "A3331/v01.28_88188463_update.ufw",
+  "sha256": "f871b10004d70e87e68b0bed4696abfb6414b7f4c697368d7663706fa0e82b91",
+  "size": 1699136,
+  "sources": [
+    {
+      "change_log": "We will upgrade to provide you with a better user experience.",
+      "env": "cn-beta",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 5,
+        "base_version": "",
+        "desc": "",
+        "file_name": "update.ufw",
+        "instruction_set": [],
+        "ios_upgrade_time": 5,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-api-beta.anker-in.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1727330511,
+      "url": "https://cn-soundcore.oss-accelerate.aliyuncs.com/upgrade/beta/1727330449186_update.ufw",
+      "version": "01.28"
+    },
+    {
+      "change_log": "We will upgrade to provide you with a better user experience.",
+      "env": "beta",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 5,
+        "base_version": "",
+        "desc": "",
+        "file_name": "update.ufw",
+        "instruction_set": [],
+        "ios_upgrade_time": 5,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-beta.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1727330416,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/dev/1727314987304477_update.ufw",
+      "version": "01.28"
+    }
+  ],
+  "urls": [
+    "https://cn-soundcore.oss-accelerate.aliyuncs.com/upgrade/beta/1727330449186_update.ufw",
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/dev/1727314987304477_update.ufw"
+  ],
+  "versions_seen": [
+    "01.28"
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "envs_seen": [
+    "eu",
+    "global"
+  ],
+  "file_name": "4.89ota.bin",
+  "latest_update_time": 1777514156,
+  "md5": "3db6229bc90cc75d8bbdc3006537322a",
+  "primary_version": "4.89",
+  "product_code": "D1202C",
+  "product_component": "ALL",
+  "product_names": [
+    "R60i NC"
+  ],
+  "rel_path": "D1202C/4.89ota.bin",
+  "sha256": "a886702babc14c66100274dd65708fe2b46d5f9a90864f40b5215dcd2cb627a6",
+  "size": 542163,
+  "sources": [
+    {
+      "change_log": "Bug fixes and user experience optimization",
+      "env": "eu",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 5,
+        "base_version": "",
+        "desc": "",
+        "file_name": "4.89ota.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 5,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-eu.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1777514156,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1776672060882721_4.89ota.bin",
+      "version": "4.89"
+    },
+    {
+      "change_log": "Bug fixes and user experience optimization",
+      "env": "global",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 5,
+        "base_version": "",
+        "desc": "",
+        "file_name": "4.89ota.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 5,
+        "require_box_version": ""
+      },
+      "host": "https://speaker.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1777514156,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1776672060882721_4.89ota.bin",
+      "version": "4.89"
+    }
+  ],
+  "urls": [
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1776672060882721_4.89ota.bin"
+  ],
+  "versions_seen": [
+    "4.89"
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "envs_seen": [
+    "global",
+    "cn",
+    "eu",
+    "cn-ci"
+  ],
+  "file_name": "JX503-16_Bes2710y_Best1502p_Sign_V02.80_20251111_OTA.bin",
+  "latest_update_time": 1765524836,
+  "md5": "2531695e2c5e4bfe93e21c3c5a45117b",
+  "primary_version": "2.80",
+  "product_code": "D1200",
+  "product_component": "ALL",
+  "product_names": [
+    "Liberty Buds"
+  ],
+  "rel_path": "D1200/JX503-16_Bes2710y_Best1502p_Sign_V02.80_20251111_OTA.bin",
+  "sha256": "394b87bf013360d1709bfe8ba1437e5e15f26a3a01de1b1f84fbe8caaea886ac",
+  "size": 2112068,
+  "sources": [
+    {
+      "change_log": "Version Upgrade",
+      "env": "global",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 5,
+        "base_version": "",
+        "desc": "",
+        "file_name": "JX503-16_Bes2710y_Best1502p_Sign_V02.80_20251111_OTA.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 5,
+        "require_box_version": ""
+      },
+      "host": "https://speaker.eufylife.com",
+      "is_forced": true,
+      "queried_version": "0.00",
+      "update_time": 1765075564,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1762998640194021_JX503-16_Bes2710y_Best1502p_Sign_V02.80_20251111_OTA.bin",
+      "version": "2.80"
+    },
+    {
+      "change_log": "Version Upgrade",
+      "env": "cn",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 5,
+        "base_version": "",
+        "desc": "",
+        "file_name": "JX503-16_Bes2710y_Best1502p_Sign_V02.80_20251111_OTA.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 5,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-api.anker-in.com",
+      "is_forced": true,
+      "queried_version": "0.00",
+      "update_time": 1765424237,
+      "url": "https://cn-soundcore.oss-cn-shenzhen.aliyuncs.com/upgrade/prod/1764761420221385_JX503-16_Bes2710y_Best1502p_Sign_V02.80_20251111_OTA.bin",
+      "version": "2.80"
+    },
+    {
+      "change_log": "Version Upgrade",
+      "env": "eu",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 5,
+        "base_version": "",
+        "desc": "",
+        "file_name": "JX503-16_Bes2710y_Best1502p_Sign_V02.80_20251111_OTA.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 5,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-eu.eufylife.com",
+      "is_forced": true,
+      "queried_version": "0.00",
+      "update_time": 1765075564,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1762998640194021_JX503-16_Bes2710y_Best1502p_Sign_V02.80_20251111_OTA.bin",
+      "version": "2.80"
+    },
+    {
+      "change_log": "支持LDAC 2.80",
+      "env": "cn-ci",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 5,
+        "base_version": "",
+        "desc": "",
+        "file_name": "JX503-16_Bes2710y_Best1502p_Sign_V02.80_20251111_OTA.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 5,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-api-ci.anker-in.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1765524836,
+      "url": "https://cn-soundcore.oss-cn-shenzhen.aliyuncs.com/upgrade/ci/1765524785839686_JX503-16_Bes2710y_Best1502p_Sign_V02.80_20251111_OTA.bin",
+      "version": "2.80"
+    }
+  ],
+  "urls": [
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1762998640194021_JX503-16_Bes2710y_Best1502p_Sign_V02.80_20251111_OTA.bin",
+    "https://cn-soundcore.oss-cn-shenzhen.aliyuncs.com/upgrade/prod/1764761420221385_JX503-16_Bes2710y_Best1502p_Sign_V02.80_20251111_OTA.bin",
+    "https://cn-soundcore.oss-cn-shenzhen.aliyuncs.com/upgrade/ci/1765524785839686_JX503-16_Bes2710y_Best1502p_Sign_V02.80_20251111_OTA.bin"
+  ],
+  "versions_seen": [
+    "2.80"
+  ]
+}

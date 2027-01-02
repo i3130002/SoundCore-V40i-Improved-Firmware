@@ -1,0 +1,71 @@
+{
+  "envs_seen": [
+    "ci",
+    "cn"
+  ],
+  "file_name": "ws011_ibrt_jp_v4.2.6.0_for_ota.bin",
+  "latest_update_time": 1680505604,
+  "md5": "f6a8e71952e20cc6440f3d511ba2fa3c",
+  "primary_version": "66.99",
+  "product_code": "A3926",
+  "product_component": "ALL",
+  "product_names": [
+    "Liberty Neo 2",
+    "liberty Neo 2"
+  ],
+  "rel_path": "A3926/ws011_ibrt_jp_v4.2.6.0_for_ota.bin",
+  "sha256": "d34b91840807f640387678ba5a92965f8da986d79104c26127a18d67340efd52",
+  "size": 668160,
+  "sources": [
+    {
+      "change_log": "【Test】42.xx版本OTA下发逻辑验证",
+      "env": "ci",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 3,
+        "base_version": "",
+        "desc": "",
+        "file_name": "ws011_ibrt_jp_v4.2.6.0_for_ota.bin",
+        "instruction_set": null,
+        "ios_upgrade_time": 3,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-ci.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1680505604,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1680505465487672_ws011_ibrt_jp_v4.2.6.0_for_ota.bin",
+      "version": "66.99"
+    },
+    {
+      "change_log": "1. Improve the stability of the bluetooth connection \n2. Optimize the earbuds volume",
+      "env": "cn",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 0,
+        "base_version": "",
+        "desc": "",
+        "file_name": "ws011_ibrt_jp_v4.2.6.0_for_ota.bin",
+        "instruction_set": null,
+        "ios_upgrade_time": 0,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-api.anker-in.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1630499843,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1629692249525086_ws011_ibrt_jp_v4.2.6.0_for_ota.bin",
+      "version": "42.60"
+    }
+  ],
+  "urls": [
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1680505465487672_ws011_ibrt_jp_v4.2.6.0_for_ota.bin",
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1629692249525086_ws011_ibrt_jp_v4.2.6.0_for_ota.bin"
+  ],
+  "versions_seen": [
+    "66.99",
+    "42.60"
+  ]
+}

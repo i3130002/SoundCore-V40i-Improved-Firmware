@@ -1,0 +1,158 @@
+{
+  "envs_seen": [
+    "global",
+    "cn",
+    "eu",
+    "cn-ci",
+    "ci",
+    "cn-beta"
+  ],
+  "file_name": "ANKER_A3393_OTA_V1247.bin",
+  "latest_update_time": 1635479858,
+  "md5": "220a98c88cbcdd5b9ec995b168ef772e",
+  "primary_version": "12.47",
+  "product_code": "A3393",
+  "product_component": "ALL",
+  "product_names": [
+    "Mega"
+  ],
+  "rel_path": "A3393/ANKER_A3393_OTA_V1247.bin",
+  "sha256": "e75251de272602983f23406a9b632648e6033acc1f31f329ed84fcd3b936fccd",
+  "size": 1900706,
+  "sources": [
+    {
+      "change_log": "Fix bugs.",
+      "env": "global",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 20,
+        "base_version": "",
+        "desc": "",
+        "file_name": "ANKER_A3393_OTA_V1247.bin",
+        "instruction_set": null,
+        "ios_upgrade_time": 20,
+        "require_box_version": ""
+      },
+      "host": "https://speaker.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1583896394,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1578560517607543_ANKER_A3393_OTA_V1247.bin",
+      "version": "12.47"
+    },
+    {
+      "change_log": "Fix bugs.",
+      "env": "cn",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 20,
+        "base_version": "",
+        "desc": "",
+        "file_name": "ANKER_A3393_OTA_V1247.bin",
+        "instruction_set": null,
+        "ios_upgrade_time": 20,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-api.anker-in.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1583896394,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1578560517607543_ANKER_A3393_OTA_V1247.bin",
+      "version": "12.47"
+    },
+    {
+      "change_log": "Fix bugs.",
+      "env": "eu",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 20,
+        "base_version": "",
+        "desc": "",
+        "file_name": "ANKER_A3393_OTA_V1247.bin",
+        "instruction_set": null,
+        "ios_upgrade_time": 20,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-eu.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1583896394,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1578560517607543_ANKER_A3393_OTA_V1247.bin",
+      "version": "12.47"
+    },
+    {
+      "change_log": "CI环境：A3393 V1247",
+      "env": "cn-ci",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 18,
+        "base_version": "",
+        "desc": "",
+        "file_name": "ANKER_A3393_OTA_V1247.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 20,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-api-ci.anker-in.com",
+      "is_forced": true,
+      "queried_version": "0.00",
+      "update_time": 1635479858,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1579087214548267_ANKER_A3393_OTA_V1247.bin",
+      "version": "14.7"
+    },
+    {
+      "change_log": "CI环境：A3393 V1247",
+      "env": "ci",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 18,
+        "base_version": "",
+        "desc": "",
+        "file_name": "ANKER_A3393_OTA_V1247.bin",
+        "instruction_set": null,
+        "ios_upgrade_time": 20,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-ci.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1608291432,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1579087214548267_ANKER_A3393_OTA_V1247.bin",
+      "version": "14.7"
+    },
+    {
+      "change_log": "CI环境：A3393 V1247",
+      "env": "cn-beta",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 18,
+        "base_version": "",
+        "desc": "",
+        "file_name": "ANKER_A3393_OTA_V1247.bin",
+        "instruction_set": null,
+        "ios_upgrade_time": 20,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-api-beta.anker-in.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1608291432,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1579087214548267_ANKER_A3393_OTA_V1247.bin",
+      "version": "14.7"
+    }
+  ],
+  "urls": [
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1578560517607543_ANKER_A3393_OTA_V1247.bin",
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1579087214548267_ANKER_A3393_OTA_V1247.bin"
+  ],
+  "versions_seen": [
+    "12.47",
+    "14.7"
+  ]
+}

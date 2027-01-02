@@ -1,0 +1,46 @@
+{
+  "envs_seen": [
+    "ci"
+  ],
+  "file_name": "A3388_ota_release_02.73_20260825150851.bin",
+  "latest_update_time": 1789107652,
+  "md5": "8579f46a531c752a3e5bdef1b11eca1c",
+  "primary_version": "02.89",
+  "product_code": "A3388",
+  "product_component": "ALL",
+  "product_names": [
+    "soundcore AeroClip"
+  ],
+  "rel_path": "A3388/A3388_ota_release_02.73_20260825150851.bin",
+  "sha256": "167483499472ceb08dbb58606f12a3d94d9bb03d6b9876f394f1564631ae0fa9",
+  "size": 1399253,
+  "sources": [
+    {
+      "change_log": "【Test】随身记正式版本2.73",
+      "env": "ci",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 10,
+        "base_version": "",
+        "desc": "",
+        "file_name": "1787882988918260_A3388_ota_release_02.73_20260825150851.bin",
+        "instruction_set": null,
+        "ios_upgrade_time": 10,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-ci.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1789107652,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1787901129032271_1787882988918260_A3388_ota_release_02.73_20260825150851.bin",
+      "version": "02.89"
+    }
+  ],
+  "urls": [
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1787901129032271_1787882988918260_A3388_ota_release_02.73_20260825150851.bin"
+  ],
+  "versions_seen": [
+    "02.89"
+  ]
+}

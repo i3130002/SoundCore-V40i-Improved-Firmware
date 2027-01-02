@@ -1,0 +1,46 @@
+{
+  "envs_seen": [
+    "cn-ci"
+  ],
+  "file_name": "A3953_20230628_c106c090_0.8.3.2.bin.ota.bin",
+  "latest_update_time": 1688089877,
+  "md5": "b22b3da5d66d957368d6dbeb314ea116",
+  "primary_version": "8.88",
+  "product_code": "A3953",
+  "product_component": "ALL",
+  "product_names": [
+    "Liberty 4"
+  ],
+  "rel_path": "A3953/A3953_20230628_c106c090_0.8.3.2.bin.ota.bin",
+  "sha256": "e64aa83df96d20a3fc6bf2d186935d68140dd201946f80799a33b248ce17dfea",
+  "size": 2804120,
+  "sources": [
+    {
+      "change_log": "【Test】TEST-8.32",
+      "env": "cn-ci",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 5,
+        "base_version": "",
+        "desc": "",
+        "file_name": "A3953_20230628_c106c090_0.8.3.2.bin.ota.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 10,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-api-ci.anker-in.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1688089877,
+      "url": "https://cn-soundcore.oss-accelerate.aliyuncs.com/upgrade/ci/1688089854146_A3953_20230628_c106c090_0.8.3.2.bin.ota.bin",
+      "version": "8.88"
+    }
+  ],
+  "urls": [
+    "https://cn-soundcore.oss-accelerate.aliyuncs.com/upgrade/ci/1688089854146_A3953_20230628_c106c090_0.8.3.2.bin.ota.bin"
+  ],
+  "versions_seen": [
+    "8.88"
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "envs_seen": [
+    "cn-beta"
+  ],
+  "file_name": "OTA_137_RELEASE.bin",
+  "latest_update_time": 1700895932,
+  "md5": "d108411d7638258de039c8423ebe243d",
+  "primary_version": "1.37",
+  "product_code": "A3955",
+  "product_component": "ALL",
+  "product_names": [
+    "soundcore P40i"
+  ],
+  "rel_path": "A3955/OTA_137_RELEASE.bin",
+  "sha256": "9cfe4417f80b4e0085f33d99dcf3a75dd33ab7003b725e77e571b8c323faaf22",
+  "size": 1029545,
+  "sources": [
+    {
+      "change_log": "【Beta】1.37",
+      "env": "cn-beta",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 10,
+        "base_version": "",
+        "desc": "",
+        "file_name": "OTA_137_RELEASE.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 10,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-api-beta.anker-in.com",
+      "is_forced": true,
+      "queried_version": "0.00",
+      "update_time": 1700895932,
+      "url": "https://cn-soundcore.oss-accelerate.aliyuncs.com/upgrade/beta/1700889124356_OTA_137_RELEASE.bin",
+      "version": "1.37"
+    }
+  ],
+  "urls": [
+    "https://cn-soundcore.oss-accelerate.aliyuncs.com/upgrade/beta/1700889124356_OTA_137_RELEASE.bin"
+  ],
+  "versions_seen": [
+    "1.37"
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "envs_seen": [
+    "ci"
+  ],
+  "file_name": "A3958_Global_20241115_ac0c-0ff52651_V1.69.ufw",
+  "latest_update_time": 1733807598,
+  "md5": "ea06e2007cccf4b173fbaa50dee2e6cd",
+  "primary_version": "1.75",
+  "product_code": "A3958",
+  "product_component": "ALL",
+  "product_names": [
+    "A30i"
+  ],
+  "rel_path": "A3958/A3958_Global_20241115_ac0c-0ff52651_V1.69.ufw",
+  "sha256": "335fe2f9a55cc86167fb3f912b58289139484c32d5682ab629359ea72e45c4a4",
+  "size": 1943744,
+  "sources": [
+    {
+      "change_log": "【Test】3958_全球_ v1.69_非debug提测版本",
+      "env": "ci",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 5,
+        "base_version": "",
+        "desc": "",
+        "file_name": "A3958_Global_20241115_ac0c-0ff52651_V1.69.ufw",
+        "instruction_set": null,
+        "ios_upgrade_time": 5,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-ci.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1733807598,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1733807581719444_A3958_Global_20241115_ac0c-0ff52651_V1.69.ufw",
+      "version": "1.75"
+    }
+  ],
+  "urls": [
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1733807581719444_A3958_Global_20241115_ac0c-0ff52651_V1.69.ufw"
+  ],
+  "versions_seen": [
+    "1.75"
+  ]
+}

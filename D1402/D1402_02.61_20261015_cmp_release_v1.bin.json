@@ -1,0 +1,46 @@
+{
+  "envs_seen": [
+    "cn-ci"
+  ],
+  "file_name": "D1402_02.61_20261015_cmp_release_v1.bin",
+  "latest_update_time": 1792460855,
+  "md5": "260e3e196483aa0c2d4bbe312ddd6147",
+  "primary_version": "2.62",
+  "product_code": "D1402",
+  "product_component": "ALL",
+  "product_names": [
+    "soundcore Space 2"
+  ],
+  "rel_path": "D1402/D1402_02.61_20261015_cmp_release_v1.bin",
+  "sha256": "93180edb636770f874c2358cda54408e51f5bb6afd893141565ad8be7dfec285",
+  "size": 2166582,
+  "sources": [
+    {
+      "change_log": "【Test】2.61测试版本",
+      "env": "cn-ci",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 10,
+        "base_version": "",
+        "desc": "",
+        "file_name": "D1402_02.61_20261015_cmp_release_v1.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 10,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-api-ci.anker-in.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1792460855,
+      "url": "https://cn-soundcore.oss-cn-shenzhen.aliyuncs.com/upgrade/ci/1792460851781434_D1402_02.61_20261015_cmp_release_v1.bin",
+      "version": "2.62"
+    }
+  ],
+  "urls": [
+    "https://cn-soundcore.oss-cn-shenzhen.aliyuncs.com/upgrade/ci/1792460851781434_D1402_02.61_20261015_cmp_release_v1.bin"
+  ],
+  "versions_seen": [
+    "2.62"
+  ]
+}

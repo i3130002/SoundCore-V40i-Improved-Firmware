@@ -1,0 +1,46 @@
+{
+  "envs_seen": [
+    "ci"
+  ],
+  "file_name": "A3952_20211026_343c5d53_0.4.5.8.bin",
+  "latest_update_time": 1713784637,
+  "md5": "7af8f106fafa6f30583a869b5c2d9e00",
+  "primary_version": "4.93",
+  "product_code": "A3952",
+  "product_component": "ALL",
+  "product_names": [
+    "Liberty 3 Pro"
+  ],
+  "rel_path": "A3952/A3952_20211026_343c5d53_0.4.5.8.bin",
+  "sha256": "dc917ea151d5625d828a485ac3e5ebb8ad776279f5308adaa454923b10d96f85",
+  "size": 2345788,
+  "sources": [
+    {
+      "change_log": "【Test】4.93",
+      "env": "ci",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 5,
+        "base_version": "",
+        "desc": "",
+        "file_name": "A3952_20211026_343c5d53_0.4.5.8.bin",
+        "instruction_set": null,
+        "ios_upgrade_time": 5,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-ci.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1713784637,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1691032156492326_A3952_20211026_343c5d53_0.4.5.8.bin",
+      "version": "4.93"
+    }
+  ],
+  "urls": [
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1691032156492326_A3952_20211026_343c5d53_0.4.5.8.bin"
+  ],
+  "versions_seen": [
+    "4.93"
+  ]
+}

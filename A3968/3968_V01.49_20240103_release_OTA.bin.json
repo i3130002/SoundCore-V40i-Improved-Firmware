@@ -1,0 +1,46 @@
+{
+  "envs_seen": [
+    "beta"
+  ],
+  "file_name": "3968_V01.49_20240103_release_OTA.bin",
+  "latest_update_time": 1705374653,
+  "md5": "987c6822b3d5181967e31d02245d6572",
+  "primary_version": "1.49",
+  "product_code": "A3968",
+  "product_component": "ALL",
+  "product_names": [
+    "Sport X20"
+  ],
+  "rel_path": "A3968/3968_V01.49_20240103_release_OTA.bin",
+  "sha256": "c71b1808cd8ee556a87efaa42c9f26fa385cdc98dcda5f97beb491419346b028",
+  "size": 1220703,
+  "sources": [
+    {
+      "change_log": "【Beta】1.49 版本升级",
+      "env": "beta",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 3,
+        "base_version": "",
+        "desc": "",
+        "file_name": "3968_V01.49_20240103_release_OTA.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 3,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-beta.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1705374653,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/dev/1705374645154683_3968_V01.49_20240103_release_OTA.bin",
+      "version": "1.49"
+    }
+  ],
+  "urls": [
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/dev/1705374645154683_3968_V01.49_20240103_release_OTA.bin"
+  ],
+  "versions_seen": [
+    "1.49"
+  ]
+}

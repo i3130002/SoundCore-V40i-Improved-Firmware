@@ -1,0 +1,46 @@
+{
+  "envs_seen": [
+    "ci"
+  ],
+  "file_name": "OTA_D1203_Pro_ChargingCase_20261103_571f0e2c_55ebdc52_V01.56_Release.fot",
+  "latest_update_time": 1798443412,
+  "md5": "f427b34582e48e9aa3aaddfb57697ca6",
+  "primary_version": "1.56",
+  "product_code": "D1203",
+  "product_component": "D1203-Box",
+  "product_names": [
+    "Liberty 5 Pro"
+  ],
+  "rel_path": "D1203/OTA_D1203_Pro_ChargingCase_20261103_571f0e2c_55ebdc52_V01.56_Release.fot",
+  "sha256": "0f462b7adfc50bb53513cc87c28bea45db2cccc29a2006953c984d61873faac6",
+  "size": 1803264,
+  "sources": [
+    {
+      "change_log": "【Test】CI-SU测试盒子OTA通道pro盒子v156",
+      "env": "ci",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 5,
+        "base_version": "",
+        "desc": "",
+        "file_name": "OTA_D1203_Pro_ChargingCase_20261103_571f0e2c_55ebdc52_V01.56_Release.fot",
+        "instruction_set": null,
+        "ios_upgrade_time": 10,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-ci.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1798443412,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1794563890583370_OTA_D1203_Pro_ChargingCase_20261103_571f0e2c_55ebdc52_V01.56_Release.fot",
+      "version": "1.56"
+    }
+  ],
+  "urls": [
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1794563890583370_OTA_D1203_Pro_ChargingCase_20261103_571f0e2c_55ebdc52_V01.56_Release.fot"
+  ],
+  "versions_seen": [
+    "1.56"
+  ]
+}

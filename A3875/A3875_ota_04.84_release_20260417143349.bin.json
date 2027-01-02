@@ -1,0 +1,46 @@
+{
+  "envs_seen": [
+    "ci"
+  ],
+  "file_name": "A3875_ota_04.84_release_20260417143349.bin",
+  "latest_update_time": 1776408308,
+  "md5": "ae80e9215409d8a0f722f3b9afa8d405",
+  "primary_version": "4.84",
+  "product_code": "A3875",
+  "product_component": "ALL",
+  "product_names": [
+    "AeroFit 2 Pro"
+  ],
+  "rel_path": "A3875/A3875_ota_04.84_release_20260417143349.bin",
+  "sha256": "f256b77f21d326d8313cacbcb834c30440b9f382f5d2ad80f2ca3aefe19d8155",
+  "size": 1517046,
+  "sources": [
+    {
+      "change_log": "【Test】A3875_V4.84",
+      "env": "ci",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 10,
+        "base_version": "",
+        "desc": "",
+        "file_name": "A3875_ota_04.84_release_20260417143349.bin",
+        "instruction_set": null,
+        "ios_upgrade_time": 10,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-ci.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1776408308,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1776408298207130_A3875_ota_04.84_release_20260417143349.bin",
+      "version": "4.84"
+    }
+  ],
+  "urls": [
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1776408298207130_A3875_ota_04.84_release_20260417143349.bin"
+  ],
+  "versions_seen": [
+    "4.84"
+  ]
+}

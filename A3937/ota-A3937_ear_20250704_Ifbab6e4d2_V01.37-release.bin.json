@@ -1,0 +1,92 @@
+{
+  "envs_seen": [
+    "eu",
+    "global",
+    "ci"
+  ],
+  "file_name": "ota-A3937_ear_20250704_Ifbab6e4d2_V01.37-release.bin",
+  "latest_update_time": 1754884552,
+  "md5": "e2cec28a0cffb5554b9b0891ba514ac9",
+  "primary_version": "01.37",
+  "product_code": "A3937",
+  "product_component": "ALL",
+  "product_names": [
+    "soundcore P41i"
+  ],
+  "rel_path": "A3937/ota-A3937_ear_20250704_Ifbab6e4d2_V01.37-release.bin",
+  "sha256": "1592818cde8729de440e7359a97c5c2ecd2b4698da98039d199a9d16ffbbf925",
+  "size": 1075290,
+  "sources": [
+    {
+      "change_log": "Sound quality upgrade",
+      "env": "eu",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 0,
+        "base_version": "",
+        "desc": "",
+        "file_name": "ota-A3937_ear_20250704_Ifbab6e4d2_V01.37-release.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 0,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-eu.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1754884552,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1752229679164140_ota-A3937_ear_20250704_Ifbab6e4d2_V01.37-release.bin",
+      "version": "01.37"
+    },
+    {
+      "change_log": "Sound quality upgrade",
+      "env": "global",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 0,
+        "base_version": "",
+        "desc": "",
+        "file_name": "ota-A3937_ear_20250704_Ifbab6e4d2_V01.37-release.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 0,
+        "require_box_version": ""
+      },
+      "host": "https://speaker.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1754884552,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1752229679164140_ota-A3937_ear_20250704_Ifbab6e4d2_V01.37-release.bin",
+      "version": "01.37"
+    },
+    {
+      "change_log": "【Test】A3937 Alpha专用渠道固件v01.37",
+      "env": "ci",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 10,
+        "base_version": "",
+        "desc": "",
+        "file_name": "ota-A3937_ear_20250704_Ifbab6e4d2_V01.37-release.bin",
+        "instruction_set": null,
+        "ios_upgrade_time": 10,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-ci.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1751618456,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1751618447993174_ota-A3937_ear_20250704_Ifbab6e4d2_V01.37-release.bin",
+      "version": "01.38"
+    }
+  ],
+  "urls": [
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1752229679164140_ota-A3937_ear_20250704_Ifbab6e4d2_V01.37-release.bin",
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1751618447993174_ota-A3937_ear_20250704_Ifbab6e4d2_V01.37-release.bin"
+  ],
+  "versions_seen": [
+    "01.37",
+    "01.38"
+  ]
+}

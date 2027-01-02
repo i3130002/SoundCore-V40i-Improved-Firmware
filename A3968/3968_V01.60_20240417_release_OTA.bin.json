@@ -1,0 +1,46 @@
+{
+  "envs_seen": [
+    "cn"
+  ],
+  "file_name": "3968_V01.60_20240417_release_OTA.bin",
+  "latest_update_time": 1713860935,
+  "md5": "8598f48e4ad8e8b1ca12293e180e002a",
+  "primary_version": "1.60",
+  "product_code": "A3968",
+  "product_component": "ALL",
+  "product_names": [
+    "Sport X20"
+  ],
+  "rel_path": "A3968/3968_V01.60_20240417_release_OTA.bin",
+  "sha256": "6f9f5c4b75de1efe7bb18a620d24fe9741d0b0b51bd065ea47e8e0f5a3dd4dbf",
+  "size": 1267460,
+  "sources": [
+    {
+      "change_log": "fix bugs",
+      "env": "cn",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 0,
+        "base_version": "",
+        "desc": "",
+        "file_name": "3968_V01.60_20240417_release_OTA.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 0,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-api.anker-in.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1713860935,
+      "url": "https://cn-soundcore.oss-accelerate.aliyuncs.com/upgrade/prod/1713860754724_3968_V01.60_20240417_release_OTA.bin",
+      "version": "1.60"
+    }
+  ],
+  "urls": [
+    "https://cn-soundcore.oss-accelerate.aliyuncs.com/upgrade/prod/1713860754724_3968_V01.60_20240417_release_OTA.bin"
+  ],
+  "versions_seen": [
+    "1.60"
+  ]
+}

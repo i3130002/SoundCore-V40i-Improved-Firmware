@@ -1,0 +1,46 @@
+{
+  "envs_seen": [
+    "ci"
+  ],
+  "file_name": "OTA_Soundcore_Life_P3i-SDK6.5.1.45-V30.19-release-20230704_2.bin",
+  "latest_update_time": 1688612109,
+  "md5": "80c06bd47aa6ae650a6191e01bb3a98c",
+  "primary_version": "30.66",
+  "product_code": "A3993",
+  "product_component": "ALL",
+  "product_names": [
+    "Life P3i"
+  ],
+  "rel_path": "A3993/OTA_Soundcore_Life_P3i-SDK6.5.1.45-V30.19-release-20230704_2.bin",
+  "sha256": "cd4df06f351d91d2b3c6e116cab198bc934ad6aa57b8f87cf75621d948613e6b",
+  "size": 650282,
+  "sources": [
+    {
+      "change_log": "The man behind Russia’s mercenary rebellion has seemingly resurfaced, appealing to the public for support that showed signs of weakening but not evaporating after days of Kremlin attacks. \n\nWagner chief Yevgeny Prigozhin appeared to hint Monday that his fighters will soon return to the front lines of the war in Ukraine, as mystery continued to swirl over their fate after the short-lived mutiny that posed an unprecedented challenge to President Vladimir Putin. \n\nThe mercenary leader’s first apparent comments in a week came as the embattled Russian leadership worked hard to project order and unity.\n\nBut in a pair of public opinion surveys and a video of young Russians, there were signs that Prigozhin retained some public backing in spite of his armed insurrection and speculation about a crackdown in its wake.\n\n'We need your support'\nAn audio recording attributed to the Wagner chief was shared Monday by a Telegram channel that’s supportive of the Russian mercenaries and has shared material featuring Prigozhin in the past.\n\nIn it, a man with a voice very similar to Prigozhin and in his signature style says that “in the near future,” people will see “our next victories at the front.” \n\n“I want you to understand that our ‘March of Justice’ was aimed at fighting traitors and mobilizing our society,” the recording says, referring to the name Prigozhin used for his revolt. “And I think we have achieved a lot of it.” \n\n“Today more than ever we need your support. Thank you for that,” the recording says, without elaborating. \n\nThere were no details given about Prigozhin’s whereabouts or those of the tens of thousands of his mercenary fighters. \n\nNBC News could not authenticate the audio message. ",
+      "env": "ci",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 10,
+        "base_version": "",
+        "desc": "",
+        "file_name": "OTA_Soundcore_Life_P3i-SDK6.5.1.45-V30.19-release-20230704   2.bin",
+        "instruction_set": null,
+        "ios_upgrade_time": 10,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-ci.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1688612109,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1688537487917428_OTA_Soundcore_Life_P3i-SDK6.5.1.45-V30.19-release-20230704   2.bin",
+      "version": "30.66"
+    }
+  ],
+  "urls": [
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1688537487917428_OTA_Soundcore_Life_P3i-SDK6.5.1.45-V30.19-release-20230704   2.bin"
+  ],
+  "versions_seen": [
+    "30.66"
+  ]
+}

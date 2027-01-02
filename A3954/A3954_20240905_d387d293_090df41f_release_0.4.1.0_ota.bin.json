@@ -1,0 +1,69 @@
+{
+  "envs_seen": [
+    "beta",
+    "cn-beta"
+  ],
+  "file_name": "A3954_20240905_d387d293_090df41f_release_0.4.1.0_ota.bin",
+  "latest_update_time": 1726115328,
+  "md5": "295bf66c3585c2b4c7606553dd3ff5c0",
+  "primary_version": "4.10",
+  "product_code": "A3954",
+  "product_component": "ALL",
+  "product_names": [
+    "soundcore Liberty 4pro"
+  ],
+  "rel_path": "A3954/A3954_20240905_d387d293_090df41f_release_0.4.1.0_ota.bin",
+  "sha256": "67f71cb97cd197d538ce7b78e36db5904ad9d1d9295b94a039fcaea4051ff17c",
+  "size": 1783470,
+  "sources": [
+    {
+      "change_log": "Important Update Available\nWe recommend upgrading for the best experience. This update includes:\n1.Spatial Audio\n2.Easy Chat\n3.Transparency Mode\n4.Wind Noise Reduction\n The charging case firmware has also been updated.",
+      "env": "beta",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 10,
+        "base_version": "",
+        "desc": "",
+        "file_name": "A3954_20240905_d387d293_090df41f_release_0.4.1.0_ota.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 10,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-beta.eufylife.com",
+      "is_forced": true,
+      "queried_version": "0.00",
+      "update_time": 1726114835,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/dev/1726114022552695_A3954_20240905_d387d293_090df41f_release_0.4.1.0_ota.bin",
+      "version": "4.10"
+    },
+    {
+      "change_log": "Important Update Available\nWe recommend upgrading for the best experience. This update includes:\n1.Spatial Audio\n2.Easy Chat\n3.Transparency Mode\n4.Wind Noise Reduction\n The charging case firmware has also been updated.",
+      "env": "cn-beta",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 10,
+        "base_version": "",
+        "desc": "",
+        "file_name": "A3954_20240905_d387d293_090df41f_release_0.4.1.0_ota.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 10,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-api-beta.anker-in.com",
+      "is_forced": true,
+      "queried_version": "0.00",
+      "update_time": 1726115328,
+      "url": "https://cn-soundcore.oss-accelerate.aliyuncs.com/upgrade/beta/1726115228409_A3954_20240905_d387d293_090df41f_release_0.4.1.0_ota.bin",
+      "version": "4.10"
+    }
+  ],
+  "urls": [
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/dev/1726114022552695_A3954_20240905_d387d293_090df41f_release_0.4.1.0_ota.bin",
+    "https://cn-soundcore.oss-accelerate.aliyuncs.com/upgrade/beta/1726115228409_A3954_20240905_d387d293_090df41f_release_0.4.1.0_ota.bin"
+  ],
+  "versions_seen": [
+    "4.10"
+  ]
+}

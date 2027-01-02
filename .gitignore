@@ -1,0 +1,4 @@
+.scan_state.json
+__pycache__/
+*.part
+*.tmp

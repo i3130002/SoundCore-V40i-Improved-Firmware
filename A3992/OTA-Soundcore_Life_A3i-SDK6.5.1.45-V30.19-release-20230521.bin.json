@@ -1,0 +1,46 @@
+{
+  "envs_seen": [
+    "ci"
+  ],
+  "file_name": "OTA-Soundcore_Life_A3i-SDK6.5.1.45-V30.19-release-20230521.bin",
+  "latest_update_time": 1689229317,
+  "md5": "16cbf2a2c31df7b4470e1bc6ad624c4e",
+  "primary_version": "30.88",
+  "product_code": "A3992",
+  "product_component": "ALL",
+  "product_names": [
+    "Life A3i"
+  ],
+  "rel_path": "A3992/OTA-Soundcore_Life_A3i-SDK6.5.1.45-V30.19-release-20230521.bin",
+  "sha256": "f51dc7f364dbaada14fb204552903d0d60d29020ddb7aac59440491a800c1512",
+  "size": 649733,
+  "sources": [
+    {
+      "change_log": "【Test】3992C _带life-- 30.19正式版本ota，7月4日下午，国家主席习近平在北京以视频方式出席上海合作组织成员国元首理事会第二十三次会议并发表题为《牢记初心使命 坚持团结协作 实现更大发展》的重要讲话。\n新华社记者 李学仁摄7月4日下午，国家主席习近平在北京以视频方式出席上海合作组织成员国元首理事会第二十三次会议并发表题为《牢记初心使命 坚持团结协作 实现更大发展》的重要讲话。\n　　新华社记者 李学仁摄7月4日下午，国家主席习近平在北京以视频方式出席上海合作组织成员国元首理事会第二十三次会议并发表题为《牢记初心使命 坚持团结协作 实现更大发展》的重要讲话。\n　　新华社记者 李学仁摄7月4日下午，国家主席习近平在北京以视频方式出席上海合作组织成员国元首理事会第二十三次会议并发表题为《牢记初心使命 坚持团结协作 实现更大发展》的重要讲话。\n　　新华社记者 李学仁摄7月4日下午，国家主席习近平在北京以视频方式出席上海合作组织成员国元首理事会第二十三次会议并发表题为《牢记初心使命 坚持团结协作 实现更大发展》的重要讲话。\n　　新华社记者 李学仁摄7月4日下午，国家主席习近平在北京以视频方式出席上海合作组织成员国元首理事会第二十三次会议并发表题为《牢记初心使命 坚持团结协作 实现更大发展》的重要讲话。\n　　新华社记者 李学仁摄7月4日下午，国家主席习近平在北京以视频方式出席上海合作组织成员国元首理事会第二十三次会议并发表题为《牢记初心使命 坚持团结协作 实现更大发展》的重要讲话。\n　　新华社记者 李学仁摄",
+      "env": "ci",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 3,
+        "base_version": "",
+        "desc": "",
+        "file_name": "OTA-Soundcore_Life_A3i-SDK6.5.1.45-V30.19-release-20230521.bin",
+        "instruction_set": null,
+        "ios_upgrade_time": 3,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-ci.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1689229317,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1684744055621817_OTA-Soundcore_Life_A3i-SDK6.5.1.45-V30.19-release-20230521.bin",
+      "version": "30.88"
+    }
+  ],
+  "urls": [
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1684744055621817_OTA-Soundcore_Life_A3i-SDK6.5.1.45-V30.19-release-20230521.bin"
+  ],
+  "versions_seen": [
+    "30.88"
+  ]
+}

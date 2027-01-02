@@ -1,0 +1,46 @@
+{
+  "envs_seen": [
+    "cn"
+  ],
+  "file_name": "D1206_E_BES2710Y_V461_RLS_20260918_OTA.bin",
+  "latest_update_time": 1790049799,
+  "md5": "37d1cc54ea9fb0087e51c2f968550b50",
+  "primary_version": "4.61",
+  "product_code": "D1206",
+  "product_component": "ALL",
+  "product_names": [
+    "Liberty Buds 2"
+  ],
+  "rel_path": "D1206/D1206_E_BES2710Y_V461_RLS_20260918_OTA.bin",
+  "sha256": "4f88023c7dce3ad861acc290a96f0652c93a398edb087d4078fd95c4fdf6c944",
+  "size": 2290673,
+  "sources": [
+    {
+      "change_log": "Bug fixes and user experience optimization",
+      "env": "cn",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 5,
+        "base_version": "",
+        "desc": "",
+        "file_name": "D1206_E_BES2710Y_V461_RLS_20260918_OTA.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 5,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-api.anker-in.com",
+      "is_forced": true,
+      "queried_version": "0.00",
+      "update_time": 1790049799,
+      "url": "https://cn-soundcore.oss-cn-shenzhen.aliyuncs.com/upgrade/prod/1790040942991979_D1206_E_BES2710Y_V461_RLS_20260918_OTA.bin",
+      "version": "4.61"
+    }
+  ],
+  "urls": [
+    "https://cn-soundcore.oss-cn-shenzhen.aliyuncs.com/upgrade/prod/1790040942991979_D1206_E_BES2710Y_V461_RLS_20260918_OTA.bin"
+  ],
+  "versions_seen": [
+    "4.61"
+  ]
+}

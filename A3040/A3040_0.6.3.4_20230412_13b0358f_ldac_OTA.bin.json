@@ -1,0 +1,92 @@
+{
+  "envs_seen": [
+    "eu",
+    "global",
+    "cn"
+  ],
+  "file_name": "A3040_0.6.3.4_20230412_13b0358f_ldac_OTA.bin",
+  "latest_update_time": 1684142764,
+  "md5": "18442704479516840378971d44feb88a",
+  "primary_version": "6.34",
+  "product_code": "A3040",
+  "product_component": "ALL",
+  "product_names": [
+    "Space Q45",
+    "Soundcore Space Q45"
+  ],
+  "rel_path": "A3040/A3040_0.6.3.4_20230412_13b0358f_ldac_OTA.bin",
+  "sha256": "6cecb826700505466f3c979e1aa145bc049813ae44cb0186821df5872106620f",
+  "size": 2300748,
+  "sources": [
+    {
+      "change_log": "Fixed and optimized the known problems\n",
+      "env": "eu",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 10,
+        "base_version": "",
+        "desc": "",
+        "file_name": "A3040_0.6.3.4_20230412_13b0358f_ldac_OTA.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 10,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-eu.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1684142663,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1681900525768957_A3040_0.6.3.4_20230412_13b0358f_ldac_OTA.bin",
+      "version": "6.34"
+    },
+    {
+      "change_log": "Fixed and optimized the known problems\n",
+      "env": "global",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 10,
+        "base_version": "",
+        "desc": "",
+        "file_name": "A3040_0.6.3.4_20230412_13b0358f_ldac_OTA.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 10,
+        "require_box_version": ""
+      },
+      "host": "https://speaker.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1684142663,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1681900525768957_A3040_0.6.3.4_20230412_13b0358f_ldac_OTA.bin",
+      "version": "6.34"
+    },
+    {
+      "change_log": "Fixed and optimized the known problems\n",
+      "env": "cn",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 10,
+        "base_version": "",
+        "desc": "",
+        "file_name": "A3040_0.6.3.4_20230412_13b0358f_ldac_OTA.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 10,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-api.anker-in.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1684142764,
+      "url": "https://cn-soundcore.oss-accelerate.aliyuncs.com/upgrade/prod/1681904089274_A3040_0.6.3.4_20230412_13b0358f_ldac_OTA.bin",
+      "version": "6.34"
+    }
+  ],
+  "urls": [
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1681900525768957_A3040_0.6.3.4_20230412_13b0358f_ldac_OTA.bin",
+    "https://cn-soundcore.oss-accelerate.aliyuncs.com/upgrade/prod/1681904089274_A3040_0.6.3.4_20230412_13b0358f_ldac_OTA.bin"
+  ],
+  "versions_seen": [
+    "6.34"
+  ]
+}

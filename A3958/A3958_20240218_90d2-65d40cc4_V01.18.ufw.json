@@ -1,0 +1,46 @@
+{
+  "envs_seen": [
+    "beta"
+  ],
+  "file_name": "A3958_20240218_90d2-65d40cc4_V01.18.ufw",
+  "latest_update_time": 1708683670,
+  "md5": "c86b74e0a3ae34acd7697afa50bd6401",
+  "primary_version": "1.57",
+  "product_code": "A3958",
+  "product_component": "ALL",
+  "product_names": [
+    "A3958"
+  ],
+  "rel_path": "A3958/A3958_20240218_90d2-65d40cc4_V01.18.ufw",
+  "sha256": "3639b18dfaa2db956161fc133257fd3c4f9dfd4502f53f289531375b04081a75",
+  "size": 1916896,
+  "sources": [
+    {
+      "change_log": "【BETA】A3958_V1.18_非debug提测版本",
+      "env": "beta",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 5,
+        "base_version": "",
+        "desc": "",
+        "file_name": "A3958_20240218_90d2-65d40cc4_V01.18.ufw",
+        "instruction_set": [],
+        "ios_upgrade_time": 5,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-beta.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1708683670,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/dev/1708488231759502_A3958_20240218_90d2-65d40cc4_V01.18.ufw",
+      "version": "1.57"
+    }
+  ],
+  "urls": [
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/dev/1708488231759502_A3958_20240218_90d2-65d40cc4_V01.18.ufw"
+  ],
+  "versions_seen": [
+    "1.57"
+  ]
+}

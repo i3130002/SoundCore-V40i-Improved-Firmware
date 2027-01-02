@@ -1,0 +1,69 @@
+{
+  "envs_seen": [
+    "beta",
+    "cn-beta"
+  ],
+  "file_name": "ota_patch_2_0_4m_BLOSV-A3872-SDK6.5.5.1-V01.30-release-20230906_0958_TONE.bin",
+  "latest_update_time": 1694054424,
+  "md5": "fac9359813669e6d242f3619be83cc3c",
+  "primary_version": "1.30",
+  "product_code": "A3872",
+  "product_component": "ALL",
+  "product_names": [
+    "AeroFit"
+  ],
+  "rel_path": "A3872/ota_patch_2_0_4m_BLOSV-A3872-SDK6.5.5.1-V01.30-release-20230906_0958_TONE.bin",
+  "sha256": "3ceaf6f9249b1db7a7d22719f35a3bb573420f40eab8782c244abc5388f17930",
+  "size": 828921,
+  "sources": [
+    {
+      "change_log": "1. Improve the default sound quality\n2. Improve the 3D surround sound\n3. Improve the touch control tone and delay issue.",
+      "env": "beta",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 10,
+        "base_version": "",
+        "desc": "",
+        "file_name": "ota_patch_2_0_4m_BLOSV-A3872-SDK6.5.5.1-V01.30-release-20230906_0958_TONE.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 10,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-beta.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1694054424,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/dev/1694054091454986_ota_patch_2_0_4m_BLOSV-A3872-SDK6.5.5.1-V01.30-release-20230906_0958_TONE.bin",
+      "version": "1.30"
+    },
+    {
+      "change_log": "1. 优化默认音质\n2. 优化3D环绕音效\n3. 优化touch提示音逻辑和延迟问题",
+      "env": "cn-beta",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 10,
+        "base_version": "",
+        "desc": "",
+        "file_name": "ota_patch_2_0_4m_BLOSV-A3872-SDK6.5.5.1-V01.30-release-20230906_0958_TONE.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 10,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-api-beta.anker-in.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1694008682,
+      "url": "https://cn-soundcore.oss-accelerate.aliyuncs.com/upgrade/beta/1694007229771_ota_patch_2_0_4m_BLOSV-A3872-SDK6.5.5.1-V01.30-release-20230906_0958_TONE.bin",
+      "version": "1.30"
+    }
+  ],
+  "urls": [
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/dev/1694054091454986_ota_patch_2_0_4m_BLOSV-A3872-SDK6.5.5.1-V01.30-release-20230906_0958_TONE.bin",
+    "https://cn-soundcore.oss-accelerate.aliyuncs.com/upgrade/beta/1694007229771_ota_patch_2_0_4m_BLOSV-A3872-SDK6.5.5.1-V01.30-release-20230906_0958_TONE.bin"
+  ],
+  "versions_seen": [
+    "1.30"
+  ]
+}

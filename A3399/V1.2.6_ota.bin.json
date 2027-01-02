@@ -1,0 +1,139 @@
+{
+  "envs_seen": [
+    "global",
+    "cn",
+    "eu",
+    "cn-ci",
+    "ci"
+  ],
+  "file_name": "V1.2.6_ota.bin",
+  "latest_update_time": 1677047361,
+  "md5": "d883ee5f01c08956199467d6cfedd03e",
+  "primary_version": "1.2.6",
+  "product_code": "A3399",
+  "product_component": "ALL",
+  "product_names": [
+    "Rave Party 2",
+    "Soundcore Rave Party 2"
+  ],
+  "rel_path": "A3399/V1.2.6_ota.bin",
+  "sha256": "bb23e34d75668cc89cd283e422643df0ba2337073410299797ed109e1e4c193f",
+  "size": 2962432,
+  "sources": [
+    {
+      "change_log": "Fix bugs.",
+      "env": "global",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 10,
+        "base_version": "",
+        "desc": "",
+        "file_name": "V1.2.6_ota.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 15,
+        "require_box_version": ""
+      },
+      "host": "https://speaker.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1677047298,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1673490153288819_V1.2.6_ota.bin",
+      "version": "1.2.6"
+    },
+    {
+      "change_log": "Fix bugs.",
+      "env": "cn",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 10,
+        "base_version": "",
+        "desc": "",
+        "file_name": "V1.2.6_ota.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 15,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-api.anker-in.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1677047361,
+      "url": "https://cn-soundcore.oss-accelerate.aliyuncs.com/upgrade/prod/1673490204164_V1.2.6_ota.bin",
+      "version": "1.2.6"
+    },
+    {
+      "change_log": "Fix bugs.",
+      "env": "eu",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 10,
+        "base_version": "",
+        "desc": "",
+        "file_name": "V1.2.6_ota.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 15,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-eu.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1677047298,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1673490153288819_V1.2.6_ota.bin",
+      "version": "1.2.6"
+    },
+    {
+      "change_log": "【Test】【测试环境】ci测试：V1.2.6-20230105",
+      "env": "cn-ci",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 10,
+        "base_version": "",
+        "desc": "",
+        "file_name": "V1.2.6_ota.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 15,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-api-ci.anker-in.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1672885270,
+      "url": "https://cn-soundcore.oss-accelerate.aliyuncs.com/upgrade/ci/1672885244747_V1.2.6_ota.bin",
+      "version": "21.2.6"
+    },
+    {
+      "change_log": "【Test】【测试环境】ci测试：V1.2.6-20230105",
+      "env": "ci",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 10,
+        "base_version": "",
+        "desc": "",
+        "file_name": "V1.2.6_ota.bin",
+        "instruction_set": null,
+        "ios_upgrade_time": 15,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-ci.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1672885375,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1672885307003496_V1.2.6_ota.bin",
+      "version": "21.2.6"
+    }
+  ],
+  "urls": [
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1673490153288819_V1.2.6_ota.bin",
+    "https://cn-soundcore.oss-accelerate.aliyuncs.com/upgrade/prod/1673490204164_V1.2.6_ota.bin",
+    "https://cn-soundcore.oss-accelerate.aliyuncs.com/upgrade/ci/1672885244747_V1.2.6_ota.bin",
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1672885307003496_V1.2.6_ota.bin"
+  ],
+  "versions_seen": [
+    "1.2.6",
+    "21.2.6"
+  ]
+}

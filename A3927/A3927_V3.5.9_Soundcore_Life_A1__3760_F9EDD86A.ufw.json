@@ -1,0 +1,46 @@
+{
+  "envs_seen": [
+    "ci"
+  ],
+  "file_name": "A3927_V3.5.9_Soundcore_Life_A1__3760_F9EDD86A.ufw",
+  "latest_update_time": 1680582511,
+  "md5": "59e3d97194c0bea40313b019e38fcb59",
+  "primary_version": "4.88",
+  "product_code": "A3927",
+  "product_component": "ALL",
+  "product_names": [
+    "Life A1"
+  ],
+  "rel_path": "A3927/A3927_V3.5.9_Soundcore_Life_A1__3760_F9EDD86A.ufw",
+  "sha256": "661429da607ce41305a350bd5290c8e57e6303c34749328d8e7027e03143caa8",
+  "size": 1231584,
+  "sources": [
+    {
+      "change_log": "实际OTA包布置的为3.59 的版本",
+      "env": "ci",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 3,
+        "base_version": "",
+        "desc": "",
+        "file_name": "A3927_V3.5.9_Soundcore_Life_A1 _3760_F9EDD86A.ufw",
+        "instruction_set": null,
+        "ios_upgrade_time": 3,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-ci.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1680582511,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1680582475576861_A3927_V3.5.9_Soundcore_Life_A1 _3760_F9EDD86A.ufw",
+      "version": "4.88"
+    }
+  ],
+  "urls": [
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1680582475576861_A3927_V3.5.9_Soundcore_Life_A1 _3760_F9EDD86A.ufw"
+  ],
+  "versions_seen": [
+    "4.88"
+  ]
+}

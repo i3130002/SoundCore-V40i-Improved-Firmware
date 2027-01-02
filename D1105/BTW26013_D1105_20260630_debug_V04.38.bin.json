@@ -1,0 +1,46 @@
+{
+  "envs_seen": [
+    "cn-beta"
+  ],
+  "file_name": "BTW26013_D1105_20260630_debug_V04.38.bin",
+  "latest_update_time": 1785132955,
+  "md5": "287d161478622efabfe734fed94b2a38",
+  "primary_version": "04.38",
+  "product_code": "D1105",
+  "product_component": "ALL",
+  "product_names": [
+    "AeroClip 2"
+  ],
+  "rel_path": "D1105/BTW26013_D1105_20260630_debug_V04.38.bin",
+  "sha256": "d57a32e3ebd1d8a5fac1b5412e1df3cec9c1f0e2d0a2572e99c2ec301265a1f4",
+  "size": 1226999,
+  "sources": [
+    {
+      "change_log": "【Beta】耳机v04.38版本",
+      "env": "cn-beta",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 5,
+        "base_version": "",
+        "desc": "",
+        "file_name": "BTW26013_D1105_20260630_debug_V04.38.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 5,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-api-beta.anker-in.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1785132955,
+      "url": "https://cn-soundcore.oss-cn-shenzhen.aliyuncs.com/upgrade/ci/1784604040942625_BTW26013_D1105_20260630_debug_V04.38.bin",
+      "version": "04.38"
+    }
+  ],
+  "urls": [
+    "https://cn-soundcore.oss-cn-shenzhen.aliyuncs.com/upgrade/ci/1784604040942625_BTW26013_D1105_20260630_debug_V04.38.bin"
+  ],
+  "versions_seen": [
+    "04.38"
+  ]
+}

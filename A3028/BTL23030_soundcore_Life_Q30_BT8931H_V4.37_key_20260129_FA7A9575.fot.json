@@ -1,0 +1,46 @@
+{
+  "envs_seen": [
+    "ci"
+  ],
+  "file_name": "BTL23030_soundcore_Life_Q30_BT8931H_V4.37_key_20260129_FA7A9575.fot",
+  "latest_update_time": 1772095448,
+  "md5": "39d0d48b250d535ecedf2b0e55554738",
+  "primary_version": "04.97",
+  "product_code": "A3028",
+  "product_component": "ALL",
+  "product_names": [
+    "Life Q30"
+  ],
+  "rel_path": "A3028/BTL23030_soundcore_Life_Q30_BT8931H_V4.37_key_20260129_FA7A9575.fot",
+  "sha256": "815f25c1629c28e39e2514a7db098958d7a1bbd7a21a1376c5d81adbc0c88f17",
+  "size": 532992,
+  "sources": [
+    {
+      "change_log": "【Test】3028C\nBTL23030_soundcore_Life_Q30_BT8931H_V4.37_key_20260129_FA7A9575.fot",
+      "env": "ci",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 3,
+        "base_version": "",
+        "desc": "",
+        "file_name": "BTL23030_soundcore_Life_Q30_BT8931H_V4.37_key_20260129_FA7A9575.fot",
+        "instruction_set": null,
+        "ios_upgrade_time": 3,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-ci.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1772095448,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1769667744772229_BTL23030_soundcore_Life_Q30_BT8931H_V4.37_key_20260129_FA7A9575.fot",
+      "version": "04.97"
+    }
+  ],
+  "urls": [
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1769667744772229_BTL23030_soundcore_Life_Q30_BT8931H_V4.37_key_20260129_FA7A9575.fot"
+  ],
+  "versions_seen": [
+    "04.97"
+  ]
+}

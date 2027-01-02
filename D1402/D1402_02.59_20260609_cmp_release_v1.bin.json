@@ -1,0 +1,46 @@
+{
+  "envs_seen": [
+    "ci"
+  ],
+  "file_name": "D1402_02.59_20260609_cmp_release_v1.bin",
+  "latest_update_time": 1781056832,
+  "md5": "d4684104630e259eb6c394862723b890",
+  "primary_version": "2.59",
+  "product_code": "D1402",
+  "product_component": "ALL",
+  "product_names": [
+    "soundcore Space 2"
+  ],
+  "rel_path": "D1402/D1402_02.59_20260609_cmp_release_v1.bin",
+  "sha256": "8d340b7c54dcdc9f554ab86fcde85e1638c4abb9e059f79b54879eedcf10d6e5",
+  "size": 2166559,
+  "sources": [
+    {
+      "change_log": "【Test】v2.59自定义降噪",
+      "env": "ci",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 10,
+        "base_version": "",
+        "desc": "",
+        "file_name": "D1402_02.59_20260609_cmp_release_v1.bin",
+        "instruction_set": null,
+        "ios_upgrade_time": 10,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-ci.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1781056832,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1781056628593943_D1402_02.59_20260609_cmp_release_v1.bin",
+      "version": "2.59"
+    }
+  ],
+  "urls": [
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1781056628593943_D1402_02.59_20260609_cmp_release_v1.bin"
+  ],
+  "versions_seen": [
+    "2.59"
+  ]
+}

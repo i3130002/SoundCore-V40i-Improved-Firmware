@@ -1,0 +1,70 @@
+{
+  "envs_seen": [
+    "cn-ci",
+    "ci"
+  ],
+  "file_name": "A3035_20260407_ad21779f_0.6.9.4.bin.lzma.ota.bin",
+  "latest_update_time": 1778208510,
+  "md5": "ed82d6b701306543e52fa7dccdc18355",
+  "primary_version": "6.94",
+  "product_code": "A3035",
+  "product_component": "ALL",
+  "product_names": [
+    "Space One"
+  ],
+  "rel_path": "A3035/v6.94_ed82d6b7_A3035_20260407_ad21779f_0.6.9.4.bin.lzma.ota.bin",
+  "sha256": "6bcdff3a2881dd59f2d241f444e2b781a334104cd4f652300184a9079051c07b",
+  "size": 1336830,
+  "sources": [
+    {
+      "change_log": "【Test】CN6.94debug\nA3035_20260407_ad21779f_0.6.9.4.bin.lzma.ota.bin ",
+      "env": "cn-ci",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 10,
+        "base_version": "",
+        "desc": "",
+        "file_name": "A3035_20260407_ad21779f_0.6.9.4.bin.lzma.ota.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 10,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-api-ci.anker-in.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1778208510,
+      "url": "https://cn-soundcore.oss-cn-shenzhen.aliyuncs.com/upgrade/ci/1776259707694862_A3035_20260407_ad21779f_0.6.9.4.bin.lzma.ota.bin",
+      "version": "6.94"
+    },
+    {
+      "change_log": "【Test】v6.94debug\nA3035_20260407_ad21779f_0.6.9.4.bin.lzma.ota.bin  debug",
+      "env": "ci",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 5,
+        "base_version": "",
+        "desc": "",
+        "file_name": "A3035_20260407_ad21779f_0.6.9.4.bin.lzma.ota.bin",
+        "instruction_set": null,
+        "ios_upgrade_time": 5,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-ci.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1777456882,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1776259044290081_A3035_20260407_ad21779f_0.6.9.4.bin.lzma.ota.bin",
+      "version": "6.95"
+    }
+  ],
+  "urls": [
+    "https://cn-soundcore.oss-cn-shenzhen.aliyuncs.com/upgrade/ci/1776259707694862_A3035_20260407_ad21779f_0.6.9.4.bin.lzma.ota.bin",
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1776259044290081_A3035_20260407_ad21779f_0.6.9.4.bin.lzma.ota.bin"
+  ],
+  "versions_seen": [
+    "6.94",
+    "6.95"
+  ]
+}

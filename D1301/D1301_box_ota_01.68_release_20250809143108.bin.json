@@ -1,0 +1,91 @@
+{
+  "envs_seen": [
+    "eu",
+    "global",
+    "cn"
+  ],
+  "file_name": "D1301_box_ota_01.68_release_20250809143108.bin",
+  "latest_update_time": 1755609949,
+  "md5": "15c6e2c984d887eddc022bdc63d285be",
+  "primary_version": "1.68",
+  "product_code": "D1301",
+  "product_component": "D1301-Box",
+  "product_names": [
+    "Sleep A30"
+  ],
+  "rel_path": "D1301/D1301_box_ota_01.68_release_20250809143108.bin",
+  "sha256": "6f635ae34c02e55d5b7460ce15bcd7669c95f50d6b38435eded845dfaafb28d2",
+  "size": 1559644,
+  "sources": [
+    {
+      "change_log": "Optimized ANC performance in certain scenarios\nOption to disable the Sleep Detection audio control \nImproved earbud tap control experience\nUpdated Sleep Report (e.g., new Snore Report)\nOther bug fixes and experience optimizations",
+      "env": "eu",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 10,
+        "base_version": "",
+        "desc": "",
+        "file_name": "D1301_box_ota_01.68_release_20250809143108.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 10,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-eu.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1755606305,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1755523258963070_D1301_box_ota_01.68_release_20250809143108.bin",
+      "version": "1.68"
+    },
+    {
+      "change_log": "Optimized ANC performance in certain scenarios\nOption to disable the Sleep Detection audio control \nImproved earbud tap control experience\nUpdated Sleep Report (e.g., new Snore Report)\nOther bug fixes and experience optimizations",
+      "env": "global",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 10,
+        "base_version": "",
+        "desc": "",
+        "file_name": "D1301_box_ota_01.68_release_20250809143108.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 10,
+        "require_box_version": ""
+      },
+      "host": "https://speaker.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1755606305,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1755523258963070_D1301_box_ota_01.68_release_20250809143108.bin",
+      "version": "1.68"
+    },
+    {
+      "change_log": "Optimized ANC performance in certain scenarios\nOption to disable the Sleep Detection audio control \nImproved earbud tap control experience\nUpdated Sleep Report (e.g., new Snore Report)\nOther bug fixes and experience optimizations",
+      "env": "cn",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 10,
+        "base_version": "",
+        "desc": "",
+        "file_name": "D1301_box_ota_01.68_release_20250809143108.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 10,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-api.anker-in.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1755609949,
+      "url": "https://cn-soundcore.oss-cn-shenzhen.aliyuncs.com/upgrade/prod/1755606137005505_D1301_box_ota_01.68_release_20250809143108.bin",
+      "version": "1.68"
+    }
+  ],
+  "urls": [
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1755523258963070_D1301_box_ota_01.68_release_20250809143108.bin",
+    "https://cn-soundcore.oss-cn-shenzhen.aliyuncs.com/upgrade/prod/1755606137005505_D1301_box_ota_01.68_release_20250809143108.bin"
+  ],
+  "versions_seen": [
+    "1.68"
+  ]
+}

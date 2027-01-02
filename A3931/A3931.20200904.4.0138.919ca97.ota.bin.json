@@ -1,0 +1,46 @@
+{
+  "envs_seen": [
+    "beta"
+  ],
+  "file_name": "A3931.20200904.4.0138.919ca97.ota.bin",
+  "latest_update_time": 1599206467,
+  "md5": "c7317178fdc2fb03aa8164bfd19fcabc",
+  "primary_version": "10.10",
+  "product_code": "A3931",
+  "product_component": "ALL",
+  "product_names": [
+    "Soundcore Life Dot 2 NC"
+  ],
+  "rel_path": "A3931/A3931.20200904.4.0138.919ca97.ota.bin",
+  "sha256": "9993af7f62251e8645a5ea6ac21bc6fa154b409e0926877f9dcfd9143ece1667",
+  "size": 1665420,
+  "sources": [
+    {
+      "change_log": "3931-2020/09/04",
+      "env": "beta",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 5,
+        "base_version": "",
+        "desc": "",
+        "file_name": "A3931.20200904.4.0138.919ca97.ota.bin",
+        "instruction_set": null,
+        "ios_upgrade_time": 15,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-beta.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1599206467,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/dev/1599206464133077_A3931.20200904.4.0138.919ca97.ota.bin",
+      "version": "10.10"
+    }
+  ],
+  "urls": [
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/dev/1599206464133077_A3931.20200904.4.0138.919ca97.ota.bin"
+  ],
+  "versions_seen": [
+    "10.10"
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "envs_seen": [
+    "ci"
+  ],
+  "file_name": "best2300p_3028_v2.1_OTA_20210309_4e4be7dc.bin.converted.bin",
+  "latest_update_time": 1700204469,
+  "md5": "540a223a2123363bc0e42e2e3aaf095d",
+  "primary_version": "03.88",
+  "product_code": "A3029",
+  "product_component": "ALL",
+  "product_names": [
+    "Life Tune"
+  ],
+  "rel_path": "A3029/best2300p_3028_v2.1_OTA_20210309_4e4be7dc.bin.converted.bin",
+  "sha256": "a6de554790d0198bfa9761a6e93f1fc24499f53b44a823b4272831c56d6b3d35",
+  "size": 1050280,
+  "sources": [
+    {
+      "change_log": "【Test】2.1",
+      "env": "ci",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 3,
+        "base_version": "",
+        "desc": "",
+        "file_name": "best2300p_3028_v2.1_OTA_20210309_4e4be7dc.bin.converted.bin",
+        "instruction_set": null,
+        "ios_upgrade_time": 3,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-ci.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1700204469,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1700204226318993_best2300p_3028_v2.1_OTA_20210309_4e4be7dc.bin.converted.bin",
+      "version": "03.88"
+    }
+  ],
+  "urls": [
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1700204226318993_best2300p_3028_v2.1_OTA_20210309_4e4be7dc.bin.converted.bin"
+  ],
+  "versions_seen": [
+    "03.88"
+  ]
+}

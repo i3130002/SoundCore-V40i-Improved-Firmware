@@ -1,0 +1,46 @@
+{
+  "envs_seen": [
+    "cn-beta"
+  ],
+  "file_name": "A3875_ota_04.74_release_20251214000725.bin",
+  "latest_update_time": 1765961728,
+  "md5": "831b47997c596e608974d91d6533ae5b",
+  "primary_version": "4.74",
+  "product_code": "A3875",
+  "product_component": "ALL",
+  "product_names": [
+    "AeroFit 2 Pro"
+  ],
+  "rel_path": "A3875/A3875_ota_04.74_release_20251214000725.bin",
+  "sha256": "8b5bce14307efbde4231c1b580a31778553fdc4fe63aa15d5e8628576ea509eb",
+  "size": 1505649,
+  "sources": [
+    {
+      "change_log": "【Beta】For LDAC",
+      "env": "cn-beta",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 10,
+        "base_version": "",
+        "desc": "",
+        "file_name": "A3875_ota_04.74_release_20251214000725.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 10,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-api-beta.anker-in.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1765961728,
+      "url": "https://cn-soundcore.oss-cn-shenzhen.aliyuncs.com/upgrade/ci/1765961531276460_A3875_ota_04.74_release_20251214000725.bin",
+      "version": "4.74"
+    }
+  ],
+  "urls": [
+    "https://cn-soundcore.oss-cn-shenzhen.aliyuncs.com/upgrade/ci/1765961531276460_A3875_ota_04.74_release_20251214000725.bin"
+  ],
+  "versions_seen": [
+    "4.74"
+  ]
+}

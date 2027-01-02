@@ -1,0 +1,46 @@
+{
+  "envs_seen": [
+    "ci"
+  ],
+  "file_name": "OTA-Soundcore_Life_Note_3i-SDK6.5.1.38-V30.17-release-20230430.bin",
+  "latest_update_time": 1691139596,
+  "md5": "c7ee346c1cffcb96c058a7fbde4c6dde",
+  "primary_version": "30.66",
+  "product_code": "A3983",
+  "product_component": "ALL",
+  "product_names": [
+    "Rise 300"
+  ],
+  "rel_path": "A3983/OTA-Soundcore_Life_Note_3i-SDK6.5.1.38-V30.17-release-20230430.bin",
+  "sha256": "9fc116a7459a458768466c193868d30996ab4856c70895ac9388247dfe08279f",
+  "size": 648993,
+  "sources": [
+    {
+      "change_log": "【Test】A3983C_带life—v30.17验证问题包",
+      "env": "ci",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 10,
+        "base_version": "",
+        "desc": "",
+        "file_name": "OTA-Soundcore_Life_Note_3i-SDK6.5.1.38-V30.17-release-20230430.bin",
+        "instruction_set": null,
+        "ios_upgrade_time": 10,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-ci.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1691139596,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1691139542545953_OTA-Soundcore_Life_Note_3i-SDK6.5.1.38-V30.17-release-20230430.bin",
+      "version": "30.66"
+    }
+  ],
+  "urls": [
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1691139542545953_OTA-Soundcore_Life_Note_3i-SDK6.5.1.38-V30.17-release-20230430.bin"
+  ],
+  "versions_seen": [
+    "30.66"
+  ]
+}

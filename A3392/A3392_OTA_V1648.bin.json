@@ -1,0 +1,158 @@
+{
+  "envs_seen": [
+    "global",
+    "cn",
+    "eu",
+    "cn-ci",
+    "ci",
+    "cn-beta"
+  ],
+  "file_name": "A3392_OTA_V1648.bin",
+  "latest_update_time": 1602727263,
+  "md5": "cd207744b074e34216adb56583c9c04e",
+  "primary_version": "16.48",
+  "product_code": "A3392",
+  "product_component": "ALL",
+  "product_names": [
+    "Trance"
+  ],
+  "rel_path": "A3392/A3392_OTA_V1648.bin",
+  "sha256": "f5a12309c03208cb286bd2a75edc9dbfdbbf55ab6b12f5c7d2fa71916182ec76",
+  "size": 1921178,
+  "sources": [
+    {
+      "change_log": "Fix bugs.",
+      "env": "global",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 18,
+        "base_version": "",
+        "desc": "",
+        "file_name": "A3392_OTA_V1648.bin",
+        "instruction_set": null,
+        "ios_upgrade_time": 18,
+        "require_box_version": ""
+      },
+      "host": "https://speaker.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1583733205,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1578560460174290_A3392_OTA_V1648.bin",
+      "version": "16.48"
+    },
+    {
+      "change_log": "Fix bugs.",
+      "env": "cn",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 18,
+        "base_version": "",
+        "desc": "",
+        "file_name": "A3392_OTA_V1648.bin",
+        "instruction_set": null,
+        "ios_upgrade_time": 18,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-api.anker-in.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1583733205,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1578560460174290_A3392_OTA_V1648.bin",
+      "version": "16.48"
+    },
+    {
+      "change_log": "Fix bugs.",
+      "env": "eu",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 18,
+        "base_version": "",
+        "desc": "",
+        "file_name": "A3392_OTA_V1648.bin",
+        "instruction_set": null,
+        "ios_upgrade_time": 18,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-eu.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1583733205,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1578560460174290_A3392_OTA_V1648.bin",
+      "version": "16.48"
+    },
+    {
+      "change_log": "测测环境：v16.48",
+      "env": "cn-ci",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 20,
+        "base_version": "",
+        "desc": "",
+        "file_name": "A3392_OTA_V1648.bin",
+        "instruction_set": null,
+        "ios_upgrade_time": 20,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-api-ci.anker-in.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1602727263,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1602727207009620_A3392_OTA_V1648.bin",
+      "version": "17.48"
+    },
+    {
+      "change_log": "测测环境：v16.48",
+      "env": "ci",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 20,
+        "base_version": "",
+        "desc": "",
+        "file_name": "A3392_OTA_V1648.bin",
+        "instruction_set": null,
+        "ios_upgrade_time": 20,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-ci.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1602727263,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1602727207009620_A3392_OTA_V1648.bin",
+      "version": "17.48"
+    },
+    {
+      "change_log": "测测环境：v16.48",
+      "env": "cn-beta",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 20,
+        "base_version": "",
+        "desc": "",
+        "file_name": "A3392_OTA_V1648.bin",
+        "instruction_set": null,
+        "ios_upgrade_time": 20,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-api-beta.anker-in.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1602727263,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1602727207009620_A3392_OTA_V1648.bin",
+      "version": "17.48"
+    }
+  ],
+  "urls": [
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1578560460174290_A3392_OTA_V1648.bin",
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1602727207009620_A3392_OTA_V1648.bin"
+  ],
+  "versions_seen": [
+    "16.48",
+    "17.48"
+  ]
+}

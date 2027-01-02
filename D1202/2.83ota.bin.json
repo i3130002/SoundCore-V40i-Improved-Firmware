@@ -1,0 +1,46 @@
+{
+  "envs_seen": [
+    "cn"
+  ],
+  "file_name": "2.83ota.bin",
+  "latest_update_time": 1761282211,
+  "md5": "cc853874cdc027983a3725acf81764aa",
+  "primary_version": "2.83",
+  "product_code": "D1202",
+  "product_component": "ALL",
+  "product_names": [
+    "P31i"
+  ],
+  "rel_path": "D1202/2.83ota.bin",
+  "sha256": "1501ea7f9a90e844883ed90bb5bed267970be43e61da66e678223b92130e02aa",
+  "size": 541494,
+  "sources": [
+    {
+      "change_log": "Bug fixes and user experience optimization",
+      "env": "cn",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 5,
+        "base_version": "",
+        "desc": "",
+        "file_name": "2.83ota.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 5,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-api.anker-in.com",
+      "is_forced": true,
+      "queried_version": "0.00",
+      "update_time": 1761282211,
+      "url": "https://cn-soundcore.oss-cn-shenzhen.aliyuncs.com/upgrade/prod/1760950979851742_2.83ota.bin",
+      "version": "2.83"
+    }
+  ],
+  "urls": [
+    "https://cn-soundcore.oss-cn-shenzhen.aliyuncs.com/upgrade/prod/1760950979851742_2.83ota.bin"
+  ],
+  "versions_seen": [
+    "2.83"
+  ]
+}

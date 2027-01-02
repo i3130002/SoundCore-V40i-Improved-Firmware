@@ -1,0 +1,46 @@
+{
+  "envs_seen": [
+    "ci"
+  ],
+  "file_name": "A3945_BT_FW_V1.91_APP_20210924_0316f9be_release.bin",
+  "latest_update_time": 1663055445,
+  "md5": "e2e3e048703ef61065c909d91087f4e6",
+  "primary_version": "3",
+  "product_code": "A3945",
+  "product_component": "ALL",
+  "product_names": [
+    "A3945"
+  ],
+  "rel_path": "A3945/A3945_BT_FW_V1.91_APP_20210924_0316f9be_release.bin",
+  "sha256": "84ae89c8c5ae6e02089fd55902de38288f77f2aeb97de70a839c22dc588d7e99",
+  "size": 579804,
+  "sources": [
+    {
+      "change_log": "0104-1.911111",
+      "env": "ci",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 5,
+        "base_version": "",
+        "desc": "",
+        "file_name": "A3945_BT_FW_V1.91_APP_20210924_0316f9be_release.bin",
+        "instruction_set": null,
+        "ios_upgrade_time": 10,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-ci.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1663055445,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1641284871041761_A3945_BT_FW_V1.91_APP_20210924_0316f9be_release.bin",
+      "version": "3"
+    }
+  ],
+  "urls": [
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1641284871041761_A3945_BT_FW_V1.91_APP_20210924_0316f9be_release.bin"
+  ],
+  "versions_seen": [
+    "3"
+  ]
+}

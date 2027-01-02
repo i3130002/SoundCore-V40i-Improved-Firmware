@@ -1,0 +1,162 @@
+{
+  "envs_seen": [
+    "eu",
+    "global",
+    "cn-ci",
+    "ci",
+    "cn",
+    "cn-beta"
+  ],
+  "file_name": "A3931.20201229_MP_Released_V2.19.ota.bin",
+  "latest_update_time": 1666683623,
+  "md5": "a0c768064f46e9255594f7f34d4e06f1",
+  "primary_version": "2.19",
+  "product_code": "A3931",
+  "product_component": "ALL",
+  "product_names": [
+    "Life Dot 2 NC",
+    "Soundcore Life Dot 2 NC"
+  ],
+  "rel_path": "A3931/A3931.20201229_MP_Released_V2.19.ota.bin",
+  "sha256": "7eedd3d002a262c30faca8868006bf1ac4ba591737c91451bbb5c00fb318e34a",
+  "size": 1690264,
+  "sources": [
+    {
+      "change_log": "1.  The default EQ has been retuned to improve your music listening experience. \n2. Call performance has been improved. \n\nNote: Before upgrading, reset the EQ to Default if you have previously adjusted it.",
+      "env": "eu",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 0,
+        "base_version": "",
+        "desc": "",
+        "file_name": "A3931.20201229_MP_Released_V2.19.ota.bin",
+        "instruction_set": null,
+        "ios_upgrade_time": 0,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-eu.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1612164764,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1610357351841598_A3931.20201229_MP_Released_V2.19.ota.bin",
+      "version": "2.19"
+    },
+    {
+      "change_log": "1.  The default EQ has been retuned to improve your music listening experience. \n2. Call performance has been improved. \n\nNote: Before upgrading, reset the EQ to Default if you have previously adjusted it.",
+      "env": "global",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 0,
+        "base_version": "",
+        "desc": "",
+        "file_name": "A3931.20201229_MP_Released_V2.19.ota.bin",
+        "instruction_set": null,
+        "ios_upgrade_time": 0,
+        "require_box_version": ""
+      },
+      "host": "https://speaker.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1612164764,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1610357351841598_A3931.20201229_MP_Released_V2.19.ota.bin",
+      "version": "2.19"
+    },
+    {
+      "change_log": "PDP TEST ",
+      "env": "cn-ci",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 5,
+        "base_version": "",
+        "desc": "",
+        "file_name": "A3931.20201229_MP_Released_V2.19.ota.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 5,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-api-ci.anker-in.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1666683623,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1609298791108542_A3931.20201229_MP_Released_V2.19.ota.bin",
+      "version": "2.30"
+    },
+    {
+      "change_log": "2.19",
+      "env": "ci",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 5,
+        "base_version": "",
+        "desc": "",
+        "file_name": "1610357351841598_A3931.20201229_MP_Released_V2.19.ota.bin",
+        "instruction_set": null,
+        "ios_upgrade_time": 10,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-ci.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1642752628,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1642667972459352_1610357351841598_A3931.20201229_MP_Released_V2.19.ota.bin",
+      "version": "2.90"
+    },
+    {
+      "change_log": "1.  The default EQ has been retuned to improve your music listening experience. \n2. Call performance has been improved. \n\nNote: Before upgrading, reset the EQ to Default if you have previously adjusted it.",
+      "env": "cn",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 0,
+        "base_version": "",
+        "desc": "",
+        "file_name": "A3931.20201229_MP_Released_V2.19.ota.bin",
+        "instruction_set": null,
+        "ios_upgrade_time": 0,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-api.anker-in.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1612164764,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1610357351841598_A3931.20201229_MP_Released_V2.19.ota.bin",
+      "version": "2.19"
+    },
+    {
+      "change_log": "PDP TEST ",
+      "env": "cn-beta",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 0,
+        "base_version": "",
+        "desc": "",
+        "file_name": "A3931.20201229_MP_Released_V2.19.ota.bin",
+        "instruction_set": null,
+        "ios_upgrade_time": 0,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-api-beta.anker-in.com",
+      "is_forced": true,
+      "queried_version": "0.00",
+      "update_time": 1631423274,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1609298791108542_A3931.20201229_MP_Released_V2.19.ota.bin",
+      "version": "21"
+    }
+  ],
+  "urls": [
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1610357351841598_A3931.20201229_MP_Released_V2.19.ota.bin",
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1609298791108542_A3931.20201229_MP_Released_V2.19.ota.bin",
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1642667972459352_1610357351841598_A3931.20201229_MP_Released_V2.19.ota.bin"
+  ],
+  "versions_seen": [
+    "2.19",
+    "2.30",
+    "2.90",
+    "21"
+  ]
+}

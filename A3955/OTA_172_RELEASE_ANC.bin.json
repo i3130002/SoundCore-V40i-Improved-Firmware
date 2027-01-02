@@ -1,0 +1,70 @@
+{
+  "envs_seen": [
+    "ci",
+    "cn"
+  ],
+  "file_name": "OTA_172_RELEASE_ANC.bin",
+  "latest_update_time": 1772588158,
+  "md5": "042b86a712c3c42248f87fab0d3f40e1",
+  "primary_version": "1.79",
+  "product_code": "A3955",
+  "product_component": "ALL",
+  "product_names": [
+    "soundcore P40i"
+  ],
+  "rel_path": "A3955/OTA_172_RELEASE_ANC.bin",
+  "sha256": "75247aa86b94740357ef46c1453af3048aeed6a7ad749ca18a6d2e5ed6841c94",
+  "size": 1060933,
+  "sources": [
+    {
+      "change_log": "【Test】高版本压测_v1.72",
+      "env": "ci",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 10,
+        "base_version": "",
+        "desc": "",
+        "file_name": "1755001050535809_OTA_172_RELEASE_ANC.bin",
+        "instruction_set": null,
+        "ios_upgrade_time": 10,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-ci.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1772588158,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1755050083683885_1755001050535809_OTA_172_RELEASE_ANC.bin",
+      "version": "1.79"
+    },
+    {
+      "change_log": " Version Upgrade",
+      "env": "cn",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 5,
+        "base_version": "",
+        "desc": "",
+        "file_name": "OTA_172_RELEASE_ANC.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 5,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-api.anker-in.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1756355664,
+      "url": "https://cn-soundcore.oss-cn-shenzhen.aliyuncs.com/upgrade/prod/1756355405242246_OTA_172_RELEASE_ANC.bin",
+      "version": "1.72"
+    }
+  ],
+  "urls": [
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1755050083683885_1755001050535809_OTA_172_RELEASE_ANC.bin",
+    "https://cn-soundcore.oss-cn-shenzhen.aliyuncs.com/upgrade/prod/1756355405242246_OTA_172_RELEASE_ANC.bin"
+  ],
+  "versions_seen": [
+    "1.79",
+    "1.72"
+  ]
+}

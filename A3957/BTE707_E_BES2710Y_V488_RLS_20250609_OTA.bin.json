@@ -1,0 +1,46 @@
+{
+  "envs_seen": [
+    "cn-ci"
+  ],
+  "file_name": "BTE707_E_BES2710Y_V488_RLS_20250609_OTA.bin",
+  "latest_update_time": 1775700068,
+  "md5": "fb624742862ac44fca9c8c76fe823a5a",
+  "primary_version": "4.88",
+  "product_code": "A3957",
+  "product_component": "ALL",
+  "product_names": [
+    "Liberty 5"
+  ],
+  "rel_path": "A3957/BTE707_E_BES2710Y_V488_RLS_20250609_OTA.bin",
+  "sha256": "e31390497b37818f98b67e83cb824bbdedcb3ffddbbc51491e9d6420404283a1",
+  "size": 2067168,
+  "sources": [
+    {
+      "change_log": "【Test】V488_优化压感力度版本",
+      "env": "cn-ci",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 5,
+        "base_version": "",
+        "desc": "",
+        "file_name": "BTE707_E_BES2710Y_V488_RLS_20250609_OTA.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 5,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-api-ci.anker-in.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1775700068,
+      "url": "https://cn-soundcore.oss-cn-shenzhen.aliyuncs.com/upgrade/ci/1750750427626643_BTE707_E_BES2710Y_V488_RLS_20250609_OTA.bin",
+      "version": "4.88"
+    }
+  ],
+  "urls": [
+    "https://cn-soundcore.oss-cn-shenzhen.aliyuncs.com/upgrade/ci/1750750427626643_BTE707_E_BES2710Y_V488_RLS_20250609_OTA.bin"
+  ],
+  "versions_seen": [
+    "4.88"
+  ]
+}

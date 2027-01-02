@@ -1,0 +1,46 @@
+{
+  "envs_seen": [
+    "ci"
+  ],
+  "file_name": "update.ufw",
+  "latest_update_time": 1744341352,
+  "md5": "19d835fe3e23f2582bd9d708589901b3",
+  "primary_version": "01.33",
+  "product_code": "A3331",
+  "product_component": "ALL",
+  "product_names": [
+    "soundcore C40i"
+  ],
+  "rel_path": "A3331/v01.33_19d835fe_update.ufw",
+  "sha256": "49dae95b555c9d453100aee71431bd99cd25b009d0f1a57f2ddb499ea5c968a3",
+  "size": 1700928,
+  "sources": [
+    {
+      "change_log": "V01.32 release版本",
+      "env": "ci",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 5,
+        "base_version": "",
+        "desc": "",
+        "file_name": "update.ufw",
+        "instruction_set": null,
+        "ios_upgrade_time": 5,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-ci.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1744341352,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1744341335439122_update.ufw",
+      "version": "01.33"
+    }
+  ],
+  "urls": [
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1744341335439122_update.ufw"
+  ],
+  "versions_seen": [
+    "01.33"
+  ]
+}

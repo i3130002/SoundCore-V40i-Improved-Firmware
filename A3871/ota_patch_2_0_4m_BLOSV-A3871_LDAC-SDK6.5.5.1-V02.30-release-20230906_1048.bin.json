@@ -1,0 +1,69 @@
+{
+  "envs_seen": [
+    "beta",
+    "cn-beta"
+  ],
+  "file_name": "ota_patch_2_0_4m_BLOSV-A3871_LDAC-SDK6.5.5.1-V02.30-release-20230906_1048.bin",
+  "latest_update_time": 1694086553,
+  "md5": "1a9e893f3b41e7db4143285a07378bd0",
+  "primary_version": "2.30",
+  "product_code": "A3871",
+  "product_component": "ALL",
+  "product_names": [
+    "AeroFit Pro"
+  ],
+  "rel_path": "A3871/ota_patch_2_0_4m_BLOSV-A3871_LDAC-SDK6.5.5.1-V02.30-release-20230906_1048.bin",
+  "sha256": "abef0b17e1a2dca0a06426e4fae74afbb06866f4161a5683441093dd9d43aa86",
+  "size": 780957,
+  "sources": [
+    {
+      "change_log": "【Beta】1. Improve the default sound quality\n2. Improve the Spatial Audio sound quality",
+      "env": "beta",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 10,
+        "base_version": "",
+        "desc": "",
+        "file_name": "ota_patch_2_0_4m_BLOSV-A3871_LDAC-SDK6.5.5.1-V02.30-release-20230906_1048.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 10,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-beta.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1694086553,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/dev/1694085051408530_ota_patch_2_0_4m_BLOSV-A3871_LDAC-SDK6.5.5.1-V02.30-release-20230906_1048.bin",
+      "version": "2.30"
+    },
+    {
+      "change_log": "1. 优化默认音质\n2. 优化空间音频音效",
+      "env": "cn-beta",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 5,
+        "base_version": "",
+        "desc": "",
+        "file_name": "ota_patch_2_0_4m_BLOSV-A3871_LDAC-SDK6.5.5.1-V02.30-release-20230906_1048.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 5,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-api-beta.anker-in.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1694086448,
+      "url": "https://cn-soundcore.oss-accelerate.aliyuncs.com/upgrade/beta/1694086400919_ota_patch_2_0_4m_BLOSV-A3871_LDAC-SDK6.5.5.1-V02.30-release-20230906_1048.bin",
+      "version": "2.30"
+    }
+  ],
+  "urls": [
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/dev/1694085051408530_ota_patch_2_0_4m_BLOSV-A3871_LDAC-SDK6.5.5.1-V02.30-release-20230906_1048.bin",
+    "https://cn-soundcore.oss-accelerate.aliyuncs.com/upgrade/beta/1694086400919_ota_patch_2_0_4m_BLOSV-A3871_LDAC-SDK6.5.5.1-V02.30-release-20230906_1048.bin"
+  ],
+  "versions_seen": [
+    "2.30"
+  ]
+}

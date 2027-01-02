@@ -1,0 +1,91 @@
+{
+  "envs_seen": [
+    "eu",
+    "global",
+    "cn"
+  ],
+  "file_name": "A3876_03.15_linkkey_950FDE90_2412262100.ufw",
+  "latest_update_time": 1737433135,
+  "md5": "880442484022536f37da7cffa49968ff",
+  "primary_version": "3.15",
+  "product_code": "A3876",
+  "product_component": "ALL",
+  "product_names": [
+    "Soundcore V20i"
+  ],
+  "rel_path": "A3876/A3876_03.15_linkkey_950FDE90_2412262100.ufw",
+  "sha256": "7a5d37d25d8427fce0496fd4e3d40817e8e0d0049fffb6000c56f0cc38c62798",
+  "size": 1993728,
+  "sources": [
+    {
+      "change_log": "Optimized the 'Acoustic/Balance' effect, and provided a clearer and brighter listening experience.",
+      "env": "eu",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 10,
+        "base_version": "",
+        "desc": "",
+        "file_name": "A3876_03.15_linkkey_950FDE90_2412262100.ufw",
+        "instruction_set": [],
+        "ios_upgrade_time": 10,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-eu.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1737433117,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1736930168339954_A3876_03.15_linkkey_950FDE90_2412262100.ufw",
+      "version": "3.15"
+    },
+    {
+      "change_log": "Optimized the 'Acoustic/Balance' effect, and provided a clearer and brighter listening experience.",
+      "env": "global",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 10,
+        "base_version": "",
+        "desc": "",
+        "file_name": "A3876_03.15_linkkey_950FDE90_2412262100.ufw",
+        "instruction_set": [],
+        "ios_upgrade_time": 10,
+        "require_box_version": ""
+      },
+      "host": "https://speaker.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1737433117,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1736930168339954_A3876_03.15_linkkey_950FDE90_2412262100.ufw",
+      "version": "3.15"
+    },
+    {
+      "change_log": "Optimized the 'Acoustic/Balance' effect, and provided a clearer and brighter listening experience.",
+      "env": "cn",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 10,
+        "base_version": "",
+        "desc": "",
+        "file_name": "A3876_03.15_linkkey_950FDE90_2412262100.ufw",
+        "instruction_set": [],
+        "ios_upgrade_time": 10,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-api.anker-in.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1737433135,
+      "url": "https://cn-soundcore.oss-cn-shenzhen.aliyuncs.com/upgrade/prod/1736930594475457_A3876_03.15_linkkey_950FDE90_2412262100.ufw",
+      "version": "3.15"
+    }
+  ],
+  "urls": [
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1736930168339954_A3876_03.15_linkkey_950FDE90_2412262100.ufw",
+    "https://cn-soundcore.oss-cn-shenzhen.aliyuncs.com/upgrade/prod/1736930594475457_A3876_03.15_linkkey_950FDE90_2412262100.ufw"
+  ],
+  "versions_seen": [
+    "3.15"
+  ]
+}

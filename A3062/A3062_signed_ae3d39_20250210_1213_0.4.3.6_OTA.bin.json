@@ -1,0 +1,46 @@
+{
+  "envs_seen": [
+    "cn"
+  ],
+  "file_name": "A3062_signed_ae3d39_20250210_1213_0.4.3.6_OTA.bin",
+  "latest_update_time": 1740738843,
+  "md5": "5a55ca80027055cb4aac2beed28ea880",
+  "primary_version": "4.36",
+  "product_code": "A3062",
+  "product_component": "ALL",
+  "product_names": [
+    "Space One Pro"
+  ],
+  "rel_path": "A3062/A3062_signed_ae3d39_20250210_1213_0.4.3.6_OTA.bin",
+  "sha256": "6ed17f320d55d7177873774887886e2001634c6b29d5cebe470e135b474ef3df",
+  "size": 3121152,
+  "sources": [
+    {
+      "change_log": "Please upgrade the firmware for an enhanced ANC experience.",
+      "env": "cn",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 10,
+        "base_version": "",
+        "desc": "",
+        "file_name": "A3062_signed_ae3d39_20250210_1213_0.4.3.6_OTA.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 10,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-api.anker-in.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1740738843,
+      "url": "https://cn-soundcore.oss-cn-shenzhen.aliyuncs.com/upgrade/prod/1740738605946478_A3062_signed_ae3d39_20250210_1213_0.4.3.6_OTA.bin",
+      "version": "4.36"
+    }
+  ],
+  "urls": [
+    "https://cn-soundcore.oss-cn-shenzhen.aliyuncs.com/upgrade/prod/1740738605946478_A3062_signed_ae3d39_20250210_1213_0.4.3.6_OTA.bin"
+  ],
+  "versions_seen": [
+    "4.36"
+  ]
+}

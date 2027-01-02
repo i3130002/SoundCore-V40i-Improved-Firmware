@@ -1,0 +1,70 @@
+{
+  "envs_seen": [
+    "global",
+    "eu"
+  ],
+  "file_name": "d1303_box_01.23_overseas_release_20261201232912_ota.bin",
+  "latest_update_time": 1796637096,
+  "md5": "c41808578dacf5c163f81d9fbc80fefd",
+  "primary_version": "1.23",
+  "product_code": "D1303",
+  "product_component": "D1303-Box",
+  "product_names": [
+    "Sleep Earbuds 4",
+    "Anker Sleep Earbuds 4"
+  ],
+  "rel_path": "D1303/d1303_box_01.23_overseas_release_20261201232912_ota.bin",
+  "sha256": "8b5a0b48aeacd0c0c9358d9686c88b2483334f118483f30e3198cb174b34c8b7",
+  "size": 1115368,
+  "sources": [
+    {
+      "change_log": " Case version updated to 1.23.",
+      "env": "global",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 5,
+        "base_version": "",
+        "desc": "",
+        "file_name": "d1303_box_01.23_overseas_release_20261201232912_ota.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 5,
+        "require_box_version": ""
+      },
+      "host": "https://speaker.eufylife.com",
+      "is_forced": true,
+      "queried_version": "0.00",
+      "update_time": 1796637096,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1796443592740665_d1303_box_01.23_overseas_release_20261201232912_ota.bin",
+      "version": "1.23"
+    },
+    {
+      "change_log": " Case version updated to 1.23.",
+      "env": "eu",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 5,
+        "base_version": "",
+        "desc": "",
+        "file_name": "d1303_box_01.23_overseas_release_20261201232912_ota.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 5,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-eu.eufylife.com",
+      "is_forced": true,
+      "queried_version": "0.00",
+      "update_time": 1796636940,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1796443458164022_d1303_box_01.23_overseas_release_20261201232912_ota.bin",
+      "version": "1.23"
+    }
+  ],
+  "urls": [
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1796443592740665_d1303_box_01.23_overseas_release_20261201232912_ota.bin",
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1796443458164022_d1303_box_01.23_overseas_release_20261201232912_ota.bin"
+  ],
+  "versions_seen": [
+    "1.23"
+  ]
+}

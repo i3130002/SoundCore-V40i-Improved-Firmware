@@ -1,0 +1,93 @@
+{
+  "envs_seen": [
+    "eu",
+    "global",
+    "cn"
+  ],
+  "file_name": "ota_patch_2_0_4m_BLOSV-A3872-SDK6.5.5.11-V01.46-release-20240410_1050.bin",
+  "latest_update_time": 1719969378,
+  "md5": "6ef02cf8da3b99502c3ecc428f625762",
+  "primary_version": "1.46",
+  "product_code": "A3872",
+  "product_component": "ALL",
+  "product_names": [
+    "soundcore AeroFit",
+    "AeroFit"
+  ],
+  "rel_path": "A3872/ota_patch_2_0_4m_BLOSV-A3872-SDK6.5.5.11-V01.46-release-20240410_1050.bin",
+  "sha256": "54b4e8171555f0cde54cb2825b0d26df8af70b3d957365b8c4b8652421a958eb",
+  "size": 761994,
+  "sources": [
+    {
+      "change_log": "18 new EQs have been added. You can use this function after upgrading the APP to the latest version.",
+      "env": "eu",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 5,
+        "base_version": "",
+        "desc": "",
+        "file_name": "ota_patch_2_0_4m_BLOSV-A3872-SDK6.5.5.11-V01.46-release-20240410_1050.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 5,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-eu.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1719969378,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1718177457432227_ota_patch_2_0_4m_BLOSV-A3872-SDK6.5.5.11-V01.46-release-20240410_1050.bin",
+      "version": "1.46"
+    },
+    {
+      "change_log": "18 new EQs have been added. You can use this function after upgrading the APP to the latest version.",
+      "env": "global",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 5,
+        "base_version": "",
+        "desc": "",
+        "file_name": "ota_patch_2_0_4m_BLOSV-A3872-SDK6.5.5.11-V01.46-release-20240410_1050.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 5,
+        "require_box_version": ""
+      },
+      "host": "https://speaker.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1719969378,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1718177457432227_ota_patch_2_0_4m_BLOSV-A3872-SDK6.5.5.11-V01.46-release-20240410_1050.bin",
+      "version": "1.46"
+    },
+    {
+      "change_log": "18 new EQs have been added. You can use this function after upgrading the APP to the latest version.",
+      "env": "cn",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 5,
+        "base_version": "",
+        "desc": "",
+        "file_name": "ota_patch_2_0_4m_BLOSV-A3872-SDK6.5.5.11-V01.46-release-20240410_1050.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 10,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-api.anker-in.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1719819247,
+      "url": "https://cn-soundcore.oss-accelerate.aliyuncs.com/upgrade/prod/1718177919200_ota_patch_2_0_4m_BLOSV-A3872-SDK6.5.5.11-V01.46-release-20240410_1050.bin",
+      "version": "01.46"
+    }
+  ],
+  "urls": [
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1718177457432227_ota_patch_2_0_4m_BLOSV-A3872-SDK6.5.5.11-V01.46-release-20240410_1050.bin",
+    "https://cn-soundcore.oss-accelerate.aliyuncs.com/upgrade/prod/1718177919200_ota_patch_2_0_4m_BLOSV-A3872-SDK6.5.5.11-V01.46-release-20240410_1050.bin"
+  ],
+  "versions_seen": [
+    "1.46",
+    "01.46"
+  ]
+}

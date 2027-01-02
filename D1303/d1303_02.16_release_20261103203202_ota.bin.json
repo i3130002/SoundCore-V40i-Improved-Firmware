@@ -1,0 +1,46 @@
+{
+  "envs_seen": [
+    "ci"
+  ],
+  "file_name": "d1303_02.16_release_20261103203202_ota.bin",
+  "latest_update_time": 1796279989,
+  "md5": "deaf1b981c4dec5144703853899078db",
+  "primary_version": "1.99",
+  "product_code": "D1303",
+  "product_component": "ALL",
+  "product_names": [
+    "Sleep A40"
+  ],
+  "rel_path": "D1303/d1303_02.16_release_20261103203202_ota.bin",
+  "sha256": "b017f06c96dc450c1d9707022f227b10ff776285796d53d263c2eab7e5ecf94e",
+  "size": 1411453,
+  "sources": [
+    {
+      "change_log": "【Test】1303耳机V2.16",
+      "env": "ci",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 10,
+        "base_version": "",
+        "desc": "",
+        "file_name": "d1303_02.16_release_20261103203202_ota.bin",
+        "instruction_set": null,
+        "ios_upgrade_time": 10,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-ci.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1796279989,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1793715602069380_d1303_02.16_release_20261103203202_ota.bin",
+      "version": "1.99"
+    }
+  ],
+  "urls": [
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1793715602069380_d1303_02.16_release_20261103203202_ota.bin"
+  ],
+  "versions_seen": [
+    "1.99"
+  ]
+}

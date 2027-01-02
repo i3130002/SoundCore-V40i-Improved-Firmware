@@ -1,0 +1,117 @@
+{
+  "envs_seen": [
+    "eu",
+    "global",
+    "ci",
+    "cn"
+  ],
+  "file_name": "A3954_20250108_9a04153a_88f09a35_release_0.4.2.9_ota.bin",
+  "latest_update_time": 1786592012,
+  "md5": "df9b6f9739176f755dac699a89548d70",
+  "primary_version": "4.29",
+  "product_code": "A3954",
+  "product_component": "ALL",
+  "product_names": [
+    "soundcore Liberty 4pro",
+    "Liberty 4 Pro",
+    "soundcore Liberty 4 Pro"
+  ],
+  "rel_path": "A3954/A3954_20250108_9a04153a_88f09a35_release_0.4.2.9_ota.bin",
+  "sha256": "344a16bd54374988902e3bd51152dc7ed0720ac79ed084a3d4a5bbed7ad49477",
+  "size": 1828892,
+  "sources": [
+    {
+      "change_log": "Improve earbuds Slide Button experience",
+      "env": "eu",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 0,
+        "base_version": "",
+        "desc": "",
+        "file_name": "A3954_20250108_9a04153a_88f09a35_release_0.4.2.9_ota.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 0,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-eu.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1737449435,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1736515675411958_A3954_20250108_9a04153a_88f09a35_release_0.4.2.9_ota.bin",
+      "version": "4.29"
+    },
+    {
+      "change_log": "Improve earbuds Slide Button experience",
+      "env": "global",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 0,
+        "base_version": "",
+        "desc": "",
+        "file_name": "A3954_20250108_9a04153a_88f09a35_release_0.4.2.9_ota.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 0,
+        "require_box_version": ""
+      },
+      "host": "https://speaker.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1737449435,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1736515675411958_A3954_20250108_9a04153a_88f09a35_release_0.4.2.9_ota.bin",
+      "version": "4.29"
+    },
+    {
+      "change_log": "【Test】v4.29 版本--正式版本，请用整机升级",
+      "env": "ci",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 5,
+        "base_version": "",
+        "desc": "",
+        "file_name": "A3954_20250108_9a04153a_88f09a35_release_0.4.2.9_ota.bin",
+        "instruction_set": null,
+        "ios_upgrade_time": 5,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-ci.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1786592012,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1736476990489709_A3954_20250108_9a04153a_88f09a35_release_0.4.2.9_ota.bin",
+      "version": "4.30"
+    },
+    {
+      "change_log": "Improve earbuds Slide Button experience",
+      "env": "cn",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 0,
+        "base_version": "",
+        "desc": "",
+        "file_name": "A3954_20250108_9a04153a_88f09a35_release_0.4.2.9_ota.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 0,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-api.anker-in.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1737358093,
+      "url": "https://cn-soundcore.oss-cn-shenzhen.aliyuncs.com/upgrade/prod/1736515869337655_A3954_20250108_9a04153a_88f09a35_release_0.4.2.9_ota.bin",
+      "version": "4.29"
+    }
+  ],
+  "urls": [
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1736515675411958_A3954_20250108_9a04153a_88f09a35_release_0.4.2.9_ota.bin",
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1736476990489709_A3954_20250108_9a04153a_88f09a35_release_0.4.2.9_ota.bin",
+    "https://cn-soundcore.oss-cn-shenzhen.aliyuncs.com/upgrade/prod/1736515869337655_A3954_20250108_9a04153a_88f09a35_release_0.4.2.9_ota.bin"
+  ],
+  "versions_seen": [
+    "4.29",
+    "4.30"
+  ]
+}

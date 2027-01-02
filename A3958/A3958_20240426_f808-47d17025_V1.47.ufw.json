@@ -1,0 +1,46 @@
+{
+  "envs_seen": [
+    "cn"
+  ],
+  "file_name": "A3958_20240426_f808-47d17025_V1.47.ufw",
+  "latest_update_time": 1714380210,
+  "md5": "084001d733cf9a0e41a90a3adddc427d",
+  "primary_version": "1.47",
+  "product_code": "A3958",
+  "product_component": "ALL",
+  "product_names": [
+    "soundcore A30i"
+  ],
+  "rel_path": "A3958/A3958_20240426_f808-47d17025_V1.47.ufw",
+  "sha256": "47a7be28fdd6518ec6b83cca8c8f05058da8d5a4d515e11b659a6ba79f07f89a",
+  "size": 1942464,
+  "sources": [
+    {
+      "change_log": "fix bug",
+      "env": "cn",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 0,
+        "base_version": "",
+        "desc": "",
+        "file_name": "A3958_20240426_f808-47d17025_V1.47.ufw",
+        "instruction_set": [],
+        "ios_upgrade_time": 0,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-api.anker-in.com",
+      "is_forced": true,
+      "queried_version": "0.00",
+      "update_time": 1714380210,
+      "url": "https://cn-soundcore.oss-accelerate.aliyuncs.com/upgrade/prod/1714379751725_A3958_20240426_f808-47d17025_V1.47.ufw",
+      "version": "1.47"
+    }
+  ],
+  "urls": [
+    "https://cn-soundcore.oss-accelerate.aliyuncs.com/upgrade/prod/1714379751725_A3958_20240426_f808-47d17025_V1.47.ufw"
+  ],
+  "versions_seen": [
+    "1.47"
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "envs_seen": [
+    "eu",
+    "global"
+  ],
+  "file_name": "A3926_V50.62__ff0f-de190465.ufw",
+  "latest_update_time": 1705313711,
+  "md5": "d23bd85f650a5d083eadcc39ffc4c40d",
+  "primary_version": "50.62",
+  "product_code": "A3926",
+  "product_component": "ALL",
+  "product_names": [
+    "liberty Neo 2"
+  ],
+  "rel_path": "A3926/A3926_V50.62__ff0f-de190465.ufw",
+  "sha256": "63af624b2617b447f85548121cb5f7e53c075245d78d1a198bc1a293596630ed",
+  "size": 1232608,
+  "sources": [
+    {
+      "change_log": "Optimize known issue",
+      "env": "eu",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 3,
+        "base_version": "",
+        "desc": "",
+        "file_name": "A3926_V50.62_校验码ff0f-de190465.ufw",
+        "instruction_set": [],
+        "ios_upgrade_time": 3,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-eu.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1705313711,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1704275662841279_A3926_V50.62_校验码ff0f-de190465.ufw",
+      "version": "50.62"
+    },
+    {
+      "change_log": "Optimize known issue",
+      "env": "global",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 3,
+        "base_version": "",
+        "desc": "",
+        "file_name": "A3926_V50.62_校验码ff0f-de190465.ufw",
+        "instruction_set": [],
+        "ios_upgrade_time": 3,
+        "require_box_version": ""
+      },
+      "host": "https://speaker.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1705313711,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1704275662841279_A3926_V50.62_校验码ff0f-de190465.ufw",
+      "version": "50.62"
+    }
+  ],
+  "urls": [
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1704275662841279_A3926_V50.62_校验码ff0f-de190465.ufw"
+  ],
+  "versions_seen": [
+    "50.62"
+  ]
+}

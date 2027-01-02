@@ -1,0 +1,46 @@
+{
+  "envs_seen": [
+    "cn-beta"
+  ],
+  "file_name": "0.2.3_ota.bin",
+  "latest_update_time": 1612440222,
+  "md5": "a603b57ca196215c48ff722c9289a11a",
+  "primary_version": "41.41",
+  "product_code": "A3391",
+  "product_component": "ALL",
+  "product_names": [
+    "Rave"
+  ],
+  "rel_path": "A3391/0.2.3_ota.bin",
+  "sha256": "c8369631fa1b91377d46f337faa4eb90d089c18a69dc12168e9f392d0825ec72",
+  "size": 3135488,
+  "sources": [
+    {
+      "change_log": "Version 41.41",
+      "env": "cn-beta",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 25,
+        "base_version": "",
+        "desc": "",
+        "file_name": "0.2.3_ota.bin",
+        "instruction_set": null,
+        "ios_upgrade_time": 30,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-api-beta.anker-in.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1612440222,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1612440161925531_0.2.3_ota.bin",
+      "version": "41.41"
+    }
+  ],
+  "urls": [
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1612440161925531_0.2.3_ota.bin"
+  ],
+  "versions_seen": [
+    "41.41"
+  ]
+}

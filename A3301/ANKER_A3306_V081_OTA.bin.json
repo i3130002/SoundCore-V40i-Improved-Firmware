@@ -1,0 +1,68 @@
+{
+  "envs_seen": [
+    "global",
+    "eu"
+  ],
+  "file_name": "ANKER_A3306_V081_OTA.bin",
+  "latest_update_time": 1656410348,
+  "md5": "f50afe109d84e2fc469c92e14ae9b4dc",
+  "primary_version": "45.81",
+  "product_code": "A3301",
+  "product_component": "ALL",
+  "product_names": [
+    "PowerConf"
+  ],
+  "rel_path": "A3301/ANKER_A3306_V081_OTA.bin",
+  "sha256": "4e78a0a8db870a73b3c693ae13bfb8f47bb2265fa5958b8f56f0c11b38c5418d",
+  "size": 1704448,
+  "sources": [
+    {
+      "change_log": "Optimize audio quality",
+      "env": "global",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 20,
+        "base_version": "",
+        "desc": "",
+        "file_name": "ANKER_A3306_V081_OTA.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 40,
+        "require_box_version": ""
+      },
+      "host": "https://speaker.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1656410348,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1656410279044341_ANKER_A3306_V081_OTA.bin",
+      "version": "45.81"
+    },
+    {
+      "change_log": "Optimize audio quality",
+      "env": "eu",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 20,
+        "base_version": "",
+        "desc": "",
+        "file_name": "ANKER_A3306_V081_OTA.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 40,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-eu.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1656410348,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1656410279044341_ANKER_A3306_V081_OTA.bin",
+      "version": "45.81"
+    }
+  ],
+  "urls": [
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1656410279044341_ANKER_A3306_V081_OTA.bin"
+  ],
+  "versions_seen": [
+    "45.81"
+  ]
+}

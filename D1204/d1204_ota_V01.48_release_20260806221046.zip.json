@@ -1,0 +1,92 @@
+{
+  "envs_seen": [
+    "eu",
+    "global",
+    "cn"
+  ],
+  "file_name": "d1204_ota_V01.48_release_20260806221046.zip",
+  "latest_update_time": 1791623618,
+  "md5": "2cac83c4b59da829f1ad363fd7c50f8d",
+  "primary_version": "1.48",
+  "product_code": "D1204",
+  "product_component": "D1204-Box",
+  "product_names": [
+    "Liberty 5 Pro Max"
+  ],
+  "rel_path": "D1204/d1204_ota_V01.48_release_20260806221046.zip",
+  "sha256": "1bda2a06a7e862b34693ed8e10aa718adc4ff5a819b9ac25a626df8853fe29b9",
+  "size": 2462622,
+  "sources": [
+    {
+      "change_log": "IMPORTANT: Do not connect the charging cable during the update! This prevents data interference that could cause the update to fail.",
+      "env": "eu",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 5,
+        "base_version": "",
+        "desc": "",
+        "file_name": "d1204_ota_V01.48_release_20260806221046.zip",
+        "instruction_set": [],
+        "ios_upgrade_time": 5,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-eu.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1791623588,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1786594746946092_d1204_ota_V01.48_release_20260806221046.zip",
+      "version": "1.48"
+    },
+    {
+      "change_log": "IMPORTANT: Do not connect the charging cable during the update! This prevents data interference that could cause the update to fail.",
+      "env": "global",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 5,
+        "base_version": "",
+        "desc": "",
+        "file_name": "d1204_ota_V01.48_release_20260806221046.zip",
+        "instruction_set": [],
+        "ios_upgrade_time": 5,
+        "require_box_version": ""
+      },
+      "host": "https://speaker.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1791623551,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1786594746946092_d1204_ota_V01.48_release_20260806221046.zip",
+      "version": "1.48"
+    },
+    {
+      "change_log": " ",
+      "env": "cn",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 5,
+        "base_version": "",
+        "desc": "",
+        "file_name": "d1204_ota_V01.48_release_20260806221046.zip",
+        "instruction_set": [],
+        "ios_upgrade_time": 5,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-api.anker-in.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1791623618,
+      "url": "https://cn-soundcore.oss-cn-shenzhen.aliyuncs.com/upgrade/prod/1786610364354935_d1204_ota_V01.48_release_20260806221046.zip",
+      "version": "01.48"
+    }
+  ],
+  "urls": [
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1786594746946092_d1204_ota_V01.48_release_20260806221046.zip",
+    "https://cn-soundcore.oss-cn-shenzhen.aliyuncs.com/upgrade/prod/1786610364354935_d1204_ota_V01.48_release_20260806221046.zip"
+  ],
+  "versions_seen": [
+    "1.48",
+    "01.48"
+  ]
+}

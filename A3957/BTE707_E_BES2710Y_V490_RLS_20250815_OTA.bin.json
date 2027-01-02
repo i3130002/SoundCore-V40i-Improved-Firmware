@@ -1,0 +1,91 @@
+{
+  "envs_seen": [
+    "eu",
+    "global",
+    "cn"
+  ],
+  "file_name": "BTE707_E_BES2710Y_V490_RLS_20250815_OTA.bin",
+  "latest_update_time": 1756460352,
+  "md5": "d63b97e1041d07f9c248b468d77a8ba2",
+  "primary_version": "4.90",
+  "product_code": "A3957",
+  "product_component": "ALL",
+  "product_names": [
+    "Liberty 5"
+  ],
+  "rel_path": "A3957/BTE707_E_BES2710Y_V490_RLS_20250815_OTA.bin",
+  "sha256": "c54b50b8579cc0d73c46310cf695ab11d44535641fe29c11ca73e026d0f640e1",
+  "size": 2078329,
+  "sources": [
+    {
+      "change_log": "Important Update Available, we recommend upgrading for the best experience. ",
+      "env": "eu",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 5,
+        "base_version": "",
+        "desc": "",
+        "file_name": "BTE707_E_BES2710Y_V490_RLS_20250815_OTA.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 5,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-eu.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1756460330,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1755862813164526_BTE707_E_BES2710Y_V490_RLS_20250815_OTA.bin",
+      "version": "4.90"
+    },
+    {
+      "change_log": "Important Update Available, we recommend upgrading for the best experience. ",
+      "env": "global",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 5,
+        "base_version": "",
+        "desc": "",
+        "file_name": "BTE707_E_BES2710Y_V490_RLS_20250815_OTA.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 5,
+        "require_box_version": ""
+      },
+      "host": "https://speaker.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1756460330,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1755862813164526_BTE707_E_BES2710Y_V490_RLS_20250815_OTA.bin",
+      "version": "4.90"
+    },
+    {
+      "change_log": "Important Update Available, we recommend upgrading for the best experience. ",
+      "env": "cn",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 5,
+        "base_version": "",
+        "desc": "",
+        "file_name": "BTE707_E_BES2710Y_V490_RLS_20250815_OTA.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 5,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-api.anker-in.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1756460352,
+      "url": "https://cn-soundcore.oss-cn-shenzhen.aliyuncs.com/upgrade/prod/1755864000234002_BTE707_E_BES2710Y_V490_RLS_20250815_OTA.bin",
+      "version": "4.90"
+    }
+  ],
+  "urls": [
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1755862813164526_BTE707_E_BES2710Y_V490_RLS_20250815_OTA.bin",
+    "https://cn-soundcore.oss-cn-shenzhen.aliyuncs.com/upgrade/prod/1755864000234002_BTE707_E_BES2710Y_V490_RLS_20250815_OTA.bin"
+  ],
+  "versions_seen": [
+    "4.90"
+  ]
+}

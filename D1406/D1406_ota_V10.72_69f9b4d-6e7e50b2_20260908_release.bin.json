@@ -1,0 +1,46 @@
+{
+  "envs_seen": [
+    "cn"
+  ],
+  "file_name": "D1406_ota_V10.72_69f9b4d-6e7e50b2_20260908_release.bin",
+  "latest_update_time": 1789392529,
+  "md5": "5d2d79aac9ec3409ded49e7bd026f002",
+  "primary_version": "10.72",
+  "product_code": "D1406",
+  "product_component": "ALL",
+  "product_names": [
+    "Anker Space 2 Pro"
+  ],
+  "rel_path": "D1406/D1406_ota_V10.72_69f9b4d-6e7e50b2_20260908_release.bin",
+  "sha256": "c072b482245174ff0317229f2790fa2c7dc0dcb5a991f58e0b365c231e009b51",
+  "size": 2501119,
+  "sources": [
+    {
+      "change_log": "This update includes important improvements. Upgrade now for a better experience.",
+      "env": "cn",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 5,
+        "base_version": "",
+        "desc": "",
+        "file_name": "D1406_ota_V10.72_69f9b4d-6e7e50b2_20260908_release.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 5,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-api.anker-in.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1789392529,
+      "url": "https://cn-soundcore.oss-cn-shenzhen.aliyuncs.com/upgrade/prod/1789386908781075_D1406_ota_V10.72_69f9b4d-6e7e50b2_20260908_release.bin",
+      "version": "10.72"
+    }
+  ],
+  "urls": [
+    "https://cn-soundcore.oss-cn-shenzhen.aliyuncs.com/upgrade/prod/1789386908781075_D1406_ota_V10.72_69f9b4d-6e7e50b2_20260908_release.bin"
+  ],
+  "versions_seen": [
+    "10.72"
+  ]
+}

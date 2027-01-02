@@ -1,0 +1,46 @@
+{
+  "envs_seen": [
+    "ci"
+  ],
+  "file_name": "A3944_20230421_V1.2.4_6570-77E2EE87_release.ufw",
+  "latest_update_time": 1713784517,
+  "md5": "e8e8ec6ed8f773d454ad699859fb926d",
+  "primary_version": "1.28",
+  "product_code": "A3944",
+  "product_component": "ALL",
+  "product_names": [
+    "Life P2 mini"
+  ],
+  "rel_path": "A3944/A3944_20230421_V1.2.4_6570-77E2EE87_release.ufw",
+  "sha256": "1430f8ed48a91a71e28078ec27bf4dd5ed22ae13a799de77b3916ed170aa040b",
+  "size": 1231232,
+  "sources": [
+    {
+      "change_log": "1.2.4",
+      "env": "ci",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 3,
+        "base_version": "",
+        "desc": "",
+        "file_name": "A3944_20230421_V1.2.4_6570-77E2EE87_release.ufw",
+        "instruction_set": null,
+        "ios_upgrade_time": 3,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-ci.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1713784517,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1697612144370733_A3944_20230421_V1.2.4_6570-77E2EE87_release.ufw",
+      "version": "1.28"
+    }
+  ],
+  "urls": [
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1697612144370733_A3944_20230421_V1.2.4_6570-77E2EE87_release.ufw"
+  ],
+  "versions_seen": [
+    "1.28"
+  ]
+}

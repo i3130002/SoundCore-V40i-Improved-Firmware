@@ -1,0 +1,46 @@
+{
+  "envs_seen": [
+    "beta"
+  ],
+  "file_name": "A3953_20220915_92c3053a_0.4.0.9.bin.ota.bin",
+  "latest_update_time": 1664328060,
+  "md5": "79344c64610f9c21ef9748f2d7492707",
+  "primary_version": "4.09",
+  "product_code": "A3953",
+  "product_component": "ALL",
+  "product_names": [
+    "Liberty 4"
+  ],
+  "rel_path": "A3953/A3953_20220915_92c3053a_0.4.0.9.bin.ota.bin",
+  "sha256": "709ab73c395c17b6e9f9a836f80012fafa81fb06280f72edb972118724c7862d",
+  "size": 2833984,
+  "sources": [
+    {
+      "change_log": "【Beta】V4.09",
+      "env": "beta",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 5,
+        "base_version": "",
+        "desc": "",
+        "file_name": "A3953_20220915_92c3053a_0.4.0.9.bin.ota.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 5,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-beta.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1664328060,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/dev/1663588727798509_A3953_20220915_92c3053a_0.4.0.9.bin.ota.bin",
+      "version": "4.09"
+    }
+  ],
+  "urls": [
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/dev/1663588727798509_A3953_20220915_92c3053a_0.4.0.9.bin.ota.bin"
+  ],
+  "versions_seen": [
+    "4.09"
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "envs_seen": [
+    "cn-ci"
+  ],
+  "file_name": "A3561_LS3_FW_RELEASE_OTA_V2.1.7.bin",
+  "latest_update_time": 1685968495,
+  "md5": "1e1348de21d0ea7318375a676e492c2c",
+  "primary_version": "2.1.8",
+  "product_code": "A3561",
+  "product_component": "ALL",
+  "product_names": [
+    "Led Strip 3"
+  ],
+  "rel_path": "A3561/A3561_LS3_FW_RELEASE_OTA_V2.1.7.bin",
+  "sha256": "a4dd1154a8f402361785e77a37b1275b29e26d8093c3868ce0cb88d87bcd0a1a",
+  "size": 1717248,
+  "sources": [
+    {
+      "change_log": "【Test】CI 中国区 v2.1.7-en",
+      "env": "cn-ci",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 10,
+        "base_version": "",
+        "desc": "",
+        "file_name": "A3561_LS3_FW_RELEASE_OTA_V2.1.7.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 15,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-api-ci.anker-in.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1685968495,
+      "url": "https://cn-soundcore.oss-accelerate.aliyuncs.com/upgrade/ci/1685968520560_A3561_LS3_FW_RELEASE_OTA_V2.1.7.bin",
+      "version": "2.1.8"
+    }
+  ],
+  "urls": [
+    "https://cn-soundcore.oss-accelerate.aliyuncs.com/upgrade/ci/1685968520560_A3561_LS3_FW_RELEASE_OTA_V2.1.7.bin"
+  ],
+  "versions_seen": [
+    "2.1.8"
+  ]
+}

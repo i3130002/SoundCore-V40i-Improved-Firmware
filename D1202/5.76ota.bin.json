@@ -1,0 +1,46 @@
+{
+  "envs_seen": [
+    "beta"
+  ],
+  "file_name": "5.76ota.bin",
+  "latest_update_time": 1764927066,
+  "md5": "922ed4a142d509c93b77b2a02d6d2ff9",
+  "primary_version": "5.76",
+  "product_code": "D1202",
+  "product_component": "ALL",
+  "product_names": [
+    "P31i"
+  ],
+  "rel_path": "D1202/5.76ota.bin",
+  "sha256": "9021c8eb35dbcee1597a0767fb8e5665fdd8e33bcffd5f1940a7b1851d5c5346",
+  "size": 524684,
+  "sources": [
+    {
+      "change_log": "【Beta】We've upgraded to the latest sound effects, resolved some rare issues, and improved the user experience.",
+      "env": "beta",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 3,
+        "base_version": "",
+        "desc": "",
+        "file_name": "5.76ota.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 3,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-beta.eufylife.com",
+      "is_forced": true,
+      "queried_version": "0.00",
+      "update_time": 1764927066,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/dev/1758601747571997_5.76ota.bin",
+      "version": "5.76"
+    }
+  ],
+  "urls": [
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/dev/1758601747571997_5.76ota.bin"
+  ],
+  "versions_seen": [
+    "5.76"
+  ]
+}

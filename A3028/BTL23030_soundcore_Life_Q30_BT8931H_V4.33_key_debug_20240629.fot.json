@@ -1,0 +1,46 @@
+{
+  "envs_seen": [
+    "cn-ci"
+  ],
+  "file_name": "BTL23030_soundcore_Life_Q30_BT8931H_V4.33_key_debug_20240629.fot",
+  "latest_update_time": 1719892284,
+  "md5": "a83ffddc6eba441e5fe9e021d3c97dbb",
+  "primary_version": "04.49",
+  "product_code": "A3028",
+  "product_component": "ALL",
+  "product_names": [
+    "Life Q30"
+  ],
+  "rel_path": "A3028/BTL23030_soundcore_Life_Q30_BT8931H_V4.33_key_debug_20240629.fot",
+  "sha256": "858d3656b98728ce6fbf9689f1d7a4e578539b490177766b4f11b7a35d468858",
+  "size": 533504,
+  "sources": [
+    {
+      "change_log": "BTL23030_soundcore_Life_Q30_BT8931H_V4.33_key_debug_20240629.fot",
+      "env": "cn-ci",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 5,
+        "base_version": "",
+        "desc": "",
+        "file_name": "BTL23030_soundcore_Life_Q30_BT8931H_V4.33_key_debug_20240629.fot",
+        "instruction_set": [],
+        "ios_upgrade_time": 5,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-api-ci.anker-in.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1719892284,
+      "url": "https://cn-soundcore.oss-accelerate.aliyuncs.com/upgrade/ci/1719892248756_BTL23030_soundcore_Life_Q30_BT8931H_V4.33_key_debug_20240629.fot",
+      "version": "04.49"
+    }
+  ],
+  "urls": [
+    "https://cn-soundcore.oss-accelerate.aliyuncs.com/upgrade/ci/1719892248756_BTL23030_soundcore_Life_Q30_BT8931H_V4.33_key_debug_20240629.fot"
+  ],
+  "versions_seen": [
+    "04.49"
+  ]
+}

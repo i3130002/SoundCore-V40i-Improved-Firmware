@@ -1,0 +1,92 @@
+{
+  "envs_seen": [
+    "eu",
+    "global",
+    "ci"
+  ],
+  "file_name": "DVT2_LOG_V2.60.bin",
+  "latest_update_time": 1739945106,
+  "md5": "8b2ce52f765bab68132113ab2d57bf8d",
+  "primary_version": "2.60",
+  "product_code": "A6610",
+  "product_component": "ALL",
+  "product_names": [
+    "Sleep A10"
+  ],
+  "rel_path": "A6610/DVT2_LOG_V2.60.bin",
+  "sha256": "e17174ff5d6248d547b0eba1cc72bd2d540649591099073042ed7aa3c9b812f4",
+  "size": 678867,
+  "sources": [
+    {
+      "change_log": "Bug fixes.\nYou can now set the sleep mode playback duration in the app.",
+      "env": "eu",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 5,
+        "base_version": "",
+        "desc": "",
+        "file_name": "DVT2_LOG_V2.60.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 5,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-eu.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1686736363,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1679902764454708_DVT2_LOG_V2.60.bin",
+      "version": "2.60"
+    },
+    {
+      "change_log": "Bug fixes.\nYou can now set the sleep mode playback duration in the app.",
+      "env": "global",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 5,
+        "base_version": "",
+        "desc": "",
+        "file_name": "DVT2_LOG_V2.60.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 5,
+        "require_box_version": ""
+      },
+      "host": "https://speaker.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1686736363,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1679902764454708_DVT2_LOG_V2.60.bin",
+      "version": "2.60"
+    },
+    {
+      "change_log": "【Test】【测试环境】2.60",
+      "env": "ci",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 10,
+        "base_version": "",
+        "desc": "",
+        "file_name": "DVT2_LOG_V2.60.bin",
+        "instruction_set": null,
+        "ios_upgrade_time": 10,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-ci.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1739945106,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1679554202924300_DVT2_LOG_V2.60.bin",
+      "version": "2.99"
+    }
+  ],
+  "urls": [
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1679902764454708_DVT2_LOG_V2.60.bin",
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1679554202924300_DVT2_LOG_V2.60.bin"
+  ],
+  "versions_seen": [
+    "2.60",
+    "2.99"
+  ]
+}

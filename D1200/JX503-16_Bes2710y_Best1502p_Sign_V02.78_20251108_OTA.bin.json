@@ -1,0 +1,46 @@
+{
+  "envs_seen": [
+    "cn-beta"
+  ],
+  "file_name": "JX503-16_Bes2710y_Best1502p_Sign_V02.78_20251108_OTA.bin",
+  "latest_update_time": 1762773072,
+  "md5": "494c57e7d476e0d7a2f7a7d5f7738aef",
+  "primary_version": "2.78",
+  "product_code": "D1200",
+  "product_component": "ALL",
+  "product_names": [
+    "Liberty Buds"
+  ],
+  "rel_path": "D1200/JX503-16_Bes2710y_Best1502p_Sign_V02.78_20251108_OTA.bin",
+  "sha256": "cc735f0a8f4552b2004d72155fe0aa5730d41dbef4b3764ca2ab79f06496b277",
+  "size": 2112224,
+  "sources": [
+    {
+      "change_log": "【Beta】修复问题，优化体验，支持LDAC",
+      "env": "cn-beta",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 5,
+        "base_version": "",
+        "desc": "",
+        "file_name": "JX503-16_Bes2710y_Best1502p_Sign_V02.78_20251108_OTA.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 5,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-api-beta.anker-in.com",
+      "is_forced": true,
+      "queried_version": "0.00",
+      "update_time": 1762773072,
+      "url": "https://cn-soundcore.oss-cn-shenzhen.aliyuncs.com/upgrade/ci/1762773021190716_JX503-16_Bes2710y_Best1502p_Sign_V02.78_20251108_OTA.bin",
+      "version": "2.78"
+    }
+  ],
+  "urls": [
+    "https://cn-soundcore.oss-cn-shenzhen.aliyuncs.com/upgrade/ci/1762773021190716_JX503-16_Bes2710y_Best1502p_Sign_V02.78_20251108_OTA.bin"
+  ],
+  "versions_seen": [
+    "2.78"
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "envs_seen": [
+    "ci"
+  ],
+  "file_name": "BTG23087_soundcore_Life_Q20_BT8931H_V4.42_KEY_DEBUG_20240816.fot",
+  "latest_update_time": 1724484701,
+  "md5": "4d5a165b32352901a380b967ac40e3cf",
+  "primary_version": "4.43",
+  "product_code": "A3025",
+  "product_component": "ALL",
+  "product_names": [
+    "Life Q20"
+  ],
+  "rel_path": "A3025/BTG23087_soundcore_Life_Q20_BT8931H_V4.42_KEY_DEBUG_20240816.fot",
+  "sha256": "ae66a0042e5a1d779d172cb0fd2a478aba05294767ab17f095380a3d1f3b924a",
+  "size": 545792,
+  "sources": [
+    {
+      "change_log": "4.42",
+      "env": "ci",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 5,
+        "base_version": "",
+        "desc": "",
+        "file_name": "BTG23087_soundcore_Life_Q20_BT8931H_V4.42_KEY_DEBUG_20240816.fot",
+        "instruction_set": null,
+        "ios_upgrade_time": 5,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-ci.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1724484701,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1724484675375376_BTG23087_soundcore_Life_Q20_BT8931H_V4.42_KEY_DEBUG_20240816.fot",
+      "version": "4.43"
+    }
+  ],
+  "urls": [
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1724484675375376_BTG23087_soundcore_Life_Q20_BT8931H_V4.42_KEY_DEBUG_20240816.fot"
+  ],
+  "versions_seen": [
+    "4.43"
+  ]
+}

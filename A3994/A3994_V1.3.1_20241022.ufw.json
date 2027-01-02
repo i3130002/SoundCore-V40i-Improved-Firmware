@@ -1,0 +1,116 @@
+{
+  "envs_seen": [
+    "eu",
+    "global",
+    "ci",
+    "cn"
+  ],
+  "file_name": "A3994_V1.3.1_20241022.ufw",
+  "latest_update_time": 1731922621,
+  "md5": "99fdb4d02911ad380bba5676de267b40",
+  "primary_version": "1.31",
+  "product_code": "A3994",
+  "product_component": "ALL",
+  "product_names": [
+    "soundcore K20i",
+    "K20i"
+  ],
+  "rel_path": "A3994/A3994_V1.3.1_20241022.ufw",
+  "sha256": "711320bbb5d2c349784e3a795a4dad09f6bc1621a8b0ee580bbc4c7b0fd9d35f",
+  "size": 1177472,
+  "sources": [
+    {
+      "change_log": "Optimize sound quality clarity",
+      "env": "eu",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 5,
+        "base_version": "",
+        "desc": "",
+        "file_name": "A3994_V1.3.1_20241022.ufw",
+        "instruction_set": [],
+        "ios_upgrade_time": 5,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-eu.eufylife.com",
+      "is_forced": true,
+      "queried_version": "0.00",
+      "update_time": 1731922318,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1731038587606791_A3994_V1.3.1_20241022.ufw",
+      "version": "1.31"
+    },
+    {
+      "change_log": "Optimize sound quality clarity",
+      "env": "global",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 5,
+        "base_version": "",
+        "desc": "",
+        "file_name": "A3994_V1.3.1_20241022.ufw",
+        "instruction_set": [],
+        "ios_upgrade_time": 5,
+        "require_box_version": ""
+      },
+      "host": "https://speaker.eufylife.com",
+      "is_forced": true,
+      "queried_version": "0.00",
+      "update_time": 1731922318,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1731038587606791_A3994_V1.3.1_20241022.ufw",
+      "version": "1.31"
+    },
+    {
+      "change_log": "【Test】1.31",
+      "env": "ci",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 5,
+        "base_version": "",
+        "desc": "",
+        "file_name": "A3994_V1.3.1_20241022.ufw",
+        "instruction_set": null,
+        "ios_upgrade_time": 5,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-ci.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1729738000,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1729737996349399_A3994_V1.3.1_20241022.ufw",
+      "version": "1.88"
+    },
+    {
+      "change_log": "Optimize sound quality clarity",
+      "env": "cn",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 5,
+        "base_version": "",
+        "desc": "",
+        "file_name": "A3994_V1.3.1_20241022.ufw",
+        "instruction_set": [],
+        "ios_upgrade_time": 5,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-api.anker-in.com",
+      "is_forced": true,
+      "queried_version": "0.00",
+      "update_time": 1731922621,
+      "url": "https://cn-soundcore.oss-cn-shenzhen.aliyuncs.com/upgrade/prod/1731921019188145_A3994_V1.3.1_20241022.ufw",
+      "version": "1.31"
+    }
+  ],
+  "urls": [
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1731038587606791_A3994_V1.3.1_20241022.ufw",
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1729737996349399_A3994_V1.3.1_20241022.ufw",
+    "https://cn-soundcore.oss-cn-shenzhen.aliyuncs.com/upgrade/prod/1731921019188145_A3994_V1.3.1_20241022.ufw"
+  ],
+  "versions_seen": [
+    "1.31",
+    "1.88"
+  ]
+}

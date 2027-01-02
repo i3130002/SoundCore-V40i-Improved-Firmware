@@ -1,0 +1,92 @@
+{
+  "envs_seen": [
+    "eu",
+    "global",
+    "cn"
+  ],
+  "file_name": "D1203_20260626_35530943_baf2b598_ebf5768_06.45_release_signed_compress_ota.bin",
+  "latest_update_time": 1784809928,
+  "md5": "64388f38329a272faf252a9952ee139b",
+  "primary_version": "6.45",
+  "product_code": "D1203",
+  "product_component": "ALL",
+  "product_names": [
+    "Liberty 5 Pro"
+  ],
+  "rel_path": "D1203/D1203_20260626_35530943_baf2b598_ebf5768_06.45_release_signed_compress_ota.bin",
+  "sha256": "0080cbf3155695e42522c1b6cf3d6b3f80924c782ee81d4134ce3974f306b1fe",
+  "size": 2611992,
+  "sources": [
+    {
+      "change_log": " Bug fixes and user experience optimization",
+      "env": "eu",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 4,
+        "base_version": "",
+        "desc": "",
+        "file_name": "D1203_20260626_35530943_baf2b598_ebf5768_06.45_release_signed_compress_ota.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 4,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-eu.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1784717544,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1783407753949973_D1203_20260626_35530943_baf2b598_ebf5768_06.45_release_signed_compress_ota.bin",
+      "version": "6.45"
+    },
+    {
+      "change_log": " Bug fixes and user experience optimization",
+      "env": "global",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 4,
+        "base_version": "",
+        "desc": "",
+        "file_name": "D1203_20260626_35530943_baf2b598_ebf5768_06.45_release_signed_compress_ota.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 4,
+        "require_box_version": ""
+      },
+      "host": "https://speaker.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1784717544,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1783407753949973_D1203_20260626_35530943_baf2b598_ebf5768_06.45_release_signed_compress_ota.bin",
+      "version": "6.45"
+    },
+    {
+      "change_log": " Bug fixes and user experience optimization",
+      "env": "cn",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 4,
+        "base_version": "",
+        "desc": "",
+        "file_name": "D1203_20260626_35530943_baf2b598_ebf5768_06.45_release_signed_compress_ota.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 4,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-api.anker-in.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1784809928,
+      "url": "https://cn-soundcore.oss-cn-shenzhen.aliyuncs.com/upgrade/prod/1784803236535120_D1203_20260626_35530943_baf2b598_ebf5768_06.45_release_signed_compress_ota.bin",
+      "version": "06.45"
+    }
+  ],
+  "urls": [
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1783407753949973_D1203_20260626_35530943_baf2b598_ebf5768_06.45_release_signed_compress_ota.bin",
+    "https://cn-soundcore.oss-cn-shenzhen.aliyuncs.com/upgrade/prod/1784803236535120_D1203_20260626_35530943_baf2b598_ebf5768_06.45_release_signed_compress_ota.bin"
+  ],
+  "versions_seen": [
+    "6.45",
+    "06.45"
+  ]
+}

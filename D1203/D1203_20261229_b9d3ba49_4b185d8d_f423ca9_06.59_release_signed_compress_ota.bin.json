@@ -1,0 +1,46 @@
+{
+  "envs_seen": [
+    "ci"
+  ],
+  "file_name": "D1203_20261229_b9d3ba49_4b185d8d_f423ca9_06.59_release_signed_compress_ota.bin",
+  "latest_update_time": 1798709456,
+  "md5": "99c89094175ed5cca5dc1f962451e462",
+  "primary_version": "6.76",
+  "product_code": "D1203",
+  "product_component": "ALL",
+  "product_names": [
+    "Liberty 5 Pro"
+  ],
+  "rel_path": "D1203/D1203_20261229_b9d3ba49_4b185d8d_f423ca9_06.59_release_signed_compress_ota.bin",
+  "sha256": "7eeb9d2df2e0d6a47b8ade70a1e1742892ac63848f31d22fdda2eaaf240414f7",
+  "size": 2423778,
+  "sources": [
+    {
+      "change_log": "【Test】D1203 CI-US用06.74版本",
+      "env": "ci",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 10,
+        "base_version": "",
+        "desc": "",
+        "file_name": "D1203_20261229_b9d3ba49_4b185d8d_f423ca9_06.59_release_signed_compress_ota.bin",
+        "instruction_set": null,
+        "ios_upgrade_time": 10,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-ci.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1798709456,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1798709418251498_D1203_20261229_b9d3ba49_4b185d8d_f423ca9_06.59_release_signed_compress_ota.bin",
+      "version": "6.76"
+    }
+  ],
+  "urls": [
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1798709418251498_D1203_20261229_b9d3ba49_4b185d8d_f423ca9_06.59_release_signed_compress_ota.bin"
+  ],
+  "versions_seen": [
+    "6.76"
+  ]
+}

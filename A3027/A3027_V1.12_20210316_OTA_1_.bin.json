@@ -1,0 +1,68 @@
+{
+  "envs_seen": [
+    "cn-ci",
+    "cn-beta"
+  ],
+  "file_name": "A3027_V1.12_20210316_OTA_1_.bin",
+  "latest_update_time": 1616651295,
+  "md5": "888b210dda6c0de3c8dcdf757e78e758",
+  "primary_version": "1.13",
+  "product_code": "A3027",
+  "product_component": "ALL",
+  "product_names": [
+    "Life Q35"
+  ],
+  "rel_path": "A3027/A3027_V1.12_20210316_OTA_1_.bin",
+  "sha256": "cd73dd61038a1faa04c61eae21933f7cfc2a7aebaf81fd21419acfe496eb88d5",
+  "size": 1183896,
+  "sources": [
+    {
+      "change_log": "TEST 1.12",
+      "env": "cn-ci",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 0,
+        "base_version": "",
+        "desc": "",
+        "file_name": "A3027_V1.12_20210316_OTA (1).bin",
+        "instruction_set": null,
+        "ios_upgrade_time": 0,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-api-ci.anker-in.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1616651295,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1616644325020430_A3027_V1.12_20210316_OTA (1).bin",
+      "version": "1.13"
+    },
+    {
+      "change_log": "TEST 1.12",
+      "env": "cn-beta",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 0,
+        "base_version": "",
+        "desc": "",
+        "file_name": "A3027_V1.12_20210316_OTA (1).bin",
+        "instruction_set": null,
+        "ios_upgrade_time": 0,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-api-beta.anker-in.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1616651295,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1616644325020430_A3027_V1.12_20210316_OTA (1).bin",
+      "version": "1.13"
+    }
+  ],
+  "urls": [
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1616644325020430_A3027_V1.12_20210316_OTA (1).bin"
+  ],
+  "versions_seen": [
+    "1.13"
+  ]
+}

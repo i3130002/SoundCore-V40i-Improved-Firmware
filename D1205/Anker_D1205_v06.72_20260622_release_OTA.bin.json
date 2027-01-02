@@ -1,0 +1,91 @@
+{
+  "envs_seen": [
+    "eu",
+    "global",
+    "cn"
+  ],
+  "file_name": "Anker_D1205_v06.72_20260622_release_OTA.bin",
+  "latest_update_time": 1782906967,
+  "md5": "da0e231df415f073b248fad790380747",
+  "primary_version": "6.72",
+  "product_code": "D1205",
+  "product_component": "ALL",
+  "product_names": [
+    "P42i"
+  ],
+  "rel_path": "D1205/Anker_D1205_v06.72_20260622_release_OTA.bin",
+  "sha256": "76976936172f3703b71fc3f01dfd2e479d0b160c72c2c5d45d175cacd8f4cd44",
+  "size": 529333,
+  "sources": [
+    {
+      "change_log": "Bug fixes and user experience optimization",
+      "env": "eu",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 3,
+        "base_version": "",
+        "desc": "",
+        "file_name": "Anker_D1205_v06.72_20260622_release_OTA.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 3,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-eu.eufylife.com",
+      "is_forced": true,
+      "queried_version": "0.00",
+      "update_time": 1782906949,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1782791516126342_Anker_D1205_v06.72_20260622_release_OTA.bin",
+      "version": "6.72"
+    },
+    {
+      "change_log": "Bug fixes and user experience optimization",
+      "env": "global",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 3,
+        "base_version": "",
+        "desc": "",
+        "file_name": "Anker_D1205_v06.72_20260622_release_OTA.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 3,
+        "require_box_version": ""
+      },
+      "host": "https://speaker.eufylife.com",
+      "is_forced": true,
+      "queried_version": "0.00",
+      "update_time": 1782906949,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1782791516126342_Anker_D1205_v06.72_20260622_release_OTA.bin",
+      "version": "6.72"
+    },
+    {
+      "change_log": "Bug fixes and user experience optimization",
+      "env": "cn",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 5,
+        "base_version": "",
+        "desc": "",
+        "file_name": "Anker_D1205_v06.72_20260622_release_OTA.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 5,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-api.anker-in.com",
+      "is_forced": true,
+      "queried_version": "0.00",
+      "update_time": 1782906967,
+      "url": "https://cn-soundcore.oss-cn-shenzhen.aliyuncs.com/upgrade/prod/1782899075112730_Anker_D1205_v06.72_20260622_release_OTA.bin",
+      "version": "6.72"
+    }
+  ],
+  "urls": [
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1782791516126342_Anker_D1205_v06.72_20260622_release_OTA.bin",
+    "https://cn-soundcore.oss-cn-shenzhen.aliyuncs.com/upgrade/prod/1782899075112730_Anker_D1205_v06.72_20260622_release_OTA.bin"
+  ],
+  "versions_seen": [
+    "6.72"
+  ]
+}

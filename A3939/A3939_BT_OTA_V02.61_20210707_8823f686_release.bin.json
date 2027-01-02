@@ -1,0 +1,46 @@
+{
+  "envs_seen": [
+    "cn"
+  ],
+  "file_name": "A3939_BT_OTA_V02.61_20210707_8823f686_release.bin",
+  "latest_update_time": 1627959965,
+  "md5": "0c0c5ba6198576ec3758060d93937197",
+  "primary_version": "2.61",
+  "product_code": "A3939",
+  "product_component": "ALL",
+  "product_names": [
+    "Life P3"
+  ],
+  "rel_path": "A3939/A3939_BT_OTA_V02.61_20210707_8823f686_release.bin",
+  "sha256": "6d615bc949a6543c3d35a2e919ccea12b8feeb7c91ec61348557447d304c9540",
+  "size": 1826932,
+  "sources": [
+    {
+      "change_log": "1. Charging logic has been improved.\n2. Call performance has been improved. ",
+      "env": "cn",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 0,
+        "base_version": "",
+        "desc": "",
+        "file_name": "A3939_BT_OTA_V02.61_20210707_8823f686_release.bin",
+        "instruction_set": null,
+        "ios_upgrade_time": 0,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-api.anker-in.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1627959965,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1626675871296015_A3939_BT_OTA_V02.61_20210707_8823f686_release.bin",
+      "version": "2.61"
+    }
+  ],
+  "urls": [
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1626675871296015_A3939_BT_OTA_V02.61_20210707_8823f686_release.bin"
+  ],
+  "versions_seen": [
+    "2.61"
+  ]
+}

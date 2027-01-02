@@ -1,0 +1,70 @@
+{
+  "envs_seen": [
+    "cn",
+    "ci"
+  ],
+  "file_name": "ANKER_A3302_V015_OTA.bin",
+  "latest_update_time": 1641356654,
+  "md5": "f28dcc0a73baa7b98bc9f26926d6c738",
+  "primary_version": "41.15",
+  "product_code": "A3302",
+  "product_component": "ALL",
+  "product_names": [
+    "PowerConf S3"
+  ],
+  "rel_path": "A3302/ANKER_A3302_V015_OTA.bin",
+  "sha256": "eb43a975fc55565f68575d9c8f740eecadedf31df849b7b47906e0ff0dada007",
+  "size": 1703936,
+  "sources": [
+    {
+      "change_log": "fix some bugs",
+      "env": "cn",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 3,
+        "base_version": "",
+        "desc": "",
+        "file_name": "ANKER_A3302_V015_OTA.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 3,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-api.anker-in.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1635319603,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1635319545658692_ANKER_A3302_V015_OTA.bin",
+      "version": "41.15"
+    },
+    {
+      "change_log": "v15 version test",
+      "env": "ci",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 3,
+        "base_version": "",
+        "desc": "",
+        "file_name": "ANKER_A3302_V015_OTA.bin",
+        "instruction_set": null,
+        "ios_upgrade_time": 3,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-ci.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1641356654,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1634617213187992_ANKER_A3302_V015_OTA.bin",
+      "version": "42.16"
+    }
+  ],
+  "urls": [
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1635319545658692_ANKER_A3302_V015_OTA.bin",
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1634617213187992_ANKER_A3302_V015_OTA.bin"
+  ],
+  "versions_seen": [
+    "41.15",
+    "42.16"
+  ]
+}

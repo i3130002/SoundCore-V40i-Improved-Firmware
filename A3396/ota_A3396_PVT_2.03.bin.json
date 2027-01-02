@@ -1,0 +1,46 @@
+{
+  "envs_seen": [
+    "cn-beta"
+  ],
+  "file_name": "ota_A3396_PVT_2.03.bin",
+  "latest_update_time": 1617847355,
+  "md5": "0c8b25d9684845349ccfa857939abe03",
+  "primary_version": "2.04",
+  "product_code": "A3396",
+  "product_component": "ALL",
+  "product_names": [
+    "Trance Go"
+  ],
+  "rel_path": "A3396/ota_A3396_PVT_2.03.bin",
+  "sha256": "05e8bf45572dd818ba82448111ec2b1dc8c17f3cb50deeaa530ceb60b9cef915",
+  "size": 3732992,
+  "sources": [
+    {
+      "change_log": "测试V2.03",
+      "env": "cn-beta",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 15,
+        "base_version": "",
+        "desc": "",
+        "file_name": "ota_A3396_PVT_2.03.bin",
+        "instruction_set": null,
+        "ios_upgrade_time": 15,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-api-beta.anker-in.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1617847355,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1617847326460734_ota_A3396_PVT_2.03.bin",
+      "version": "2.04"
+    }
+  ],
+  "urls": [
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1617847326460734_ota_A3396_PVT_2.03.bin"
+  ],
+  "versions_seen": [
+    "2.04"
+  ]
+}

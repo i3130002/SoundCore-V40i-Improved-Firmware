@@ -1,0 +1,69 @@
+{
+  "envs_seen": [
+    "cn-beta",
+    "beta"
+  ],
+  "file_name": "d1204_ota_V00.71_release_20260211172218.zip",
+  "latest_update_time": 1771702336,
+  "md5": "49546c34ec79db6227d746de2e057526",
+  "primary_version": "0.71",
+  "product_code": "D1204",
+  "product_component": "D1204-Box",
+  "product_names": [
+    "Liberty 5 Pro Max"
+  ],
+  "rel_path": "D1204/d1204_ota_V00.71_release_20260211172218.zip",
+  "sha256": "b20562b2240f2d19fb82ee27d78fbf33251cc3913a5a4d597803cde650eae032",
+  "size": 2383159,
+  "sources": [
+    {
+      "change_log": "【Beta】Optimize known issue",
+      "env": "cn-beta",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 5,
+        "base_version": "",
+        "desc": "",
+        "file_name": "d1204_ota_V00.71_release_20260211172218.zip",
+        "instruction_set": [],
+        "ios_upgrade_time": 5,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-api-beta.anker-in.com",
+      "is_forced": true,
+      "queried_version": "0.00",
+      "update_time": 1771146658,
+      "url": "https://cn-soundcore.oss-cn-shenzhen.aliyuncs.com/upgrade/ci/1771146580782388_d1204_ota_V00.71_release_20260211172218.zip",
+      "version": "0.71"
+    },
+    {
+      "change_log": "【Beta】Bug fixes",
+      "env": "beta",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 5,
+        "base_version": "",
+        "desc": "",
+        "file_name": "d1204_ota_V00.71_release_20260211172218.zip",
+        "instruction_set": [],
+        "ios_upgrade_time": 5,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-beta.eufylife.com",
+      "is_forced": true,
+      "queried_version": "0.00",
+      "update_time": 1771702336,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/dev/1771702228251065_d1204_ota_V00.71_release_20260211172218.zip",
+      "version": "0.71"
+    }
+  ],
+  "urls": [
+    "https://cn-soundcore.oss-cn-shenzhen.aliyuncs.com/upgrade/ci/1771146580782388_d1204_ota_V00.71_release_20260211172218.zip",
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/dev/1771702228251065_d1204_ota_V00.71_release_20260211172218.zip"
+  ],
+  "versions_seen": [
+    "0.71"
+  ]
+}

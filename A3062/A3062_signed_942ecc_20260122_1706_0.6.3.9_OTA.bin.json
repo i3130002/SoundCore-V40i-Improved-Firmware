@@ -1,0 +1,68 @@
+{
+  "envs_seen": [
+    "eu",
+    "global"
+  ],
+  "file_name": "A3062_signed_942ecc_20260122_1706_0.6.3.9_OTA.bin",
+  "latest_update_time": 1772520582,
+  "md5": "8157ede7a0ebd56902f289d79e71b3ed",
+  "primary_version": "6.39",
+  "product_code": "A3062",
+  "product_component": "ALL",
+  "product_names": [
+    "Space One Pro"
+  ],
+  "rel_path": "A3062/A3062_signed_942ecc_20260122_1706_0.6.3.9_OTA.bin",
+  "sha256": "3ce1c86080585367c8f3d83d64438037d8a7f1d239c779f5a365b077b02a6e52",
+  "size": 3121408,
+  "sources": [
+    {
+      "change_log": "fix bugs",
+      "env": "eu",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 5,
+        "base_version": "",
+        "desc": "",
+        "file_name": "A3062_signed_942ecc_20260122_1706_0.6.3.9_OTA.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 5,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-eu.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1772520582,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1771908208208982_A3062_signed_942ecc_20260122_1706_0.6.3.9_OTA.bin",
+      "version": "6.39"
+    },
+    {
+      "change_log": "fix bugs",
+      "env": "global",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 5,
+        "base_version": "",
+        "desc": "",
+        "file_name": "A3062_signed_942ecc_20260122_1706_0.6.3.9_OTA.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 5,
+        "require_box_version": ""
+      },
+      "host": "https://speaker.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1772520582,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1771908208208982_A3062_signed_942ecc_20260122_1706_0.6.3.9_OTA.bin",
+      "version": "6.39"
+    }
+  ],
+  "urls": [
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1771908208208982_A3062_signed_942ecc_20260122_1706_0.6.3.9_OTA.bin"
+  ],
+  "versions_seen": [
+    "6.39"
+  ]
+}

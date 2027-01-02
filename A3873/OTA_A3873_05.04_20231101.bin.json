@@ -1,0 +1,46 @@
+{
+  "envs_seen": [
+    "ci"
+  ],
+  "file_name": "OTA_A3873_05.04_20231101.bin",
+  "latest_update_time": 1701225202,
+  "md5": "55a62560e23c42369b1af7186ccb9f08",
+  "primary_version": "5.05",
+  "product_code": "A3873",
+  "product_component": "ALL",
+  "product_names": [
+    "V30i"
+  ],
+  "rel_path": "A3873/OTA_A3873_05.04_20231101.bin",
+  "sha256": "6f42ede49089f0f32cfab0fcec6426a4f3b142458d739eb231fe774eaa958aa7",
+  "size": 882344,
+  "sources": [
+    {
+      "change_log": "【Test】OTA_A3873_05.04_20231101--Bata",
+      "env": "ci",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 5,
+        "base_version": "",
+        "desc": "",
+        "file_name": "OTA_A3873_05.04_20231101.bin",
+        "instruction_set": null,
+        "ios_upgrade_time": 5,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-ci.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1701225202,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1698905750051776_OTA_A3873_05.04_20231101.bin",
+      "version": "5.05"
+    }
+  ],
+  "urls": [
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1698905750051776_OTA_A3873_05.04_20231101.bin"
+  ],
+  "versions_seen": [
+    "5.05"
+  ]
+}

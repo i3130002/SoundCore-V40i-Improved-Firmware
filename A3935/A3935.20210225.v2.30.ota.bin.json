@@ -1,0 +1,68 @@
+{
+  "envs_seen": [
+    "cn-ci",
+    "cn-beta"
+  ],
+  "file_name": "A3935.20210225.v2.30.ota.bin",
+  "latest_update_time": 1614251930,
+  "md5": "83dfa4f29e81ad12e07488cedeb97212",
+  "primary_version": "2.31",
+  "product_code": "A3935",
+  "product_component": "ALL",
+  "product_names": [
+    "Life A2 NC"
+  ],
+  "rel_path": "A3935/A3935.20210225.v2.30.ota.bin",
+  "sha256": "92871c5bb4a86a41c2bc6817a693fc6a05b70e28c7bbe119972b1ccae5ecc91e",
+  "size": 1692988,
+  "sources": [
+    {
+      "change_log": "2.30支持单击功能",
+      "env": "cn-ci",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 0,
+        "base_version": "",
+        "desc": "",
+        "file_name": "A3935.20210225.v2.30.ota.bin",
+        "instruction_set": null,
+        "ios_upgrade_time": 0,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-api-ci.anker-in.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1614251930,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1614251914833798_A3935.20210225.v2.30.ota.bin",
+      "version": "2.31"
+    },
+    {
+      "change_log": "2.30支持单击功能",
+      "env": "cn-beta",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 0,
+        "base_version": "",
+        "desc": "",
+        "file_name": "A3935.20210225.v2.30.ota.bin",
+        "instruction_set": null,
+        "ios_upgrade_time": 0,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-api-beta.anker-in.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1614251930,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1614251914833798_A3935.20210225.v2.30.ota.bin",
+      "version": "2.31"
+    }
+  ],
+  "urls": [
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1614251914833798_A3935.20210225.v2.30.ota.bin"
+  ],
+  "versions_seen": [
+    "2.31"
+  ]
+}

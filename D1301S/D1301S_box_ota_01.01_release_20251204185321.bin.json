@@ -1,0 +1,46 @@
+{
+  "envs_seen": [
+    "ci"
+  ],
+  "file_name": "D1301S_box_ota_01.01_release_20251204185321.bin",
+  "latest_update_time": 1783938797,
+  "md5": "519cc6c21598ceb19aba0540bebcdeef",
+  "primary_version": "1.99",
+  "product_code": "D1301S",
+  "product_component": "D1301S-Box",
+  "product_names": [
+    "Sleep A30 Special"
+  ],
+  "rel_path": "D1301S/D1301S_box_ota_01.01_release_20251204185321.bin",
+  "sha256": "ed1cf965d94b6c492d1af252821f4985a24985b8a749859da1fdf5853efc765c",
+  "size": 1561180,
+  "sources": [
+    {
+      "change_log": "【Test】1301s盒子01.01",
+      "env": "ci",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 10,
+        "base_version": "",
+        "desc": "",
+        "file_name": "D1301S_box_ota_01.01_release_20251204185321.bin",
+        "instruction_set": null,
+        "ios_upgrade_time": 10,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-ci.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1783938797,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1767168650264889_D1301S_box_ota_01.01_release_20251204185321.bin",
+      "version": "1.99"
+    }
+  ],
+  "urls": [
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1767168650264889_D1301S_box_ota_01.01_release_20251204185321.bin"
+  ],
+  "versions_seen": [
+    "1.99"
+  ]
+}

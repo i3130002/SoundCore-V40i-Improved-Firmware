@@ -1,0 +1,140 @@
+{
+  "envs_seen": [
+    "eu",
+    "global",
+    "ci",
+    "cn",
+    "cn-ci"
+  ],
+  "file_name": "open_RELEASE_A3954_charging_box_MP_V2.58_C499-FFA3EADE_2024-11-05.ufw",
+  "latest_update_time": 1758513632,
+  "md5": "db23e5c6381797f71c0030646a6db2ed",
+  "primary_version": "2.58",
+  "product_code": "A3954",
+  "product_component": "A3954-Box",
+  "product_names": [
+    "soundcore Liberty 4pro",
+    "Liberty 4 Pro",
+    "soundcore Liberty 4 Pro"
+  ],
+  "rel_path": "A3954/open_RELEASE_A3954_charging_box_MP_V2.58_C499-FFA3EADE_2024-11-05.ufw",
+  "sha256": "70246fbf611d61503cc69b131e8a26104fc6f3fe9c7fb6f6246e6beea18a4cb2",
+  "size": 1781120,
+  "sources": [
+    {
+      "change_log": "Fix bugs",
+      "env": "eu",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 0,
+        "base_version": "",
+        "desc": "",
+        "file_name": "open_RELEASE_A3954_charging_box_MP_V2.58_C499-FFA3EADE_2024-11-05.ufw",
+        "instruction_set": [],
+        "ios_upgrade_time": 0,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-eu.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1731900035,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1731057673521905_open_RELEASE_A3954_charging_box_MP_V2.58_C499-FFA3EADE_2024-11-05.ufw",
+      "version": "2.58"
+    },
+    {
+      "change_log": "Fix bugs",
+      "env": "global",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 0,
+        "base_version": "",
+        "desc": "",
+        "file_name": "open_RELEASE_A3954_charging_box_MP_V2.58_C499-FFA3EADE_2024-11-05.ufw",
+        "instruction_set": [],
+        "ios_upgrade_time": 0,
+        "require_box_version": ""
+      },
+      "host": "https://speaker.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1731900035,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1731057673521905_open_RELEASE_A3954_charging_box_MP_V2.58_C499-FFA3EADE_2024-11-05.ufw",
+      "version": "2.58"
+    },
+    {
+      "change_log": "耳机盒v_2.58----开窗版本，整机使用！！！",
+      "env": "ci",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 10,
+        "base_version": "",
+        "desc": "",
+        "file_name": "open_RELEASE_A3954_charging_box_MP_V2.58_C499-FFA3EADE_2024-11-05.ufw",
+        "instruction_set": null,
+        "ios_upgrade_time": 10,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-ci.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1758513632,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1730863197829461_open_RELEASE_A3954_charging_box_MP_V2.58_C499-FFA3EADE_2024-11-05.ufw",
+      "version": "2.59"
+    },
+    {
+      "change_log": "Fix bugs",
+      "env": "cn",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 0,
+        "base_version": "",
+        "desc": "",
+        "file_name": "open_RELEASE_A3954_charging_box_MP_V2.58_C499-FFA3EADE_2024-11-05.ufw",
+        "instruction_set": [],
+        "ios_upgrade_time": 0,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-api.anker-in.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1731654729,
+      "url": "https://cn-soundcore.oss-cn-shenzhen.aliyuncs.com/upgrade/prod/1731057862783444_open_RELEASE_A3954_charging_box_MP_V2.58_C499-FFA3EADE_2024-11-05.ufw",
+      "version": "2.58"
+    },
+    {
+      "change_log": "【Test】2.58  release版本，其他人不要升级！！！",
+      "env": "cn-ci",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 5,
+        "base_version": "",
+        "desc": "",
+        "file_name": "open_RELEASE_A3954_charging_box_MP_V2.58_C499-FFA3EADE_2024-11-05.ufw",
+        "instruction_set": [],
+        "ios_upgrade_time": 5,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-api-ci.anker-in.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1730888496,
+      "url": "https://cn-soundcore.oss-cn-shenzhen.aliyuncs.com/upgrade/ci/1730862764679474_open_RELEASE_A3954_charging_box_MP_V2.58_C499-FFA3EADE_2024-11-05.ufw",
+      "version": "2.58"
+    }
+  ],
+  "urls": [
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1731057673521905_open_RELEASE_A3954_charging_box_MP_V2.58_C499-FFA3EADE_2024-11-05.ufw",
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1730863197829461_open_RELEASE_A3954_charging_box_MP_V2.58_C499-FFA3EADE_2024-11-05.ufw",
+    "https://cn-soundcore.oss-cn-shenzhen.aliyuncs.com/upgrade/prod/1731057862783444_open_RELEASE_A3954_charging_box_MP_V2.58_C499-FFA3EADE_2024-11-05.ufw",
+    "https://cn-soundcore.oss-cn-shenzhen.aliyuncs.com/upgrade/ci/1730862764679474_open_RELEASE_A3954_charging_box_MP_V2.58_C499-FFA3EADE_2024-11-05.ufw"
+  ],
+  "versions_seen": [
+    "2.58",
+    "2.59"
+  ]
+}

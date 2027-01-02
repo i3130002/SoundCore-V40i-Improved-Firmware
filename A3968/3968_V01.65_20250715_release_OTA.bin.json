@@ -1,0 +1,92 @@
+{
+  "envs_seen": [
+    "eu",
+    "global",
+    "ci"
+  ],
+  "file_name": "3968_V01.65_20250715_release_OTA.bin",
+  "latest_update_time": 1753434156,
+  "md5": "9fd66a060e402dce80103e1af4a7257e",
+  "primary_version": "1.65",
+  "product_code": "A3968",
+  "product_component": "ALL",
+  "product_names": [
+    "Sport X20"
+  ],
+  "rel_path": "A3968/3968_V01.65_20250715_release_OTA.bin",
+  "sha256": "8e620b3d52dc26edd55fc9af1a04d55de4efa531377628a4e6f12ca1f0c73c70",
+  "size": 1266504,
+  "sources": [
+    {
+      "change_log": "Optimize known issue",
+      "env": "eu",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 5,
+        "base_version": "",
+        "desc": "",
+        "file_name": "3968_V01.65_20250715_release_OTA.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 5,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-eu.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1753434156,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1752824777990672_3968_V01.65_20250715_release_OTA.bin",
+      "version": "1.65"
+    },
+    {
+      "change_log": "Optimize known issue",
+      "env": "global",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 5,
+        "base_version": "",
+        "desc": "",
+        "file_name": "3968_V01.65_20250715_release_OTA.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 5,
+        "require_box_version": ""
+      },
+      "host": "https://speaker.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1753434156,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1752824777990672_3968_V01.65_20250715_release_OTA.bin",
+      "version": "1.65"
+    },
+    {
+      "change_log": "【Test】3968_V01.65提测版本",
+      "env": "ci",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 5,
+        "base_version": "",
+        "desc": "",
+        "file_name": "3968_V01.65_20250715_release_OTA.bin",
+        "instruction_set": null,
+        "ios_upgrade_time": 5,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-ci.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1752545255,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1752545247140471_3968_V01.65_20250715_release_OTA.bin",
+      "version": "1.66"
+    }
+  ],
+  "urls": [
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1752824777990672_3968_V01.65_20250715_release_OTA.bin",
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1752545247140471_3968_V01.65_20250715_release_OTA.bin"
+  ],
+  "versions_seen": [
+    "1.65",
+    "1.66"
+  ]
+}

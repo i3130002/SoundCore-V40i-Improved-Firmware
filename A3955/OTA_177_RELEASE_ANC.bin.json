@@ -1,0 +1,68 @@
+{
+  "envs_seen": [
+    "eu",
+    "global"
+  ],
+  "file_name": "OTA_177_RELEASE_ANC.bin",
+  "latest_update_time": 1775638856,
+  "md5": "d89e47bf49544ea80a9bcbcc32ee486f",
+  "primary_version": "1.77",
+  "product_code": "A3955",
+  "product_component": "ALL",
+  "product_names": [
+    "P40i"
+  ],
+  "rel_path": "A3955/OTA_177_RELEASE_ANC.bin",
+  "sha256": "33b46d5121463f0d0fa01fd597b324d5d8597cafe51fc1e62225695e4d4cc7fa",
+  "size": 1061696,
+  "sources": [
+    {
+      "change_log": "Bug fixes",
+      "env": "eu",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 5,
+        "base_version": "",
+        "desc": "",
+        "file_name": "OTA_177_RELEASE_ANC.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 5,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-eu.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1775638856,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1773285256746685_OTA_177_RELEASE_ANC.bin",
+      "version": "1.77"
+    },
+    {
+      "change_log": "Bug fixes",
+      "env": "global",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 5,
+        "base_version": "",
+        "desc": "",
+        "file_name": "OTA_177_RELEASE_ANC.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 5,
+        "require_box_version": ""
+      },
+      "host": "https://speaker.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1775638856,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1773285256746685_OTA_177_RELEASE_ANC.bin",
+      "version": "1.77"
+    }
+  ],
+  "urls": [
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1773285256746685_OTA_177_RELEASE_ANC.bin"
+  ],
+  "versions_seen": [
+    "1.77"
+  ]
+}

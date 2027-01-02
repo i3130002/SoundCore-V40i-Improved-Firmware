@@ -1,0 +1,94 @@
+{
+  "envs_seen": [
+    "eu",
+    "global",
+    "ci"
+  ],
+  "file_name": "D1206_E_BES2710Y_V469_RLS_20261109_OTA.bin",
+  "latest_update_time": 1797307441,
+  "md5": "1f03f8249bf6a1be01727a9eb8172edb",
+  "primary_version": "4.69",
+  "product_code": "D1206",
+  "product_component": "ALL",
+  "product_names": [
+    "Liberty Buds 2",
+    "D1206"
+  ],
+  "rel_path": "D1206/D1206_E_BES2710Y_V469_RLS_20261109_OTA.bin",
+  "sha256": "2cfa358f8ca99431535338c2a256786d0aef5050ed4df905ffb795698cdbccde",
+  "size": 2292921,
+  "sources": [
+    {
+      "change_log": "Bug fixes and user experience optimization",
+      "env": "eu",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 10,
+        "base_version": "",
+        "desc": "",
+        "file_name": "D1206_E_BES2710Y_V469_RLS_20261109_OTA.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 10,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-eu.eufylife.com",
+      "is_forced": true,
+      "queried_version": "0.00",
+      "update_time": 1797307441,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1794999365413174_D1206_E_BES2710Y_V469_RLS_20261109_OTA.bin",
+      "version": "4.69"
+    },
+    {
+      "change_log": "Bug fixes and user experience optimization",
+      "env": "global",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 10,
+        "base_version": "",
+        "desc": "",
+        "file_name": "D1206_E_BES2710Y_V469_RLS_20261109_OTA.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 10,
+        "require_box_version": ""
+      },
+      "host": "https://speaker.eufylife.com",
+      "is_forced": true,
+      "queried_version": "0.00",
+      "update_time": 1797307323,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1794969731782264_D1206_E_BES2710Y_V469_RLS_20261109_OTA.bin",
+      "version": "4.69"
+    },
+    {
+      "change_log": "【Test】耳机版本V4.69",
+      "env": "ci",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 5,
+        "base_version": "",
+        "desc": "",
+        "file_name": "D1206_E_BES2710Y_V469_RLS_20261109_OTA.bin",
+        "instruction_set": null,
+        "ios_upgrade_time": 5,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-ci.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1794996612,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1794996607360015_D1206_E_BES2710Y_V469_RLS_20261109_OTA.bin",
+      "version": "4.70"
+    }
+  ],
+  "urls": [
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1794999365413174_D1206_E_BES2710Y_V469_RLS_20261109_OTA.bin",
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1794969731782264_D1206_E_BES2710Y_V469_RLS_20261109_OTA.bin",
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1794996607360015_D1206_E_BES2710Y_V469_RLS_20261109_OTA.bin"
+  ],
+  "versions_seen": [
+    "4.69",
+    "4.70"
+  ]
+}

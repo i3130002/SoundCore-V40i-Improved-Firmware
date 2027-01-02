@@ -1,0 +1,46 @@
+{
+  "envs_seen": [
+    "cn-ci"
+  ],
+  "file_name": "A3952_20220610_9915e8fb86_0.4.9.3.bin",
+  "latest_update_time": 1721479627,
+  "md5": "0993da6695d7d3d26a2b0ae81c9fc6fd",
+  "primary_version": "4.97",
+  "product_code": "A3952",
+  "product_component": "ALL",
+  "product_names": [
+    "Liberty 3 Pro"
+  ],
+  "rel_path": "A3952/A3952_20220610_9915e8fb86_0.4.9.3.bin",
+  "sha256": "12b8fdc4d69ffb150c83f9a30e0af30d87c915d02fb31fdb74aa6998bec355e9",
+  "size": 2358908,
+  "sources": [
+    {
+      "change_log": "【Test】4.93",
+      "env": "cn-ci",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 5,
+        "base_version": "",
+        "desc": "",
+        "file_name": "A3952_20220610_9915e8fb86_0.4.9.3.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 5,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-api-ci.anker-in.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1721479627,
+      "url": "https://cn-soundcore.oss-accelerate.aliyuncs.com/upgrade/ci/1679481439709_A3952_20220610_9915e8fb86_0.4.9.3.bin",
+      "version": "4.97"
+    }
+  ],
+  "urls": [
+    "https://cn-soundcore.oss-accelerate.aliyuncs.com/upgrade/ci/1679481439709_A3952_20220610_9915e8fb86_0.4.9.3.bin"
+  ],
+  "versions_seen": [
+    "4.97"
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "envs_seen": [
+    "ci"
+  ],
+  "file_name": "A3062_signed_758cea_20260227_1139_0.6.4.0_OTA.bin",
+  "latest_update_time": 1797330704,
+  "md5": "38fad40044363fda2a0d59810eab86dd",
+  "primary_version": "6.40",
+  "product_code": "A3062",
+  "product_component": "ALL",
+  "product_names": [
+    "soundcore Space One Pro"
+  ],
+  "rel_path": "A3062/A3062_signed_758cea_20260227_1139_0.6.4.0_OTA.bin",
+  "sha256": "b8011a3e8d2f1cfc8c5fa594ddb120caa314af30fb609dd36c3e2a9d27197d81",
+  "size": 3122432,
+  "sources": [
+    {
+      "change_log": "【Test】A3062_signed_758cea_20260227_1139_0.6.4.0_OTA.bin",
+      "env": "ci",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 10,
+        "base_version": "",
+        "desc": "",
+        "file_name": "A3062_signed_758cea_20260227_1139_0.6.4.0_OTA.bin",
+        "instruction_set": null,
+        "ios_upgrade_time": 10,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-ci.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1797330704,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1773903961051816_A3062_signed_758cea_20260227_1139_0.6.4.0_OTA.bin",
+      "version": "6.40"
+    }
+  ],
+  "urls": [
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1773903961051816_A3062_signed_758cea_20260227_1139_0.6.4.0_OTA.bin"
+  ],
+  "versions_seen": [
+    "6.40"
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "envs_seen": [
+    "eu",
+    "global"
+  ],
+  "file_name": "A3992_V13.05_20220630_9CB26956_release.bin",
+  "latest_update_time": 1658136697,
+  "md5": "18c52f1c691c04858a930f90221f6c4d",
+  "primary_version": "13.05",
+  "product_code": "A3992",
+  "product_component": "ALL",
+  "product_names": [
+    "Life A3i"
+  ],
+  "rel_path": "A3992/A3992_V13.05_20220630_9CB26956_release.bin",
+  "sha256": "3ec9ba06097d108a72a0108a77dde8cf603b6fd077271f547e8d0d27d4aa6e23",
+  "size": 1305260,
+  "sources": [
+    {
+      "change_log": "Optimize known issue",
+      "env": "eu",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 0,
+        "base_version": "",
+        "desc": "",
+        "file_name": "A3992_V13.05_20220630_9CB26956_release.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 0,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-eu.eufylife.com",
+      "is_forced": true,
+      "queried_version": "0.00",
+      "update_time": 1658136697,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1657618787674817_A3992_V13.05_20220630_9CB26956_release.bin",
+      "version": "13.05"
+    },
+    {
+      "change_log": "Optimize known issue",
+      "env": "global",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 0,
+        "base_version": "",
+        "desc": "",
+        "file_name": "A3992_V13.05_20220630_9CB26956_release.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 0,
+        "require_box_version": ""
+      },
+      "host": "https://speaker.eufylife.com",
+      "is_forced": true,
+      "queried_version": "0.00",
+      "update_time": 1658136697,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1657618787674817_A3992_V13.05_20220630_9CB26956_release.bin",
+      "version": "13.05"
+    }
+  ],
+  "urls": [
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1657618787674817_A3992_V13.05_20220630_9CB26956_release.bin"
+  ],
+  "versions_seen": [
+    "13.05"
+  ]
+}

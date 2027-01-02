@@ -1,0 +1,91 @@
+{
+  "envs_seen": [
+    "eu",
+    "global",
+    "cn"
+  ],
+  "file_name": "BTL24019_soundcore_Q20i_BT8931H_svn968_V4.28_key_20250214_2194D8EA.fot",
+  "latest_update_time": 1741242542,
+  "md5": "78c819eba0a9e2b2288a36c8a6f1a006",
+  "primary_version": "4.28",
+  "product_code": "A3004",
+  "product_component": "ALL",
+  "product_names": [
+    "soundcore Q20i"
+  ],
+  "rel_path": "A3004/BTL24019_soundcore_Q20i_BT8931H_svn968_V4.28_key_20250214_2194D8EA.fot",
+  "sha256": "deaeab11020cb6d1804257c827bee59cfd4f4bc79f49715bcb54a815d27837a1",
+  "size": 551424,
+  "sources": [
+    {
+      "change_log": "Please upgrade the firmware for an enhanced user experience.",
+      "env": "eu",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 5,
+        "base_version": "",
+        "desc": "",
+        "file_name": "BTL24019_soundcore_Q20i_BT8931H_svn968_V4.28_key_20250214_2194D8EA.fot",
+        "instruction_set": [],
+        "ios_upgrade_time": 5,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-eu.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1741242528,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1740555753496848_BTL24019_soundcore_Q20i_BT8931H_svn968_V4.28_key_20250214_2194D8EA.fot",
+      "version": "4.28"
+    },
+    {
+      "change_log": "Please upgrade the firmware for an enhanced user experience.",
+      "env": "global",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 5,
+        "base_version": "",
+        "desc": "",
+        "file_name": "BTL24019_soundcore_Q20i_BT8931H_svn968_V4.28_key_20250214_2194D8EA.fot",
+        "instruction_set": [],
+        "ios_upgrade_time": 5,
+        "require_box_version": ""
+      },
+      "host": "https://speaker.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1741242528,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1740555753496848_BTL24019_soundcore_Q20i_BT8931H_svn968_V4.28_key_20250214_2194D8EA.fot",
+      "version": "4.28"
+    },
+    {
+      "change_log": "Please upgrade the firmware for an enhanced user experience.",
+      "env": "cn",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 5,
+        "base_version": "",
+        "desc": "",
+        "file_name": "BTL24019_soundcore_Q20i_BT8931H_svn968_V4.28_key_20250214_2194D8EA.fot",
+        "instruction_set": [],
+        "ios_upgrade_time": 5,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-api.anker-in.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1741242542,
+      "url": "https://cn-soundcore.oss-cn-shenzhen.aliyuncs.com/upgrade/prod/1740557809641859_BTL24019_soundcore_Q20i_BT8931H_svn968_V4.28_key_20250214_2194D8EA.fot",
+      "version": "4.28"
+    }
+  ],
+  "urls": [
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1740555753496848_BTL24019_soundcore_Q20i_BT8931H_svn968_V4.28_key_20250214_2194D8EA.fot",
+    "https://cn-soundcore.oss-cn-shenzhen.aliyuncs.com/upgrade/prod/1740557809641859_BTL24019_soundcore_Q20i_BT8931H_svn968_V4.28_key_20250214_2194D8EA.fot"
+  ],
+  "versions_seen": [
+    "4.28"
+  ]
+}

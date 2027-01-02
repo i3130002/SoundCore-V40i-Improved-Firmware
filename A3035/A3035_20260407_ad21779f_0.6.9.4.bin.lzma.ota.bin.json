@@ -1,0 +1,91 @@
+{
+  "envs_seen": [
+    "eu",
+    "global",
+    "cn"
+  ],
+  "file_name": "A3035_20260407_ad21779f_0.6.9.4.bin.lzma.ota.bin",
+  "latest_update_time": 1778154188,
+  "md5": "44e74018f1c84956130e29141b8aac31",
+  "primary_version": "6.94",
+  "product_code": "A3035",
+  "product_component": "ALL",
+  "product_names": [
+    "Space One"
+  ],
+  "rel_path": "A3035/A3035_20260407_ad21779f_0.6.9.4.bin.lzma.ota.bin",
+  "sha256": "2bce799fee5033e7eb34bea5d23fcf9bc520caefc9056610972ad88a2f76b369",
+  "size": 1340097,
+  "sources": [
+    {
+      "change_log": "fix bugs",
+      "env": "eu",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 5,
+        "base_version": "",
+        "desc": "",
+        "file_name": "A3035_20260407_ad21779f_0.6.9.4.bin.lzma.ota.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 5,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-eu.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1777264127,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1777023489504875_A3035_20260407_ad21779f_0.6.9.4.bin.lzma.ota.bin",
+      "version": "6.94"
+    },
+    {
+      "change_log": "fix bugs",
+      "env": "global",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 5,
+        "base_version": "",
+        "desc": "",
+        "file_name": "A3035_20260407_ad21779f_0.6.9.4.bin.lzma.ota.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 5,
+        "require_box_version": ""
+      },
+      "host": "https://speaker.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1777264127,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1777023489504875_A3035_20260407_ad21779f_0.6.9.4.bin.lzma.ota.bin",
+      "version": "6.94"
+    },
+    {
+      "change_log": "fix bugs",
+      "env": "cn",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 5,
+        "base_version": "",
+        "desc": "",
+        "file_name": "A3035_20260407_ad21779f_0.6.9.4.bin.lzma.ota.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 5,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-api.anker-in.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1778154188,
+      "url": "https://cn-soundcore.oss-cn-shenzhen.aliyuncs.com/upgrade/prod/1778119152350104_A3035_20260407_ad21779f_0.6.9.4.bin.lzma.ota.bin",
+      "version": "6.94"
+    }
+  ],
+  "urls": [
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1777023489504875_A3035_20260407_ad21779f_0.6.9.4.bin.lzma.ota.bin",
+    "https://cn-soundcore.oss-cn-shenzhen.aliyuncs.com/upgrade/prod/1778119152350104_A3035_20260407_ad21779f_0.6.9.4.bin.lzma.ota.bin"
+  ],
+  "versions_seen": [
+    "6.94"
+  ]
+}

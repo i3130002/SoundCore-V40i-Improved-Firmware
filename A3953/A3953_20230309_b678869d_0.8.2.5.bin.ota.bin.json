@@ -1,0 +1,46 @@
+{
+  "envs_seen": [
+    "ci"
+  ],
+  "file_name": "A3953_20230309_b678869d_0.8.2.5.bin.ota.bin",
+  "latest_update_time": 1679476582,
+  "md5": "a4e77a55a7e20e30f1e1cbfa584d291a",
+  "primary_version": "12.88",
+  "product_code": "A3953",
+  "product_component": "ALL",
+  "product_names": [
+    "soundcore Liberty 4"
+  ],
+  "rel_path": "A3953/A3953_20230309_b678869d_0.8.2.5.bin.ota.bin",
+  "sha256": "0901e3c6f71d0b5b805d6cc52c1bc8240576af6f26b5465db418e461d28921e5",
+  "size": 2784156,
+  "sources": [
+    {
+      "change_log": "【Test】测试ota下发逻辑V12.XX",
+      "env": "ci",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 10,
+        "base_version": "",
+        "desc": "",
+        "file_name": "A3953_20230309_b678869d_0.8.2.5.bin.ota.bin",
+        "instruction_set": null,
+        "ios_upgrade_time": 10,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-ci.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1679476582,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1679476519420723_A3953_20230309_b678869d_0.8.2.5.bin.ota.bin",
+      "version": "12.88"
+    }
+  ],
+  "urls": [
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1679476519420723_A3953_20230309_b678869d_0.8.2.5.bin.ota.bin"
+  ],
+  "versions_seen": [
+    "12.88"
+  ]
+}

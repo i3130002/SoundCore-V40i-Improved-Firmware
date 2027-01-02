@@ -1,0 +1,46 @@
+{
+  "envs_seen": [
+    "ci"
+  ],
+  "file_name": "d1302_ota_V00.69_release_20261203174212.zip",
+  "latest_update_time": 1797472913,
+  "md5": "d05f23759687576e44ef9cbf93a13ef1",
+  "primary_version": "0.69",
+  "product_code": "D1302",
+  "product_component": "D1302-Box",
+  "product_names": [
+    "Anker soundcore Sleep 4 Pro"
+  ],
+  "rel_path": "D1302/d1302_ota_V00.69_release_20261203174212.zip",
+  "sha256": "a260cd00e94419169a90afc3a2966b488421317dff6e9c909d8c68092e835b22",
+  "size": 3651418,
+  "sources": [
+    {
+      "change_log": "【Test】1302 box 0.69",
+      "env": "ci",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 10,
+        "base_version": "",
+        "desc": "",
+        "file_name": "1796726071175133_d1302_ota_V00.69_release_20261203174212.zip",
+        "instruction_set": null,
+        "ios_upgrade_time": 10,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-ci.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1797472913,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1797472801591531_1796726071175133_d1302_ota_V00.69_release_20261203174212.zip",
+      "version": "0.69"
+    }
+  ],
+  "urls": [
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1797472801591531_1796726071175133_d1302_ota_V00.69_release_20261203174212.zip"
+  ],
+  "versions_seen": [
+    "0.69"
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "envs_seen": [
+    "global",
+    "eu",
+    "cn"
+  ],
+  "file_name": "A3935.20201230_MP_Released_V2.20.ota.bin",
+  "latest_update_time": 1611383153,
+  "md5": "0a31dffb989a6b4f0d6732401c7bc6bf",
+  "primary_version": "2.20",
+  "product_code": "A3935",
+  "product_component": "ALL",
+  "product_names": [
+    "Life A2 NC"
+  ],
+  "rel_path": "A3935/A3935.20201230_MP_Released_V2.20.ota.bin",
+  "sha256": "c56e39deb475601780ecbe2d439ebd96bf16b2faf6f88ebc775c22340bbc49ff",
+  "size": 1691776,
+  "sources": [
+    {
+      "change_log": "Improves call performance.",
+      "env": "global",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 0,
+        "base_version": "",
+        "desc": "",
+        "file_name": "A3935.20201230_MP_Released_V2.20.ota.bin",
+        "instruction_set": null,
+        "ios_upgrade_time": 0,
+        "require_box_version": ""
+      },
+      "host": "https://speaker.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1611383153,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1610618338326426_A3935.20201230_MP_Released_V2.20.ota.bin",
+      "version": "2.20"
+    },
+    {
+      "change_log": "Improves call performance.",
+      "env": "eu",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 0,
+        "base_version": "",
+        "desc": "",
+        "file_name": "A3935.20201230_MP_Released_V2.20.ota.bin",
+        "instruction_set": null,
+        "ios_upgrade_time": 0,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-eu.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1611383153,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1610618338326426_A3935.20201230_MP_Released_V2.20.ota.bin",
+      "version": "2.20"
+    },
+    {
+      "change_log": "Improves call performance.",
+      "env": "cn",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 0,
+        "base_version": "",
+        "desc": "",
+        "file_name": "A3935.20201230_MP_Released_V2.20.ota.bin",
+        "instruction_set": null,
+        "ios_upgrade_time": 0,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-api.anker-in.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1611383153,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1610618338326426_A3935.20201230_MP_Released_V2.20.ota.bin",
+      "version": "2.20"
+    }
+  ],
+  "urls": [
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1610618338326426_A3935.20201230_MP_Released_V2.20.ota.bin"
+  ],
+  "versions_seen": [
+    "2.20"
+  ]
+}

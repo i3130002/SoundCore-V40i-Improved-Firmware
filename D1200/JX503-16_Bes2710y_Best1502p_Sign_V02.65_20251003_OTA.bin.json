@@ -1,0 +1,46 @@
+{
+  "envs_seen": [
+    "beta"
+  ],
+  "file_name": "JX503-16_Bes2710y_Best1502p_Sign_V02.65_20251003_OTA.bin",
+  "latest_update_time": 1759674189,
+  "md5": "5f6ff0dfe16f98fdf2ab4af31bff5f4a",
+  "primary_version": "2.65",
+  "product_code": "D1200",
+  "product_component": "ALL",
+  "product_names": [
+    "Liberty Buds"
+  ],
+  "rel_path": "D1200/JX503-16_Bes2710y_Best1502p_Sign_V02.65_20251003_OTA.bin",
+  "sha256": "04f9d14cf0af9d40e80ad211ae61df2522a2a954020a0161dd7f5ad18759f327",
+  "size": 2112342,
+  "sources": [
+    {
+      "change_log": "【Beta】 Version Upgrade",
+      "env": "beta",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 5,
+        "base_version": "",
+        "desc": "",
+        "file_name": "1759455733406577_JX503-16_Bes2710y_Best1502p_Sign_V02.65_20251003_OTA.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 5,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-beta.eufylife.com",
+      "is_forced": true,
+      "queried_version": "0.00",
+      "update_time": 1759674189,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/dev/1759674003179878_1759455733406577_JX503-16_Bes2710y_Best1502p_Sign_V02.65_20251003_OTA.bin",
+      "version": "2.65"
+    }
+  ],
+  "urls": [
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/dev/1759674003179878_1759455733406577_JX503-16_Bes2710y_Best1502p_Sign_V02.65_20251003_OTA.bin"
+  ],
+  "versions_seen": [
+    "2.65"
+  ]
+}

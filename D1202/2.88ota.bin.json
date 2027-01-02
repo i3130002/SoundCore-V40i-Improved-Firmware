@@ -1,0 +1,46 @@
+{
+  "envs_seen": [
+    "cn-ci"
+  ],
+  "file_name": "2.88ota.bin",
+  "latest_update_time": 1773821213,
+  "md5": "7fd558aa5181eeedb02aff4f655a7b7e",
+  "primary_version": "2.99",
+  "product_code": "D1202",
+  "product_component": "ALL",
+  "product_names": [
+    "Soundcore P31i"
+  ],
+  "rel_path": "D1202/2.88ota.bin",
+  "sha256": "405da4d209780de0e832e959c7209878059ad5ef0d5bc9bd95bbfb82bc6bec48",
+  "size": 542039,
+  "sources": [
+    {
+      "change_log": "【Test】【test】2.88版本",
+      "env": "cn-ci",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 5,
+        "base_version": "",
+        "desc": "",
+        "file_name": "2.88ota.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 5,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-api-ci.anker-in.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1773821213,
+      "url": "https://cn-soundcore.oss-cn-shenzhen.aliyuncs.com/upgrade/ci/1773821205400483_2.88ota.bin",
+      "version": "2.99"
+    }
+  ],
+  "urls": [
+    "https://cn-soundcore.oss-cn-shenzhen.aliyuncs.com/upgrade/ci/1773821205400483_2.88ota.bin"
+  ],
+  "versions_seen": [
+    "2.99"
+  ]
+}

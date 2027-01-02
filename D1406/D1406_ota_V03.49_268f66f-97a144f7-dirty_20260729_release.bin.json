@@ -1,0 +1,70 @@
+{
+  "envs_seen": [
+    "cn-ci",
+    "ci"
+  ],
+  "file_name": "D1406_ota_V03.49_268f66f-97a144f7-dirty_20260729_release.bin",
+  "latest_update_time": 1786017327,
+  "md5": "f8d83a546977e06c53fec40ae38b4f04",
+  "primary_version": "1.49",
+  "product_code": "D1406",
+  "product_component": "ALL",
+  "product_names": [
+    "Anker soundcore Space 2 Pro",
+    "soundcore Space 3"
+  ],
+  "rel_path": "D1406/D1406_ota_V03.49_268f66f-97a144f7-dirty_20260729_release.bin",
+  "sha256": "3319c08b825ea6fd19e8ddb572c0be1fc264fc9bf674b8915a358fce2c9539e6",
+  "size": 2465402,
+  "sources": [
+    {
+      "change_log": "【Test】1406_3.49版本推送",
+      "env": "cn-ci",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 5,
+        "base_version": "",
+        "desc": "",
+        "file_name": "D1406_ota_V03.49_268f66f-97a144f7-dirty_20260729_release.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 5,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-api-ci.anker-in.com",
+      "is_forced": true,
+      "queried_version": "0.00",
+      "update_time": 1786017313,
+      "url": "https://cn-soundcore.oss-cn-shenzhen.aliyuncs.com/upgrade/ci/1785310548047160_D1406_ota_V03.49_268f66f-97a144f7-dirty_20260729_release.bin",
+      "version": "1.49"
+    },
+    {
+      "change_log": "【Test】1406_3.49版本推送",
+      "env": "ci",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 5,
+        "base_version": "",
+        "desc": "",
+        "file_name": "D1406_ota_V03.49_268f66f-97a144f7-dirty_20260729_release.bin",
+        "instruction_set": null,
+        "ios_upgrade_time": 5,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-ci.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1786017327,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1785310616251045_D1406_ota_V03.49_268f66f-97a144f7-dirty_20260729_release.bin",
+      "version": "1.49"
+    }
+  ],
+  "urls": [
+    "https://cn-soundcore.oss-cn-shenzhen.aliyuncs.com/upgrade/ci/1785310548047160_D1406_ota_V03.49_268f66f-97a144f7-dirty_20260729_release.bin",
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1785310616251045_D1406_ota_V03.49_268f66f-97a144f7-dirty_20260729_release.bin"
+  ],
+  "versions_seen": [
+    "1.49"
+  ]
+}

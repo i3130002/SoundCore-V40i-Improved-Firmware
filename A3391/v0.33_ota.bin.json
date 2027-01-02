@@ -1,0 +1,70 @@
+{
+  "envs_seen": [
+    "ci",
+    "cn-ci"
+  ],
+  "file_name": "v0.33_ota.bin",
+  "latest_update_time": 1672821599,
+  "md5": "6d76fb3ff0bc1a237d90fa15ea90715f",
+  "primary_version": "33.33",
+  "product_code": "A3391",
+  "product_component": "ALL",
+  "product_names": [
+    "Rave"
+  ],
+  "rel_path": "A3391/v0.33_ota.bin",
+  "sha256": "5dfbf6dc1e76ae767a3c505b1933f2d742966f0c9fc4ea9f15c6ad2f44fc7f2b",
+  "size": 3149824,
+  "sources": [
+    {
+      "change_log": "ci: 0.33-20220224",
+      "env": "ci",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 10,
+        "base_version": "",
+        "desc": "",
+        "file_name": "v0.33_ota.bin",
+        "instruction_set": null,
+        "ios_upgrade_time": 15,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-ci.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1645696153,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1645696019227687_v0.33_ota.bin",
+      "version": "33.33"
+    },
+    {
+      "change_log": "Version 0.33-20220224",
+      "env": "cn-ci",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 25,
+        "base_version": "",
+        "desc": "",
+        "file_name": "v0.33_ota.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 30,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-api-ci.anker-in.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1672821599,
+      "url": "https://soundcore.oss-accelerate.aliyuncs.com/upgrade/ci/1645696246869_v0.33_ota.bin",
+      "version": "23.33"
+    }
+  ],
+  "urls": [
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1645696019227687_v0.33_ota.bin",
+    "https://soundcore.oss-accelerate.aliyuncs.com/upgrade/ci/1645696246869_v0.33_ota.bin"
+  ],
+  "versions_seen": [
+    "33.33",
+    "23.33"
+  ]
+}

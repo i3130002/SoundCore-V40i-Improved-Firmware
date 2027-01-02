@@ -1,0 +1,46 @@
+{
+  "envs_seen": [
+    "ci"
+  ],
+  "file_name": "A3935.20210331_MP_Released_V2.38.ota.bin",
+  "latest_update_time": 1628846068,
+  "md5": "2b9261ae686f52279d40b9848fe38acf",
+  "primary_version": "2.39",
+  "product_code": "A3935",
+  "product_component": "ALL",
+  "product_names": [
+    "Life A2 NC"
+  ],
+  "rel_path": "A3935/A3935.20210331_MP_Released_V2.38.ota.bin",
+  "sha256": "2fd5e31f65ef6697b23bd93225afc85a40cae46b7a9ce1895f5e76404d788987",
+  "size": 1693568,
+  "sources": [
+    {
+      "change_log": "V2.38OTA压力测试",
+      "env": "ci",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 5,
+        "base_version": "",
+        "desc": "",
+        "file_name": "A3935.20210331_MP_Released_V2.38.ota.bin",
+        "instruction_set": null,
+        "ios_upgrade_time": 10,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-ci.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1628846068,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1618380263491536_A3935.20210331_MP_Released_V2.38.ota.bin",
+      "version": "2.39"
+    }
+  ],
+  "urls": [
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1618380263491536_A3935.20210331_MP_Released_V2.38.ota.bin"
+  ],
+  "versions_seen": [
+    "2.39"
+  ]
+}

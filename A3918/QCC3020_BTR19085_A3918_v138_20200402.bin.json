@@ -1,0 +1,91 @@
+{
+  "envs_seen": [
+    "cn-ci",
+    "ci",
+    "cn-beta"
+  ],
+  "file_name": "QCC3020_BTR19085_A3918_v138_20200402.bin",
+  "latest_update_time": 1639708421,
+  "md5": "ced0bdf5bb248104854a08c047cab64c",
+  "primary_version": "140",
+  "product_code": "A3918",
+  "product_component": "ALL",
+  "product_names": [
+    "Spirit X2"
+  ],
+  "rel_path": "A3918/QCC3020_BTR19085_A3918_v138_20200402.bin",
+  "sha256": "56ade8a52d217b78d91e2d95990b40c878eccea542cd5c96929c834dbe4dff2c",
+  "size": 1316460,
+  "sources": [
+    {
+      "change_log": "1104-v1.38",
+      "env": "cn-ci",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 0,
+        "base_version": "",
+        "desc": "",
+        "file_name": "QCC3020_BTR19085_A3918_v138_20200402.bin",
+        "instruction_set": null,
+        "ios_upgrade_time": 0,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-api-ci.anker-in.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1604460078,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1604459942331644_QCC3020_BTR19085_A3918_v138_20200402.bin",
+      "version": "140"
+    },
+    {
+      "change_log": "1104-v1.38",
+      "env": "ci",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 0,
+        "base_version": "",
+        "desc": "",
+        "file_name": "QCC3020_BTR19085_A3918_v138_20200402.bin",
+        "instruction_set": null,
+        "ios_upgrade_time": 0,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-ci.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1639708421,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1604459942331644_QCC3020_BTR19085_A3918_v138_20200402.bin",
+      "version": "01.40"
+    },
+    {
+      "change_log": "1104-v1.38",
+      "env": "cn-beta",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 0,
+        "base_version": "",
+        "desc": "",
+        "file_name": "QCC3020_BTR19085_A3918_v138_20200402.bin",
+        "instruction_set": null,
+        "ios_upgrade_time": 0,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-api-beta.anker-in.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1604460078,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1604459942331644_QCC3020_BTR19085_A3918_v138_20200402.bin",
+      "version": "140"
+    }
+  ],
+  "urls": [
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1604459942331644_QCC3020_BTR19085_A3918_v138_20200402.bin"
+  ],
+  "versions_seen": [
+    "140",
+    "01.40"
+  ]
+}

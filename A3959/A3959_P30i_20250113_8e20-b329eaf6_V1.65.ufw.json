@@ -1,0 +1,140 @@
+{
+  "envs_seen": [
+    "eu",
+    "global",
+    "cn-ci",
+    "ci",
+    "cn"
+  ],
+  "file_name": "A3959_P30i_20250113_8e20-b329eaf6_V1.65.ufw",
+  "latest_update_time": 1737620462,
+  "md5": "fd5d3b39c065398375fce96cf8e95da2",
+  "primary_version": "1.65",
+  "product_code": "A3959",
+  "product_component": "ALL",
+  "product_names": [
+    "soundcore P30i",
+    "P30i"
+  ],
+  "rel_path": "A3959/A3959_P30i_20250113_8e20-b329eaf6_V1.65.ufw",
+  "sha256": "3dfa2502a01a4bc395bc3e6b4af85beb510861983c141ee164c237147d2ac442",
+  "size": 1941536,
+  "sources": [
+    {
+      "change_log": "Listening Experience Optimization & Bug fix",
+      "env": "eu",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 5,
+        "base_version": "",
+        "desc": "",
+        "file_name": "A3959_P30i_20250113_8e20-b329eaf6_V1.65.ufw",
+        "instruction_set": [],
+        "ios_upgrade_time": 5,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-eu.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1737620341,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1737108477247078_A3959_P30i_20250113_8e20-b329eaf6_V1.65.ufw",
+      "version": "1.65"
+    },
+    {
+      "change_log": "Listening Experience Optimization & Bug fix",
+      "env": "global",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 5,
+        "base_version": "",
+        "desc": "",
+        "file_name": "A3959_P30i_20250113_8e20-b329eaf6_V1.65.ufw",
+        "instruction_set": [],
+        "ios_upgrade_time": 5,
+        "require_box_version": ""
+      },
+      "host": "https://speaker.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1737620341,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1737108477247078_A3959_P30i_20250113_8e20-b329eaf6_V1.65.ufw",
+      "version": "1.65"
+    },
+    {
+      "change_log": "【Test】1.65",
+      "env": "cn-ci",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 5,
+        "base_version": "",
+        "desc": "",
+        "file_name": "A3959_P30i_20250113_8e20-b329eaf6_V1.65.ufw",
+        "instruction_set": [],
+        "ios_upgrade_time": 5,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-api-ci.anker-in.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1737013948,
+      "url": "https://cn-soundcore.oss-cn-shenzhen.aliyuncs.com/upgrade/ci/1737013913388042_A3959_P30i_20250113_8e20-b329eaf6_V1.65.ufw",
+      "version": "1.87"
+    },
+    {
+      "change_log": "【Test】3959 v1.65 提测版本",
+      "env": "ci",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 5,
+        "base_version": "",
+        "desc": "",
+        "file_name": "A3959_P30i_20250113_8e20-b329eaf6_V1.65.ufw",
+        "instruction_set": null,
+        "ios_upgrade_time": 5,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-ci.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1737009847,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1736911859980651_A3959_P30i_20250113_8e20-b329eaf6_V1.65.ufw",
+      "version": "1.69"
+    },
+    {
+      "change_log": "Listening Experience Optimization & Bug fix",
+      "env": "cn",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 10,
+        "base_version": "",
+        "desc": "",
+        "file_name": "A3959_P30i_20250113_8e20-b329eaf6_V1.65.ufw",
+        "instruction_set": [],
+        "ios_upgrade_time": 10,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-api.anker-in.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1737620462,
+      "url": "https://cn-soundcore.oss-cn-shenzhen.aliyuncs.com/upgrade/prod/1737619895701210_A3959_P30i_20250113_8e20-b329eaf6_V1.65.ufw",
+      "version": "1.65"
+    }
+  ],
+  "urls": [
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1737108477247078_A3959_P30i_20250113_8e20-b329eaf6_V1.65.ufw",
+    "https://cn-soundcore.oss-cn-shenzhen.aliyuncs.com/upgrade/ci/1737013913388042_A3959_P30i_20250113_8e20-b329eaf6_V1.65.ufw",
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1736911859980651_A3959_P30i_20250113_8e20-b329eaf6_V1.65.ufw",
+    "https://cn-soundcore.oss-cn-shenzhen.aliyuncs.com/upgrade/prod/1737619895701210_A3959_P30i_20250113_8e20-b329eaf6_V1.65.ufw"
+  ],
+  "versions_seen": [
+    "1.65",
+    "1.87",
+    "1.69"
+  ]
+}

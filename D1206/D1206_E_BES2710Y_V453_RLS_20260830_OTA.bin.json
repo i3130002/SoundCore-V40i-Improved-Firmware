@@ -1,0 +1,69 @@
+{
+  "envs_seen": [
+    "cn-beta",
+    "beta"
+  ],
+  "file_name": "D1206_E_BES2710Y_V453_RLS_20260830_OTA.bin",
+  "latest_update_time": 1789868232,
+  "md5": "6fd64bf9ba2d3eadde3e5ebb184cf57b",
+  "primary_version": "4.53",
+  "product_code": "D1206",
+  "product_component": "ALL",
+  "product_names": [
+    "Liberty Buds 2"
+  ],
+  "rel_path": "D1206/D1206_E_BES2710Y_V453_RLS_20260830_OTA.bin",
+  "sha256": "41aa58ee8e7053884d05ec9b2f66686d94943e47fc9a2c1e4b13e78e5aed6281",
+  "size": 2287450,
+  "sources": [
+    {
+      "change_log": "【Beta】Bug fixes and user experience optimization",
+      "env": "cn-beta",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 5,
+        "base_version": "",
+        "desc": "",
+        "file_name": "D1206_E_BES2710Y_V453_RLS_20260830_OTA.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 5,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-api-beta.anker-in.com",
+      "is_forced": true,
+      "queried_version": "0.00",
+      "update_time": 1789868232,
+      "url": "https://cn-soundcore.oss-cn-shenzhen.aliyuncs.com/upgrade/ci/1788259254772001_D1206_E_BES2710Y_V453_RLS_20260830_OTA.bin",
+      "version": "4.53"
+    },
+    {
+      "change_log": "【Beta】Bug fixes and user experience optimization",
+      "env": "beta",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 10,
+        "base_version": "",
+        "desc": "",
+        "file_name": "D1206_E_BES2710Y_V453_RLS_20260830_OTA.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 10,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-beta.eufylife.com",
+      "is_forced": true,
+      "queried_version": "0.00",
+      "update_time": 1788258748,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/dev/1788258729106629_D1206_E_BES2710Y_V453_RLS_20260830_OTA.bin",
+      "version": "4.53"
+    }
+  ],
+  "urls": [
+    "https://cn-soundcore.oss-cn-shenzhen.aliyuncs.com/upgrade/ci/1788259254772001_D1206_E_BES2710Y_V453_RLS_20260830_OTA.bin",
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/dev/1788258729106629_D1206_E_BES2710Y_V453_RLS_20260830_OTA.bin"
+  ],
+  "versions_seen": [
+    "4.53"
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "envs_seen": [
+    "cn-ci"
+  ],
+  "file_name": "D1102_20260822_0.2.5.9_debug_ota.bin",
+  "latest_update_time": 1788252940,
+  "md5": "619bcf4596b76063551758785e11a9b7",
+  "primary_version": "02.59",
+  "product_code": "D1102",
+  "product_component": "ALL",
+  "product_names": [
+    "AeroClip 2 pro"
+  ],
+  "rel_path": "D1102/D1102_20260822_0.2.5.9_debug_ota.bin",
+  "sha256": "3bbdcb23abf8cd8262b259c7c24ddd16ccd8155449179e75a5c30530b6c6b883",
+  "size": 2692677,
+  "sources": [
+    {
+      "change_log": "【Test】D1102 - v2.59LDAC版本",
+      "env": "cn-ci",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 5,
+        "base_version": "",
+        "desc": "",
+        "file_name": "D1102_20260822_0.2.5.9_debug_ota.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 5,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-api-ci.anker-in.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1788252940,
+      "url": "https://cn-soundcore.oss-cn-shenzhen.aliyuncs.com/upgrade/ci/1788252710139005_D1102_20260822_0.2.5.9_debug_ota.bin",
+      "version": "02.59"
+    }
+  ],
+  "urls": [
+    "https://cn-soundcore.oss-cn-shenzhen.aliyuncs.com/upgrade/ci/1788252710139005_D1102_20260822_0.2.5.9_debug_ota.bin"
+  ],
+  "versions_seen": [
+    "02.59"
+  ]
+}

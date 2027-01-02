@@ -1,0 +1,69 @@
+{
+  "envs_seen": [
+    "cn-beta",
+    "beta"
+  ],
+  "file_name": "D1204_20260210_84aab4d4_e379817a_a0b995e_04.20_release_signed_compress_ota.bin",
+  "latest_update_time": 1771702043,
+  "md5": "d03166463baf074c8ca99b4b4f0a50dd",
+  "primary_version": "04.20",
+  "product_code": "D1204",
+  "product_component": "ALL",
+  "product_names": [
+    "Liberty 5 Pro Max"
+  ],
+  "rel_path": "D1204/D1204_20260210_84aab4d4_e379817a_a0b995e_04.20_release_signed_compress_ota.bin",
+  "sha256": "330af9184c14ad08eb8954011ca31c5bd3f9ba57debd3228d00f8d72df5ca839",
+  "size": 2608152,
+  "sources": [
+    {
+      "change_log": "【Beta】Optimize known issue",
+      "env": "cn-beta",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 5,
+        "base_version": "",
+        "desc": "",
+        "file_name": "D1204_20260210_84aab4d4_e379817a_a0b995e_04.20_release_signed_compress_ota.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 5,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-api-beta.anker-in.com",
+      "is_forced": true,
+      "queried_version": "0.00",
+      "update_time": 1771146329,
+      "url": "https://cn-soundcore.oss-cn-shenzhen.aliyuncs.com/upgrade/ci/1771146190230713_D1204_20260210_84aab4d4_e379817a_a0b995e_04.20_release_signed_compress_ota.bin",
+      "version": "04.20"
+    },
+    {
+      "change_log": "【Beta】Bug fixes",
+      "env": "beta",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 5,
+        "base_version": "",
+        "desc": "",
+        "file_name": "D1204_20260210_84aab4d4_e379817a_a0b995e_04.20_release_signed_compress_ota.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 5,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-beta.eufylife.com",
+      "is_forced": true,
+      "queried_version": "0.00",
+      "update_time": 1771702043,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/dev/1771701937202836_D1204_20260210_84aab4d4_e379817a_a0b995e_04.20_release_signed_compress_ota.bin",
+      "version": "04.20"
+    }
+  ],
+  "urls": [
+    "https://cn-soundcore.oss-cn-shenzhen.aliyuncs.com/upgrade/ci/1771146190230713_D1204_20260210_84aab4d4_e379817a_a0b995e_04.20_release_signed_compress_ota.bin",
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/dev/1771701937202836_D1204_20260210_84aab4d4_e379817a_a0b995e_04.20_release_signed_compress_ota.bin"
+  ],
+  "versions_seen": [
+    "04.20"
+  ]
+}

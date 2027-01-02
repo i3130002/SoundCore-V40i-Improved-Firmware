@@ -1,0 +1,68 @@
+{
+  "envs_seen": [
+    "global",
+    "eu"
+  ],
+  "file_name": "ANKER_A3302_V018_OTA.bin",
+  "latest_update_time": 1656410460,
+  "md5": "c76925ab733982aa2b65a015e858e5c9",
+  "primary_version": "45.18",
+  "product_code": "A3302",
+  "product_component": "ALL",
+  "product_names": [
+    "PowerConf S3"
+  ],
+  "rel_path": "A3302/ANKER_A3302_V018_OTA.bin",
+  "sha256": "98d9fcc748b759bc2411e292747a8b6aaf998eb3e72721fefff56a86cdf59d05",
+  "size": 1704448,
+  "sources": [
+    {
+      "change_log": "Optimize audio quality",
+      "env": "global",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 20,
+        "base_version": "",
+        "desc": "",
+        "file_name": "ANKER_A3302_V018_OTA.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 40,
+        "require_box_version": ""
+      },
+      "host": "https://speaker.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1656410460,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1656410409968780_ANKER_A3302_V018_OTA.bin",
+      "version": "45.18"
+    },
+    {
+      "change_log": "Optimize audio quality",
+      "env": "eu",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 20,
+        "base_version": "",
+        "desc": "",
+        "file_name": "ANKER_A3302_V018_OTA.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 40,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-eu.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1656410460,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1656410409968780_ANKER_A3302_V018_OTA.bin",
+      "version": "45.18"
+    }
+  ],
+  "urls": [
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1656410409968780_ANKER_A3302_V018_OTA.bin"
+  ],
+  "versions_seen": [
+    "45.18"
+  ]
+}

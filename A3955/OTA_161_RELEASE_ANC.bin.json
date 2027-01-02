@@ -1,0 +1,70 @@
+{
+  "envs_seen": [
+    "cn-ci",
+    "beta"
+  ],
+  "file_name": "OTA_161_RELEASE_ANC.bin",
+  "latest_update_time": 1742959166,
+  "md5": "0b039c240699ce902bd807ac01492f22",
+  "primary_version": "1.61",
+  "product_code": "A3955",
+  "product_component": "ALL",
+  "product_names": [
+    "P40i",
+    "soundcore P40i"
+  ],
+  "rel_path": "A3955/OTA_161_RELEASE_ANC.bin",
+  "sha256": "6e68e2ec4d19bb3c19db1f018a73ea986b1e7b88ab901b56513d69a8deb669eb",
+  "size": 1060106,
+  "sources": [
+    {
+      "change_log": "【Test】固件v1.58",
+      "env": "cn-ci",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 10,
+        "base_version": "",
+        "desc": "",
+        "file_name": "1714045079372864_OTA_161_RELEASE_ANC.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 10,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-api-ci.anker-in.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1714117503,
+      "url": "https://cn-soundcore.oss-accelerate.aliyuncs.com/upgrade/ci/1714117266364_1714045079372864_OTA_161_RELEASE_ANC.bin",
+      "version": "1.61"
+    },
+    {
+      "change_log": "【Beta】Optimized mic, transparency quality and some bugs. ",
+      "env": "beta",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 10,
+        "base_version": "",
+        "desc": "",
+        "file_name": "OTA_161_RELEASE_ANC.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 10,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-beta.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1742959166,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/dev/1741335356683754_OTA_161_RELEASE_ANC.bin",
+      "version": "1.61"
+    }
+  ],
+  "urls": [
+    "https://cn-soundcore.oss-accelerate.aliyuncs.com/upgrade/ci/1714117266364_1714045079372864_OTA_161_RELEASE_ANC.bin",
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/dev/1741335356683754_OTA_161_RELEASE_ANC.bin"
+  ],
+  "versions_seen": [
+    "1.61"
+  ]
+}

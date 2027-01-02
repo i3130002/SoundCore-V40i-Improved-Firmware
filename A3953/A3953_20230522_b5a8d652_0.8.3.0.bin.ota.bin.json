@@ -1,0 +1,91 @@
+{
+  "envs_seen": [
+    "eu",
+    "global",
+    "cn"
+  ],
+  "file_name": "A3953_20230522_b5a8d652_0.8.3.0.bin.ota.bin",
+  "latest_update_time": 1714829137,
+  "md5": "8256b56a419c57e3b71bde60e9fdcc69",
+  "primary_version": "8.30",
+  "product_code": "A3953",
+  "product_component": "ALL",
+  "product_names": [
+    "Liberty 4"
+  ],
+  "rel_path": "A3953/A3953_20230522_b5a8d652_0.8.3.0.bin.ota.bin",
+  "sha256": "b4edf0c2a2f829f68172ba958b8cd4638e8cf775a02d7b010f011c1c727936da",
+  "size": 2802328,
+  "sources": [
+    {
+      "change_log": "V8.30 for LDAC",
+      "env": "eu",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 10,
+        "base_version": "",
+        "desc": "",
+        "file_name": "A3953_20230522_b5a8d652_0.8.3.0.bin.ota.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 10,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-eu.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1688976590,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1688975855904795_A3953_20230522_b5a8d652_0.8.3.0.bin.ota.bin",
+      "version": "8.30"
+    },
+    {
+      "change_log": "V8.30 for LDAC",
+      "env": "global",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 10,
+        "base_version": "",
+        "desc": "",
+        "file_name": "A3953_20230522_b5a8d652_0.8.3.0.bin.ota.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 10,
+        "require_box_version": ""
+      },
+      "host": "https://speaker.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1688976590,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1688975855904795_A3953_20230522_b5a8d652_0.8.3.0.bin.ota.bin",
+      "version": "8.30"
+    },
+    {
+      "change_log": "V8.30",
+      "env": "cn",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 10,
+        "base_version": "",
+        "desc": "",
+        "file_name": "A3953_20230522_b5a8d652_0.8.3.0.bin.ota.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 10,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-api.anker-in.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1714829137,
+      "url": "https://cn-soundcore.oss-accelerate.aliyuncs.com/upgrade/prod/1714828952718_A3953_20230522_b5a8d652_0.8.3.0.bin.ota.bin",
+      "version": "8.30"
+    }
+  ],
+  "urls": [
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1688975855904795_A3953_20230522_b5a8d652_0.8.3.0.bin.ota.bin",
+    "https://cn-soundcore.oss-accelerate.aliyuncs.com/upgrade/prod/1714828952718_A3953_20230522_b5a8d652_0.8.3.0.bin.ota.bin"
+  ],
+  "versions_seen": [
+    "8.30"
+  ]
+}

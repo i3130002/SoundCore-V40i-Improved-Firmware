@@ -1,0 +1,68 @@
+{
+  "envs_seen": [
+    "eu",
+    "global"
+  ],
+  "file_name": "BTG23087_soundcore_Life_Q20_BT8931H_V4.39_KEY_20240629.fot",
+  "latest_update_time": 1720088683,
+  "md5": "a93510090f3a4e2f35753aa949b5487f",
+  "primary_version": "4.39",
+  "product_code": "A3025",
+  "product_component": "ALL",
+  "product_names": [
+    "soundcore Life Q20"
+  ],
+  "rel_path": "A3025/BTG23087_soundcore_Life_Q20_BT8931H_V4.39_KEY_20240629.fot",
+  "sha256": "473f3ca1f62cc4e420e44e65e343cf3a67ae03e15151f275e4a056cf4bdcbb32",
+  "size": 541696,
+  "sources": [
+    {
+      "change_log": "Upgrade the firmware version for a better user experience.Upgrade the firmware for an enhanced user experience.",
+      "env": "eu",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 10,
+        "base_version": "",
+        "desc": "",
+        "file_name": "BTG23087_soundcore_Life_Q20_BT8931H_V4.39_KEY_20240629.fot",
+        "instruction_set": [],
+        "ios_upgrade_time": 10,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-eu.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1720088683,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1720087330425032_BTG23087_soundcore_Life_Q20_BT8931H_V4.39_KEY_20240629.fot",
+      "version": "4.39"
+    },
+    {
+      "change_log": "Upgrade the firmware version for a better user experience.Upgrade the firmware for an enhanced user experience.",
+      "env": "global",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 10,
+        "base_version": "",
+        "desc": "",
+        "file_name": "BTG23087_soundcore_Life_Q20_BT8931H_V4.39_KEY_20240629.fot",
+        "instruction_set": [],
+        "ios_upgrade_time": 10,
+        "require_box_version": ""
+      },
+      "host": "https://speaker.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1720088683,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1720087330425032_BTG23087_soundcore_Life_Q20_BT8931H_V4.39_KEY_20240629.fot",
+      "version": "4.39"
+    }
+  ],
+  "urls": [
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1720087330425032_BTG23087_soundcore_Life_Q20_BT8931H_V4.39_KEY_20240629.fot"
+  ],
+  "versions_seen": [
+    "4.39"
+  ]
+}

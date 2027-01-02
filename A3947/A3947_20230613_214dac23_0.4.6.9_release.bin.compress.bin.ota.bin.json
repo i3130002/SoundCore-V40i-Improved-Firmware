@@ -1,0 +1,69 @@
+{
+  "envs_seen": [
+    "beta",
+    "cn-beta"
+  ],
+  "file_name": "A3947_20230613_214dac23_0.4.6.9_release.bin.compress.bin.ota.bin",
+  "latest_update_time": 1687163428,
+  "md5": "cd86c453bb1c39b4e563a9fb168439f8",
+  "primary_version": "4.69",
+  "product_code": "A3947",
+  "product_component": "ALL",
+  "product_names": [
+    "Liberty 4 NC"
+  ],
+  "rel_path": "A3947/A3947_20230613_214dac23_0.4.6.9_release.bin.compress.bin.ota.bin",
+  "sha256": "11964e06babd190637947dd7b240cf75c9dd7a068cdc0473fff60ffd3080b5be",
+  "size": 1343042,
+  "sources": [
+    {
+      "change_log": "【Beta】4.69",
+      "env": "beta",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 10,
+        "base_version": "",
+        "desc": "",
+        "file_name": "A3947_20230613_214dac23_0.4.6.9_release.bin.compress.bin.ota.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 10,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-beta.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1687163428,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/dev/1687163403584456_A3947_20230613_214dac23_0.4.6.9_release.bin.compress.bin.ota.bin",
+      "version": "4.69"
+    },
+    {
+      "change_log": "【Beta】V4.69版本",
+      "env": "cn-beta",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 10,
+        "base_version": "",
+        "desc": "",
+        "file_name": "A3947_20230613_214dac23_0.4.6.9_release.bin.compress.bin.ota.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 10,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-api-beta.anker-in.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1687163207,
+      "url": "https://cn-soundcore.oss-accelerate.aliyuncs.com/upgrade/beta/1687163197246_A3947_20230613_214dac23_0.4.6.9_release.bin.compress.bin.ota.bin",
+      "version": "4.69"
+    }
+  ],
+  "urls": [
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/dev/1687163403584456_A3947_20230613_214dac23_0.4.6.9_release.bin.compress.bin.ota.bin",
+    "https://cn-soundcore.oss-accelerate.aliyuncs.com/upgrade/beta/1687163197246_A3947_20230613_214dac23_0.4.6.9_release.bin.compress.bin.ota.bin"
+  ],
+  "versions_seen": [
+    "4.69"
+  ]
+}

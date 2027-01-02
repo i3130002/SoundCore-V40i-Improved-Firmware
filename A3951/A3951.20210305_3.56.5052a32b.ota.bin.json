@@ -1,0 +1,46 @@
+{
+  "envs_seen": [
+    "cn-beta"
+  ],
+  "file_name": "A3951.20210305_3.56.5052a32b.ota.bin",
+  "latest_update_time": 1619873039,
+  "md5": "b41f995fb7fb66dc91bf96f721fa5869",
+  "primary_version": "3.56",
+  "product_code": "A3951",
+  "product_component": "ALL",
+  "product_names": [
+    "Liberty Air 2 Pro"
+  ],
+  "rel_path": "A3951/A3951.20210305_3.56.5052a32b.ota.bin",
+  "sha256": "95c148cac7b3880e7aae7f4a4cac12505f5b8c2e722e02f041f383df029e2e7a",
+  "size": 1770848,
+  "sources": [
+    {
+      "change_log": "游戏低延时\n\n2.增加三击按键响应双击提示音；\n\n3.增加电池电量10格显示；\n\n4.修复通话时自定义双击不能调节音量问题。",
+      "env": "cn-beta",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 0,
+        "base_version": "",
+        "desc": "",
+        "file_name": "A3951.20210305_3.56.5052a32b.ota.bin",
+        "instruction_set": null,
+        "ios_upgrade_time": 0,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-api-beta.anker-in.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1619873039,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1615188787394684_A3951.20210305_3.56.5052a32b.ota.bin",
+      "version": "3.56"
+    }
+  ],
+  "urls": [
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1615188787394684_A3951.20210305_3.56.5052a32b.ota.bin"
+  ],
+  "versions_seen": [
+    "3.56"
+  ]
+}

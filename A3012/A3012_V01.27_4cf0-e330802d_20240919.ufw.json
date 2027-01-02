@@ -1,0 +1,46 @@
+{
+  "envs_seen": [
+    "ci"
+  ],
+  "file_name": "A3012_V01.27_4cf0-e330802d_20240919.ufw",
+  "latest_update_time": 1768304860,
+  "md5": "d366298d8bc7e373df6cd3b64cc509b9",
+  "primary_version": "01.27",
+  "product_code": "A3012",
+  "product_component": "ALL",
+  "product_names": [
+    "soundcore H30i"
+  ],
+  "rel_path": "A3012/A3012_V01.27_4cf0-e330802d_20240919.ufw",
+  "sha256": "12d472ff083e7ccfc8038afa3ed51694d4761d988d7476e1a15e907e81588c51",
+  "size": 1361568,
+  "sources": [
+    {
+      "change_log": "A3012_V01.27_4cf0-e330802d_20240919.ufw",
+      "env": "ci",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 3,
+        "base_version": "",
+        "desc": "",
+        "file_name": "A3012_V01.27_4cf0-e330802d_20240919.ufw",
+        "instruction_set": null,
+        "ios_upgrade_time": 3,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-ci.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1768304860,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1727230942477801_A3012_V01.27_4cf0-e330802d_20240919.ufw",
+      "version": "01.27"
+    }
+  ],
+  "urls": [
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1727230942477801_A3012_V01.27_4cf0-e330802d_20240919.ufw"
+  ],
+  "versions_seen": [
+    "01.27"
+  ]
+}

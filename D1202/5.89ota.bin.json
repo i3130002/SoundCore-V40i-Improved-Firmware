@@ -1,0 +1,68 @@
+{
+  "envs_seen": [
+    "eu",
+    "global"
+  ],
+  "file_name": "5.89ota.bin",
+  "latest_update_time": 1784101615,
+  "md5": "55fecc934ccdab0bdfdda6771659e89a",
+  "primary_version": "5.89",
+  "product_code": "D1202",
+  "product_component": "ALL",
+  "product_names": [
+    "P31i"
+  ],
+  "rel_path": "D1202/5.89ota.bin",
+  "sha256": "fc473a5bfecfff134c7409e07d42d6fde2ecd5e1651d9f0f2297a7e1dedaa130",
+  "size": 527432,
+  "sources": [
+    {
+      "change_log": "Version Upgrade",
+      "env": "eu",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 5,
+        "base_version": "",
+        "desc": "",
+        "file_name": "5.89ota.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 5,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-eu.eufylife.com",
+      "is_forced": true,
+      "queried_version": "0.00",
+      "update_time": 1784101615,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1784099464005272_5.89ota.bin",
+      "version": "5.89"
+    },
+    {
+      "change_log": "Version Upgrade",
+      "env": "global",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 5,
+        "base_version": "",
+        "desc": "",
+        "file_name": "5.89ota.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 5,
+        "require_box_version": ""
+      },
+      "host": "https://speaker.eufylife.com",
+      "is_forced": true,
+      "queried_version": "0.00",
+      "update_time": 1784101615,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1784099464005272_5.89ota.bin",
+      "version": "5.89"
+    }
+  ],
+  "urls": [
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1784099464005272_5.89ota.bin"
+  ],
+  "versions_seen": [
+    "5.89"
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "envs_seen": [
+    "beta"
+  ],
+  "file_name": "A3930.20210408.4.0308.36bd4525.ota.bin",
+  "latest_update_time": 1618816248,
+  "md5": "84b523cf5334338b6bd9278c1e4429d3",
+  "primary_version": "3.08",
+  "product_code": "A3930",
+  "product_component": "ALL",
+  "product_names": [
+    "Soundcore liberty  2 Pro+"
+  ],
+  "rel_path": "A3930/A3930.20210408.4.0308.36bd4525.ota.bin",
+  "sha256": "60fe9a804b73665555d7f12aa6fa93efcd890e6f5ef098015e44bec441499847",
+  "size": 1675108,
+  "sources": [
+    {
+      "change_log": " ",
+      "env": "beta",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 0,
+        "base_version": "",
+        "desc": "",
+        "file_name": "A3930.20210408.4.0308.36bd4525.ota.bin",
+        "instruction_set": null,
+        "ios_upgrade_time": 0,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-beta.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1618816248,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/dev/1618816098125797_A3930.20210408.4.0308.36bd4525.ota.bin",
+      "version": "3.08"
+    }
+  ],
+  "urls": [
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/dev/1618816098125797_A3930.20210408.4.0308.36bd4525.ota.bin"
+  ],
+  "versions_seen": [
+    "3.08"
+  ]
+}

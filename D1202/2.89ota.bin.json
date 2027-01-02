@@ -1,0 +1,46 @@
+{
+  "envs_seen": [
+    "ci"
+  ],
+  "file_name": "2.89ota.bin",
+  "latest_update_time": 1780909347,
+  "md5": "eda1e7a26b69d9029615d26c72f2ebe9",
+  "primary_version": "2.90",
+  "product_code": "D1202",
+  "product_component": "ALL",
+  "product_names": [
+    "Soundcore P31i"
+  ],
+  "rel_path": "D1202/2.89ota.bin",
+  "sha256": "5336a28758c8fd9195fd3a74bffeebfa209d5b24d0d5626d7a32ddcfe4ec3062",
+  "size": 542065,
+  "sources": [
+    {
+      "change_log": "【Test】v02.89--测试版本，勿随意下载",
+      "env": "ci",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 5,
+        "base_version": "",
+        "desc": "",
+        "file_name": "1773991419830103_2.89ota.bin",
+        "instruction_set": null,
+        "ios_upgrade_time": 5,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-ci.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1780909347,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1775547390022071_1773991419830103_2.89ota.bin",
+      "version": "2.90"
+    }
+  ],
+  "urls": [
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1775547390022071_1773991419830103_2.89ota.bin"
+  ],
+  "versions_seen": [
+    "2.90"
+  ]
+}

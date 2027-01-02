@@ -1,0 +1,90 @@
+{
+  "envs_seen": [
+    "cn-ci",
+    "ci",
+    "cn-beta"
+  ],
+  "file_name": "A3919s_BT_OTA_V1.74_20200813.bin",
+  "latest_update_time": 1601171240,
+  "md5": "2ca200bcefd5890c25589026ad47444a",
+  "primary_version": "01.85",
+  "product_code": "A3919",
+  "product_component": "ALL",
+  "product_names": [
+    "A3919"
+  ],
+  "rel_path": "A3919/A3919s_BT_OTA_V1.74_20200813.bin",
+  "sha256": "48a7dd054c7fcd90c5a2274338619596c20c67f50abf5bf4457e5e8d773f3741",
+  "size": 1338026,
+  "sources": [
+    {
+      "change_log": "1.74_0813",
+      "env": "cn-ci",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 6,
+        "base_version": "",
+        "desc": "",
+        "file_name": "A3919s_BT_OTA_V1.74_20200813.bin",
+        "instruction_set": null,
+        "ios_upgrade_time": 6,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-api-ci.anker-in.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1601171240,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1601171211903086_A3919s_BT_OTA_V1.74_20200813.bin",
+      "version": "01.85"
+    },
+    {
+      "change_log": "1.74_0813",
+      "env": "ci",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 6,
+        "base_version": "",
+        "desc": "",
+        "file_name": "A3919s_BT_OTA_V1.74_20200813.bin",
+        "instruction_set": null,
+        "ios_upgrade_time": 6,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-ci.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1601171240,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1601171211903086_A3919s_BT_OTA_V1.74_20200813.bin",
+      "version": "01.85"
+    },
+    {
+      "change_log": "1.74_0813",
+      "env": "cn-beta",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 6,
+        "base_version": "",
+        "desc": "",
+        "file_name": "A3919s_BT_OTA_V1.74_20200813.bin",
+        "instruction_set": null,
+        "ios_upgrade_time": 6,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-api-beta.anker-in.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1601171240,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1601171211903086_A3919s_BT_OTA_V1.74_20200813.bin",
+      "version": "01.85"
+    }
+  ],
+  "urls": [
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1601171211903086_A3919s_BT_OTA_V1.74_20200813.bin"
+  ],
+  "versions_seen": [
+    "01.85"
+  ]
+}

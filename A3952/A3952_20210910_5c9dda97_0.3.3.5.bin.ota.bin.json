@@ -1,0 +1,46 @@
+{
+  "envs_seen": [
+    "beta"
+  ],
+  "file_name": "A3952_20210910_5c9dda97_0.3.3.5.bin.ota.bin",
+  "latest_update_time": 1631852297,
+  "md5": "13ce013b1e34f9350cf46cc995e23cad",
+  "primary_version": "3.35",
+  "product_code": "A3952",
+  "product_component": "ALL",
+  "product_names": [
+    "liberty Pro 3"
+  ],
+  "rel_path": "A3952/A3952_20210910_5c9dda97_0.3.3.5.bin.ota.bin",
+  "sha256": "b8293353d7ba340bf17c6117868b48b237e4ccca62492fc3df5bb04b2e3d1076",
+  "size": 2318356,
+  "sources": [
+    {
+      "change_log": "3.35",
+      "env": "beta",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 6,
+        "base_version": "",
+        "desc": "",
+        "file_name": "A3952_20210910_5c9dda97_0.3.3.5.bin.ota.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 10,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-beta.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1631852297,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/dev/1631852181120793_A3952_20210910_5c9dda97_0.3.3.5.bin.ota.bin",
+      "version": "3.35"
+    }
+  ],
+  "urls": [
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/dev/1631852181120793_A3952_20210910_5c9dda97_0.3.3.5.bin.ota.bin"
+  ],
+  "versions_seen": [
+    "3.35"
+  ]
+}

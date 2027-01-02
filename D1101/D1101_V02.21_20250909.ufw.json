@@ -1,0 +1,46 @@
+{
+  "envs_seen": [
+    "beta"
+  ],
+  "file_name": "D1101_V02.21_20250909.ufw",
+  "latest_update_time": 1757517476,
+  "md5": "988b8fe60f598ef9ce239c63121d7ca5",
+  "primary_version": "02.21",
+  "product_code": "D1101",
+  "product_component": "ALL",
+  "product_names": [
+    "Soundcore C50i"
+  ],
+  "rel_path": "D1101/D1101_V02.21_20250909.ufw",
+  "sha256": "04a20ba2b6da45d93fb2bacdf353d3f6ba1a8346bb787d3274b285c00e416fe3",
+  "size": 1488384,
+  "sources": [
+    {
+      "change_log": "【Beta】Dear users,\nThis update brings two main improvements:\nImproved firmware stability to reduce lag, with new hardware samples to be sent out soon for further enhancement.\nOptimized battery level display for greater accuracy.\nThank you for your continued support and feedback!",
+      "env": "beta",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 5,
+        "base_version": "",
+        "desc": "",
+        "file_name": "D1101_V02.21_20250909.ufw",
+        "instruction_set": [],
+        "ios_upgrade_time": 5,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-beta.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1757517476,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/dev/1757517419293768_D1101_V02.21_20250909.ufw",
+      "version": "02.21"
+    }
+  ],
+  "urls": [
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/dev/1757517419293768_D1101_V02.21_20250909.ufw"
+  ],
+  "versions_seen": [
+    "02.21"
+  ]
+}

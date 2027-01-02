@@ -1,0 +1,46 @@
+{
+  "envs_seen": [
+    "ci"
+  ],
+  "file_name": "ANKER_A3306_V078_OTA.BIN",
+  "latest_update_time": 1641353989,
+  "md5": "a72eb02d559b41c26e22acbd11fd0211",
+  "primary_version": "42.79",
+  "product_code": "A3301",
+  "product_component": "ALL",
+  "product_names": [
+    "PowerConf"
+  ],
+  "rel_path": "A3301/ANKER_A3306_V078_OTA.BIN",
+  "sha256": "46d2ef8335a7bc15d2bb0e0a753aba6297eaf99215be0a7d6eb68eebc29b8233",
+  "size": 1703936,
+  "sources": [
+    {
+      "change_log": "V78，for tonly testing",
+      "env": "ci",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 0,
+        "base_version": "",
+        "desc": "",
+        "file_name": "ANKER_A3306_V078_OTA.BIN",
+        "instruction_set": null,
+        "ios_upgrade_time": 0,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-ci.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1641353989,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1629285819181829_ANKER_A3306_V078_OTA.BIN",
+      "version": "42.79"
+    }
+  ],
+  "urls": [
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1629285819181829_ANKER_A3306_V078_OTA.BIN"
+  ],
+  "versions_seen": [
+    "42.79"
+  ]
+}

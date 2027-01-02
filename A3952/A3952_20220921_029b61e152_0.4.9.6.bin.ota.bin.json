@@ -1,0 +1,46 @@
+{
+  "envs_seen": [
+    "cn"
+  ],
+  "file_name": "A3952_20220921_029b61e152_0.4.9.6.bin.ota.bin",
+  "latest_update_time": 1668655407,
+  "md5": "26d00404a291b025c994cacac0198457",
+  "primary_version": "4.96",
+  "product_code": "A3952",
+  "product_component": "ALL",
+  "product_names": [
+    "Liberty 3 Pro"
+  ],
+  "rel_path": "A3952/A3952_20220921_029b61e152_0.4.9.6.bin.ota.bin",
+  "sha256": "3d0ff4bba3481f2f9adb4d830903dda3292eba549962df3b874ea74bb80b7a1d",
+  "size": 2379688,
+  "sources": [
+    {
+      "change_log": "- Improved battery life in LDAC mode",
+      "env": "cn",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 0,
+        "base_version": "",
+        "desc": "",
+        "file_name": "A3952_20220921_029b61e152_0.4.9.6.bin.ota.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 0,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-api.anker-in.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1668655407,
+      "url": "https://cn-soundcore.oss-accelerate.aliyuncs.com/upgrade/prod/1665625245927_A3952_20220921_029b61e152_0.4.9.6.bin.ota.bin",
+      "version": "4.96"
+    }
+  ],
+  "urls": [
+    "https://cn-soundcore.oss-accelerate.aliyuncs.com/upgrade/prod/1665625245927_A3952_20220921_029b61e152_0.4.9.6.bin.ota.bin"
+  ],
+  "versions_seen": [
+    "4.96"
+  ]
+}

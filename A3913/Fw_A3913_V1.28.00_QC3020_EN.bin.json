@@ -1,0 +1,159 @@
+{
+  "envs_seen": [
+    "eu",
+    "global",
+    "cn-ci",
+    "ci",
+    "cn",
+    "cn-beta"
+  ],
+  "file_name": "Fw_A3913_V1.28.00_QC3020_EN.bin",
+  "latest_update_time": 1608541586,
+  "md5": "6762558c06684eac9d7ae762ec9f4d04",
+  "primary_version": "1.28",
+  "product_code": "A3913",
+  "product_component": "ALL",
+  "product_names": [
+    "Liberty2",
+    "Liberty 2"
+  ],
+  "rel_path": "A3913/Fw_A3913_V1.28.00_QC3020_EN.bin",
+  "sha256": "529b15e08bc04a35b6eeb39312d903f96b1db3d829cf5c1210ca65a83bbea139",
+  "size": 1218524,
+  "sources": [
+    {
+      "change_log": "Optimize left and right earbud pairing",
+      "env": "eu",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 0,
+        "base_version": "",
+        "desc": "",
+        "file_name": "Fw_A3913_V1.28.00_QC3020_EN.bin",
+        "instruction_set": null,
+        "ios_upgrade_time": 0,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-eu.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1592539002,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1591842246519960_Fw_A3913_V1.28.00_QC3020_EN.bin",
+      "version": "1.28"
+    },
+    {
+      "change_log": "Optimize left and right earbud pairing",
+      "env": "global",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 0,
+        "base_version": "",
+        "desc": "",
+        "file_name": "Fw_A3913_V1.28.00_QC3020_EN.bin",
+        "instruction_set": null,
+        "ios_upgrade_time": 0,
+        "require_box_version": ""
+      },
+      "host": "https://speaker.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1592539002,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1591842246519960_Fw_A3913_V1.28.00_QC3020_EN.bin",
+      "version": "1.28"
+    },
+    {
+      "change_log": "1.28版本测试",
+      "env": "cn-ci",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 5,
+        "base_version": "",
+        "desc": "",
+        "file_name": "1590631178482662_Fw_A3913_V1.28.00_V1.29_QC3020_EN.bin",
+        "instruction_set": null,
+        "ios_upgrade_time": 10,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-api-ci.anker-in.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1608541586,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1608541584105160_1590631178482662_Fw_A3913_V1.28.00_V1.29_QC3020_EN.bin",
+      "version": "1.29"
+    },
+    {
+      "change_log": "1.28版本测试",
+      "env": "ci",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 5,
+        "base_version": "",
+        "desc": "",
+        "file_name": "1590631178482662_Fw_A3913_V1.28.00_V1.29_QC3020_EN.bin",
+        "instruction_set": null,
+        "ios_upgrade_time": 10,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-ci.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1608541586,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1608541584105160_1590631178482662_Fw_A3913_V1.28.00_V1.29_QC3020_EN.bin",
+      "version": "1.29"
+    },
+    {
+      "change_log": "Optimize left and right earbud pairing",
+      "env": "cn",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 0,
+        "base_version": "",
+        "desc": "",
+        "file_name": "Fw_A3913_V1.28.00_QC3020_EN.bin",
+        "instruction_set": null,
+        "ios_upgrade_time": 0,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-api.anker-in.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1592539002,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1591842246519960_Fw_A3913_V1.28.00_QC3020_EN.bin",
+      "version": "1.28"
+    },
+    {
+      "change_log": "1.28版本测试",
+      "env": "cn-beta",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 5,
+        "base_version": "",
+        "desc": "",
+        "file_name": "1590631178482662_Fw_A3913_V1.28.00_V1.29_QC3020_EN.bin",
+        "instruction_set": null,
+        "ios_upgrade_time": 10,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-api-beta.anker-in.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1608541586,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1608541584105160_1590631178482662_Fw_A3913_V1.28.00_V1.29_QC3020_EN.bin",
+      "version": "1.29"
+    }
+  ],
+  "urls": [
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1591842246519960_Fw_A3913_V1.28.00_QC3020_EN.bin",
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1608541584105160_1590631178482662_Fw_A3913_V1.28.00_V1.29_QC3020_EN.bin"
+  ],
+  "versions_seen": [
+    "1.28",
+    "1.29"
+  ]
+}

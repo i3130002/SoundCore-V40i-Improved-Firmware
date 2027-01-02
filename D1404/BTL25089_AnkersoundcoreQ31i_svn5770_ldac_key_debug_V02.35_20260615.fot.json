@@ -1,0 +1,69 @@
+{
+  "envs_seen": [
+    "cn-beta",
+    "beta"
+  ],
+  "file_name": "BTL25089_AnkersoundcoreQ31i_svn5770_ldac_key_debug_V02.35_20260615.fot",
+  "latest_update_time": 1781681476,
+  "md5": "885c53eeb7e49530488180d504faa759",
+  "primary_version": "2.35",
+  "product_code": "D1404",
+  "product_component": "ALL",
+  "product_names": [
+    "soundcore Q31i"
+  ],
+  "rel_path": "D1404/BTL25089_AnkersoundcoreQ31i_svn5770_ldac_key_debug_V02.35_20260615.fot",
+  "sha256": "5f0d86100268e5e97189f999c8221102bac1fff8b6dbda5902325f7b375f1877",
+  "size": 539136,
+  "sources": [
+    {
+      "change_log": "【Beta】Firmware upgrade",
+      "env": "cn-beta",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 5,
+        "base_version": "",
+        "desc": "",
+        "file_name": "BTL25089_AnkersoundcoreQ31i_svn5770_ldac_key_debug_V02.35_20260615.fot",
+        "instruction_set": [],
+        "ios_upgrade_time": 5,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-api-beta.anker-in.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1781681476,
+      "url": "https://cn-soundcore.oss-cn-shenzhen.aliyuncs.com/upgrade/ci/1781681465838428_BTL25089_AnkersoundcoreQ31i_svn5770_ldac_key_debug_V02.35_20260615.fot",
+      "version": "2.35"
+    },
+    {
+      "change_log": "【Beta】Firmware upgrade",
+      "env": "beta",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 5,
+        "base_version": "",
+        "desc": "",
+        "file_name": "BTL25089_AnkersoundcoreQ31i_svn5770_ldac_key_debug_V02.35_20260615.fot",
+        "instruction_set": [],
+        "ios_upgrade_time": 5,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-beta.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1781673561,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/dev/1781673549710720_BTL25089_AnkersoundcoreQ31i_svn5770_ldac_key_debug_V02.35_20260615.fot",
+      "version": "2.35"
+    }
+  ],
+  "urls": [
+    "https://cn-soundcore.oss-cn-shenzhen.aliyuncs.com/upgrade/ci/1781681465838428_BTL25089_AnkersoundcoreQ31i_svn5770_ldac_key_debug_V02.35_20260615.fot",
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/dev/1781673549710720_BTL25089_AnkersoundcoreQ31i_svn5770_ldac_key_debug_V02.35_20260615.fot"
+  ],
+  "versions_seen": [
+    "2.35"
+  ]
+}

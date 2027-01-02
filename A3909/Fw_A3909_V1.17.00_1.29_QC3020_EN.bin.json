@@ -1,0 +1,68 @@
+{
+  "envs_seen": [
+    "ci",
+    "cn-beta"
+  ],
+  "file_name": "Fw_A3909_V1.17.00_1.29_QC3020_EN.bin",
+  "latest_update_time": 1688614488,
+  "md5": "54294a7a28c8e0972c695b946da6b7bb",
+  "primary_version": "1.29",
+  "product_code": "A3909",
+  "product_component": "ALL",
+  "product_names": [
+    "Liberty 2 Pro"
+  ],
+  "rel_path": "A3909/Fw_A3909_V1.17.00_1.29_QC3020_EN.bin",
+  "sha256": "ffaf346686af903e2cadf52d34fe046f9a440e72a447de0b3ba302729198831c",
+  "size": 1215696,
+  "sources": [
+    {
+      "change_log": "The man behind Russia’s mercenary rebellion has seemingly resurfaced, appealing to the public for support that showed signs of weakening but not evaporating after days of Kremlin attacks. \n\nWagner chief Yevgeny Prigozhin appeared to hint Monday that his fighters will soon return to the front lines of the war in Ukraine, as mystery continued to swirl over their fate after the short-lived mutiny that posed an unprecedented challenge to President Vladimir Putin. \n\nThe mercenary leader’s first apparent comments in a week came as the embattled Russian leadership worked hard to project order and unity.\n\nBut in a pair of public opinion surveys and a video of young Russians, there were signs that Prigozhin retained some public backing in spite of his armed insurrection and speculation about a crackdown in its wake.\n\n'We need your support'\nAn audio recording attributed to the Wagner chief was shared Monday by a Telegram channel that’s supportive of the Russian mercenaries and has shared material featuring Prigozhin in the past.\n\nIn it, a man with a voice very similar to Prigozhin and in his signature style says that “in the near future,” people will see “our next victories at the front.” \n\n“I want you to understand that our ‘March of Justice’ was aimed at fighting traitors and mobilizing our society,” the recording says, referring to the name Prigozhin used for his revolt. “And I think we have achieved a lot of it.” \n\n“Today more than ever we need your support. Thank you for that,” the recording says, without elaborating. \n\nThere were no details given about Prigozhin’s whereabouts or those of the tens of thousands of his mercenary fighters. \n\nNBC News could not authenticate the audio message. ",
+      "env": "ci",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 5,
+        "base_version": "",
+        "desc": "",
+        "file_name": "Fw_A3909_V1.17.00_1.29_QC3020_EN.bin",
+        "instruction_set": null,
+        "ios_upgrade_time": 10,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-ci.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1688614488,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1591783465572165_Fw_A3909_V1.17.00_1.29_QC3020_EN.bin",
+      "version": "1.29"
+    },
+    {
+      "change_log": "1.28版本测试",
+      "env": "cn-beta",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 5,
+        "base_version": "",
+        "desc": "",
+        "file_name": "Fw_A3909_V1.17.00_1.29_QC3020_EN.bin",
+        "instruction_set": null,
+        "ios_upgrade_time": 10,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-api-beta.anker-in.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1608172924,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1591783465572165_Fw_A3909_V1.17.00_1.29_QC3020_EN.bin",
+      "version": "1.29"
+    }
+  ],
+  "urls": [
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1591783465572165_Fw_A3909_V1.17.00_1.29_QC3020_EN.bin"
+  ],
+  "versions_seen": [
+    "1.29"
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "envs_seen": [
+    "ci"
+  ],
+  "file_name": "A3949C-soundcore_P20i_20240430_release_v14.43.ufw",
+  "latest_update_time": 1768203610,
+  "md5": "1229d578687d6246b51f3fd471891119",
+  "primary_version": "14.43",
+  "product_code": "A3949",
+  "product_component": "ALL",
+  "product_names": [
+    "soundcore P20i"
+  ],
+  "rel_path": "A3949/A3949C-soundcore_P20i_20240430_release_v14.43.ufw",
+  "sha256": "642e1152cae2e6e40dab8f46ffc0225b4cd911e3dd2fae95c38725ed551a6d3b",
+  "size": 700448,
+  "sources": [
+    {
+      "change_log": "A3949C---14.43---0440- 修改200ms延迟的版本",
+      "env": "ci",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 3,
+        "base_version": "",
+        "desc": "",
+        "file_name": "A3949C-soundcore_P20i_20240430_release_v14.43.ufw",
+        "instruction_set": null,
+        "ios_upgrade_time": 3,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-ci.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1768203610,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1714456465085066_A3949C-soundcore_P20i_20240430_release_v14.43.ufw",
+      "version": "14.43"
+    }
+  ],
+  "urls": [
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1714456465085066_A3949C-soundcore_P20i_20240430_release_v14.43.ufw"
+  ],
+  "versions_seen": [
+    "14.43"
+  ]
+}

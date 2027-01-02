@@ -1,0 +1,71 @@
+{
+  "envs_seen": [
+    "beta",
+    "cn-beta"
+  ],
+  "file_name": "d1302_01.24_release_20261124211605_ota.bin",
+  "latest_update_time": 1796987679,
+  "md5": "a2bc2f19b2cb1fb2865b7ffb4d2ce743",
+  "primary_version": "0.01",
+  "product_code": "D1302",
+  "product_component": "ALL",
+  "product_names": [
+    "Anker Sleep Earbuds 4 Pro",
+    "Anker  Sleep Earbuds 4 Pro"
+  ],
+  "rel_path": "D1302/d1302_01.24_release_20261124211605_ota.bin",
+  "sha256": "41b0206c26fb307496d46cbc3a377f1833b2cc0dc3e118205b9015d8b771606a",
+  "size": 1504229,
+  "sources": [
+    {
+      "change_log": "【Beta】D1302 New Headphone Firmware V1.24",
+      "env": "beta",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 5,
+        "base_version": "",
+        "desc": "",
+        "file_name": "d1302_01.24_release_20261124211605_ota.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 5,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-beta.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1796987679,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/dev/1796014245606868_d1302_01.24_release_20261124211605_ota.bin",
+      "version": "0.01"
+    },
+    {
+      "change_log": "【Beta】D1302 New Headphone Firmware V1.24",
+      "env": "cn-beta",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 5,
+        "base_version": "",
+        "desc": "",
+        "file_name": "d1302_01.24_release_20261124211605_ota.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 5,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-api-beta.anker-in.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1796748271,
+      "url": "https://cn-soundcore.oss-cn-shenzhen.aliyuncs.com/upgrade/ci/1796209579517966_d1302_01.24_release_20261124211605_ota.bin",
+      "version": "1.00"
+    }
+  ],
+  "urls": [
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/dev/1796014245606868_d1302_01.24_release_20261124211605_ota.bin",
+    "https://cn-soundcore.oss-cn-shenzhen.aliyuncs.com/upgrade/ci/1796209579517966_d1302_01.24_release_20261124211605_ota.bin"
+  ],
+  "versions_seen": [
+    "0.01",
+    "1.00"
+  ]
+}

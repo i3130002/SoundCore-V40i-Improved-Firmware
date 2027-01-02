@@ -1,0 +1,46 @@
+{
+  "envs_seen": [
+    "ci"
+  ],
+  "file_name": "BTL25097_soundcore_Q20i_BT8931H_svn3388_V5.08_key_debug_20260203_71AA98F5.fot",
+  "latest_update_time": 1772444251,
+  "md5": "8ec7c403ea9b5762493774615e58c0e3",
+  "primary_version": "5.88",
+  "product_code": "A3004",
+  "product_component": "ALL",
+  "product_names": [
+    "Q20i"
+  ],
+  "rel_path": "A3004/BTL25097_soundcore_Q20i_BT8931H_svn3388_V5.08_key_debug_20260203_71AA98F5.fot",
+  "sha256": "1046b4c467f1313fc7ce6dc422f1a1b1d36dfe662728f2cf762cbb56b71f273a",
+  "size": 550400,
+  "sources": [
+    {
+      "change_log": "3004\nBTL25097_soundcore Q20i_BT8931H_svn3388_V5.08_key_debug_20260203_71AA98F5.fot",
+      "env": "ci",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 5,
+        "base_version": "",
+        "desc": "",
+        "file_name": "BTL25097_soundcore_Q20i_BT8931H_svn3388_V5.08_key_debug_20260203_71AA98F5.fot",
+        "instruction_set": null,
+        "ios_upgrade_time": 5,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-ci.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1772444251,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1772416865190562_BTL25097_soundcore_Q20i_BT8931H_svn3388_V5.08_key_debug_20260203_71AA98F5.fot",
+      "version": "5.88"
+    }
+  ],
+  "urls": [
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1772416865190562_BTL25097_soundcore_Q20i_BT8931H_svn3388_V5.08_key_debug_20260203_71AA98F5.fot"
+  ],
+  "versions_seen": [
+    "5.88"
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "envs_seen": [
+    "global",
+    "cn",
+    "eu",
+    "cn-ci"
+  ],
+  "file_name": "ota_A3395_PVT_2.11__ENCRYPT_.bin",
+  "latest_update_time": 1643169066,
+  "md5": "41a0486108ad6eb8fe10e97fe96d1cee",
+  "primary_version": "2.11",
+  "product_code": "A3395",
+  "product_component": "ALL",
+  "product_names": [
+    "A3395"
+  ],
+  "rel_path": "A3395/ota_A3395_PVT_2.11__ENCRYPT_.bin",
+  "sha256": "f9efb17001e323a3167bdbe72c56931c493b90a027c69f573a3f18edc2fe3136",
+  "size": 3746816,
+  "sources": [
+    {
+      "change_log": "fix bugs.",
+      "env": "global",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 5,
+        "base_version": "",
+        "desc": "",
+        "file_name": "ota_A3395_PVT_2.11_[ENCRYPT].bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 10,
+        "require_box_version": ""
+      },
+      "host": "https://speaker.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1643164087,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1640850060820167_ota_A3395_PVT_2.11_[ENCRYPT].bin",
+      "version": "2.11"
+    },
+    {
+      "change_log": "Fix bugs.",
+      "env": "cn",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 6,
+        "base_version": "",
+        "desc": "",
+        "file_name": "ota_A3395_PVT_2.11.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 10,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-api.anker-in.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1643169066,
+      "url": "https://cn-soundcore.oss-accelerate.aliyuncs.com/upgrade/prod/1643169053493_ota_A3395_PVT_2.11.bin",
+      "version": "2.11"
+    },
+    {
+      "change_log": "fix bugs.",
+      "env": "eu",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 5,
+        "base_version": "",
+        "desc": "",
+        "file_name": "ota_A3395_PVT_2.11_[ENCRYPT].bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 10,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-eu.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1643164087,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1640850060820167_ota_A3395_PVT_2.11_[ENCRYPT].bin",
+      "version": "2.11"
+    },
+    {
+      "change_log": "CI环境：V2.11中国区",
+      "env": "cn-ci",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 15,
+        "base_version": "",
+        "desc": "",
+        "file_name": "ota_A3395_PVT_2.11.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 15,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-api-ci.anker-in.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1641383113,
+      "url": "https://soundcore.oss-accelerate.aliyuncs.com/upgrade/ci/1641383110962_ota_A3395_PVT_2.11.bin",
+      "version": "2.12"
+    }
+  ],
+  "urls": [
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1640850060820167_ota_A3395_PVT_2.11_[ENCRYPT].bin",
+    "https://cn-soundcore.oss-accelerate.aliyuncs.com/upgrade/prod/1643169053493_ota_A3395_PVT_2.11.bin",
+    "https://soundcore.oss-accelerate.aliyuncs.com/upgrade/ci/1641383110962_ota_A3395_PVT_2.11.bin"
+  ],
+  "versions_seen": [
+    "2.11",
+    "2.12"
+  ]
+}

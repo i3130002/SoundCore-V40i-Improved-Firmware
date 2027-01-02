@@ -1,0 +1,46 @@
+{
+  "envs_seen": [
+    "ci"
+  ],
+  "file_name": "A3951_BT_OTA_V3.65_20211013_9d7e8699_release.bin",
+  "latest_update_time": 1712906026,
+  "md5": "80bbca5f661af04ec477f727a5e88c42",
+  "primary_version": "5.66",
+  "product_code": "A3951",
+  "product_component": "ALL",
+  "product_names": [
+    "Liberty Air 2 Pro"
+  ],
+  "rel_path": "A3951/A3951_BT_OTA_V3.65_20211013_9d7e8699_release.bin",
+  "sha256": "1bae6d28a001cc14f70377747a4f6be198b5c731c5008437c43e030740115b97",
+  "size": 1794800,
+  "sources": [
+    {
+      "change_log": "【Test】3.651",
+      "env": "ci",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 10,
+        "base_version": "",
+        "desc": "",
+        "file_name": "A3951_BT_OTA_V3.65_20211013_9d7e8699_release.bin",
+        "instruction_set": null,
+        "ios_upgrade_time": 10,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-ci.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1712906026,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1680082275451777_A3951_BT_OTA_V3.65_20211013_9d7e8699_release.bin",
+      "version": "5.66"
+    }
+  ],
+  "urls": [
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1680082275451777_A3951_BT_OTA_V3.65_20211013_9d7e8699_release.bin"
+  ],
+  "versions_seen": [
+    "5.66"
+  ]
+}

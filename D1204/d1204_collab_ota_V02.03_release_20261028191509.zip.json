@@ -1,0 +1,46 @@
+{
+  "envs_seen": [
+    "ci"
+  ],
+  "file_name": "d1204_collab_ota_V02.03_release_20261028191509.zip",
+  "latest_update_time": 1796010233,
+  "md5": "ecfd394e7d2e128d218d2f321a7b5cc9",
+  "primary_version": "2.04",
+  "product_code": "D1204",
+  "product_component": "D1204-Box",
+  "product_names": [
+    "Liberty 5 Pro Max"
+  ],
+  "rel_path": "D1204/d1204_collab_ota_V02.03_release_20261028191509.zip",
+  "sha256": "3c4acbeb9b3176116fdedfd383fa54cb0650f4de38865ba550b64d262dfdeef9",
+  "size": 2464773,
+  "sources": [
+    {
+      "change_log": "【Test】TML，1204盒子固件02.03",
+      "env": "ci",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 3,
+        "base_version": "",
+        "desc": "",
+        "file_name": "d1204_collab_ota_V02.03_release_20261028191509.zip",
+        "instruction_set": null,
+        "ios_upgrade_time": 3,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-ci.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1796010233,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1795596804094572_d1204_collab_ota_V02.03_release_20261028191509.zip",
+      "version": "2.04"
+    }
+  ],
+  "urls": [
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1795596804094572_d1204_collab_ota_V02.03_release_20261028191509.zip"
+  ],
+  "versions_seen": [
+    "2.04"
+  ]
+}

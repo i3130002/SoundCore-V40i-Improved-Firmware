@@ -1,0 +1,46 @@
+{
+  "envs_seen": [
+    "beta"
+  ],
+  "file_name": "OTA_FW1929_Space_A40_WQ7033AX_6.3.1.61_55224dcc_20220723_Release_V04.13.bin",
+  "latest_update_time": 1660530908,
+  "md5": "4e16d68bb0db57e4e17b7a6b67d7c9e4",
+  "primary_version": "04.13",
+  "product_code": "A3936",
+  "product_component": "ALL",
+  "product_names": [
+    "Soundcore Space A40"
+  ],
+  "rel_path": "A3936/OTA_FW1929_Space_A40_WQ7033AX_6.3.1.61_55224dcc_20220723_Release_V04.13.bin",
+  "sha256": "8c75c97e4851a4b3c8707a043316f3a07f2b6fddf3194502fe98e7f9699c31a6",
+  "size": 766916,
+  "sources": [
+    {
+      "change_log": "Android 8.0 and above versions support LDAC",
+      "env": "beta",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 0,
+        "base_version": "",
+        "desc": "",
+        "file_name": "OTA_FW1929_Space_A40_WQ7033AX_6.3.1.61_55224dcc_20220723_Release_V04.13.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 0,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-beta.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1660530908,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/dev/1658991252502791_OTA_FW1929_Space_A40_WQ7033AX_6.3.1.61_55224dcc_20220723_Release_V04.13.bin",
+      "version": "04.13"
+    }
+  ],
+  "urls": [
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/dev/1658991252502791_OTA_FW1929_Space_A40_WQ7033AX_6.3.1.61_55224dcc_20220723_Release_V04.13.bin"
+  ],
+  "versions_seen": [
+    "04.13"
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "envs_seen": [
+    "ci"
+  ],
+  "file_name": "D1204_20250821_2455be4_70a8d182_4612a73_02.35_release_signed_compress_ota.bin",
+  "latest_update_time": 1756102980,
+  "md5": "1323cb86df277e27eea27c50e2ca0d06",
+  "primary_version": "2.40",
+  "product_code": "A3956",
+  "product_component": "ALL",
+  "product_names": [
+    "Liberty 5 Pro"
+  ],
+  "rel_path": "A3956/D1204_20250821_2455be4_70a8d182_4612a73_02.35_release_signed_compress_ota.bin",
+  "sha256": "caca23837092b0538220e92cd211944d0ecd00279e2c5278bebbda6001924465",
+  "size": 2565817,
+  "sources": [
+    {
+      "change_log": "【Test】3956（Ultra/大屏版/D1204）测试升级包 2.35【注意，此全量渠道放正式版本用于整机OTA，log机请添加SN到渠道中升级debug版本】",
+      "env": "ci",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 10,
+        "base_version": "",
+        "desc": "",
+        "file_name": "D1204_20250821_2455be4_70a8d182_4612a73_02.35_release_signed_compress_ota.bin",
+        "instruction_set": null,
+        "ios_upgrade_time": 10,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-ci.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1756102980,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1756102959322569_D1204_20250821_2455be4_70a8d182_4612a73_02.35_release_signed_compress_ota.bin",
+      "version": "2.40"
+    }
+  ],
+  "urls": [
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1756102959322569_D1204_20250821_2455be4_70a8d182_4612a73_02.35_release_signed_compress_ota.bin"
+  ],
+  "versions_seen": [
+    "2.40"
+  ]
+}

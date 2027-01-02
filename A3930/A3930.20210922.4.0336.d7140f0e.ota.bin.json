@@ -1,0 +1,68 @@
+{
+  "envs_seen": [
+    "global",
+    "eu"
+  ],
+  "file_name": "A3930.20210922.4.0336.d7140f0e.ota.bin",
+  "latest_update_time": 1634105208,
+  "md5": "0e3205fd3f1a24bdcd3fe5d0857c948e",
+  "primary_version": "3.36",
+  "product_code": "A3930",
+  "product_component": "ALL",
+  "product_names": [
+    "Liberty 2 Pro +"
+  ],
+  "rel_path": "A3930/A3930.20210922.4.0336.d7140f0e.ota.bin",
+  "sha256": "32aa919522782f0050704dda6b7a0f7730a12eccd622418e7981d8724da95dce",
+  "size": 1688160,
+  "sources": [
+    {
+      "change_log": "fix bugs",
+      "env": "global",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 0,
+        "base_version": "",
+        "desc": "",
+        "file_name": "1632466348192379_A3930.20210922.4.0336.d7140f0e.ota.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 0,
+        "require_box_version": ""
+      },
+      "host": "https://speaker.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1634105208,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1632976857520023_1632466348192379_A3930.20210922.4.0336.d7140f0e.ota.bin",
+      "version": "3.36"
+    },
+    {
+      "change_log": "fix bugs",
+      "env": "eu",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 0,
+        "base_version": "",
+        "desc": "",
+        "file_name": "1632466348192379_A3930.20210922.4.0336.d7140f0e.ota.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 0,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-eu.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1634105208,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1632976857520023_1632466348192379_A3930.20210922.4.0336.d7140f0e.ota.bin",
+      "version": "3.36"
+    }
+  ],
+  "urls": [
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1632976857520023_1632466348192379_A3930.20210922.4.0336.d7140f0e.ota.bin"
+  ],
+  "versions_seen": [
+    "3.36"
+  ]
+}

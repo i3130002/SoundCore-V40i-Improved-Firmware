@@ -1,0 +1,91 @@
+{
+  "envs_seen": [
+    "eu",
+    "global",
+    "cn"
+  ],
+  "file_name": "D1101_V02.28_20251231.ufw",
+  "latest_update_time": 1769504202,
+  "md5": "1d5ea813bee1c7be1fdf0bdae5478187",
+  "primary_version": "02.28",
+  "product_code": "D1101",
+  "product_component": "ALL",
+  "product_names": [
+    "Soundcore C50i"
+  ],
+  "rel_path": "D1101/D1101_V02.28_20251231.ufw",
+  "sha256": "bafc7b4845c4c1796e37cd3c2201878acee4be959a8ab4f2c6903e8be95bde61",
+  "size": 1498656,
+  "sources": [
+    {
+      "change_log": "For LDAC",
+      "env": "eu",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 5,
+        "base_version": "",
+        "desc": "",
+        "file_name": "D1101_V02.28_20251231.ufw",
+        "instruction_set": [],
+        "ios_upgrade_time": 5,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-eu.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1769504184,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1767173241617096_D1101_V02.28_20251231.ufw",
+      "version": "02.28"
+    },
+    {
+      "change_log": "For LDAC",
+      "env": "global",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 5,
+        "base_version": "",
+        "desc": "",
+        "file_name": "D1101_V02.28_20251231.ufw",
+        "instruction_set": [],
+        "ios_upgrade_time": 5,
+        "require_box_version": ""
+      },
+      "host": "https://speaker.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1769504184,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1767173241617096_D1101_V02.28_20251231.ufw",
+      "version": "02.28"
+    },
+    {
+      "change_log": "For LDAC",
+      "env": "cn",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 5,
+        "base_version": "",
+        "desc": "",
+        "file_name": "D1101_V02.28_20251231.ufw",
+        "instruction_set": [],
+        "ios_upgrade_time": 5,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-api.anker-in.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1769504202,
+      "url": "https://cn-soundcore.oss-cn-shenzhen.aliyuncs.com/upgrade/prod/1767173018498439_D1101_V02.28_20251231.ufw",
+      "version": "02.28"
+    }
+  ],
+  "urls": [
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1767173241617096_D1101_V02.28_20251231.ufw",
+    "https://cn-soundcore.oss-cn-shenzhen.aliyuncs.com/upgrade/prod/1767173018498439_D1101_V02.28_20251231.ufw"
+  ],
+  "versions_seen": [
+    "02.28"
+  ]
+}

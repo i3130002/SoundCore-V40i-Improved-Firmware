@@ -1,0 +1,93 @@
+{
+  "envs_seen": [
+    "eu",
+    "global",
+    "ci"
+  ],
+  "file_name": "A3961_V01.79_20221121_release_converted.bin",
+  "latest_update_time": 1692952239,
+  "md5": "1311d822c1430328a9186cbe5aee2d4c",
+  "primary_version": "1.79",
+  "product_code": "A3961",
+  "product_component": "ALL",
+  "product_names": [
+    "Sport X10",
+    "Spirit X10"
+  ],
+  "rel_path": "A3961/A3961_V01.79_20221121_release_converted.bin",
+  "sha256": "44109e01660cd464bb15811972ead600d437b729ce0b5b8c364d0c75a6ef151d",
+  "size": 1296232,
+  "sources": [
+    {
+      "change_log": "Optimized default sound effects",
+      "env": "eu",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 0,
+        "base_version": "",
+        "desc": "",
+        "file_name": "A3961_V01.79_20221121_release_converted.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 0,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-eu.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1685360750,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1669619497399442_A3961_V01.79_20221121_release_converted.bin",
+      "version": "1.79"
+    },
+    {
+      "change_log": "Optimized default sound effects",
+      "env": "global",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 0,
+        "base_version": "",
+        "desc": "",
+        "file_name": "A3961_V01.79_20221121_release_converted.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 0,
+        "require_box_version": ""
+      },
+      "host": "https://speaker.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1685360750,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1669619497399442_A3961_V01.79_20221121_release_converted.bin",
+      "version": "1.79"
+    },
+    {
+      "change_log": "【Test】V1.79【非测试人员不要升级】\n",
+      "env": "ci",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 10,
+        "base_version": "",
+        "desc": "",
+        "file_name": "A3961_V01.79_20221121_release_converted.bin",
+        "instruction_set": null,
+        "ios_upgrade_time": 10,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-ci.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1692952239,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1670826160909056_A3961_V01.79_20221121_release_converted.bin",
+      "version": "10.00"
+    }
+  ],
+  "urls": [
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1669619497399442_A3961_V01.79_20221121_release_converted.bin",
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1670826160909056_A3961_V01.79_20221121_release_converted.bin"
+  ],
+  "versions_seen": [
+    "1.79",
+    "10.00"
+  ]
+}

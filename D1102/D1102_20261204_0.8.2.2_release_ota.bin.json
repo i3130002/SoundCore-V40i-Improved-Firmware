@@ -1,0 +1,69 @@
+{
+  "envs_seen": [
+    "global",
+    "eu"
+  ],
+  "file_name": "D1102_20261204_0.8.2.2_release_ota.bin",
+  "latest_update_time": 1796713671,
+  "md5": "ba352f565e7360cfbd99bc46218c53c8",
+  "primary_version": "8.22",
+  "product_code": "D1102",
+  "product_component": "ALL",
+  "product_names": [
+    "Anker AeroClip 2 Pro"
+  ],
+  "rel_path": "D1102/D1102_20261204_0.8.2.2_release_ota.bin",
+  "sha256": "a5c417d4ddf17d2fe20f8461c21d1e752a5fb8ee14713db4452c3dd4f8da8d68",
+  "size": 2637692,
+  "sources": [
+    {
+      "change_log": "V08.22",
+      "env": "global",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 5,
+        "base_version": "",
+        "desc": "",
+        "file_name": "D1102_20261204_0.8.2.2_release_ota.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 5,
+        "require_box_version": ""
+      },
+      "host": "https://speaker.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1796713640,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1796698588505325_D1102_20261204_0.8.2.2_release_ota.bin",
+      "version": "8.22"
+    },
+    {
+      "change_log": "V08.22",
+      "env": "eu",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 5,
+        "base_version": "",
+        "desc": "",
+        "file_name": "D1102_20261204_0.8.2.2_release_ota.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 5,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-eu.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1796713671,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1796699291409262_D1102_20261204_0.8.2.2_release_ota.bin",
+      "version": "8.22"
+    }
+  ],
+  "urls": [
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1796698588505325_D1102_20261204_0.8.2.2_release_ota.bin",
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1796699291409262_D1102_20261204_0.8.2.2_release_ota.bin"
+  ],
+  "versions_seen": [
+    "8.22"
+  ]
+}

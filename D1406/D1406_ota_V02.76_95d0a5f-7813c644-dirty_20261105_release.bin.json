@@ -1,0 +1,69 @@
+{
+  "envs_seen": [
+    "eu",
+    "global"
+  ],
+  "file_name": "D1406_ota_V02.76_95d0a5f-7813c644-dirty_20261105_release.bin",
+  "latest_update_time": 1794476169,
+  "md5": "e5b80372d04be219329f888b4cf06f76",
+  "primary_version": "10.76",
+  "product_code": "D1406",
+  "product_component": "ALL",
+  "product_names": [
+    "Anker Space 2 Pro"
+  ],
+  "rel_path": "D1406/D1406_ota_V02.76_95d0a5f-7813c644-dirty_20261105_release.bin",
+  "sha256": "b833b869469073ddf5480edb6d766eece7212b26d213dd73b2faae0e91330d3a",
+  "size": 2500304,
+  "sources": [
+    {
+      "change_log": "V02.76：This upgrade optimizes sound quality. After upgrading, long press Power / Volume+ for 5s to factory reset and activate the latest parameter configuration",
+      "env": "eu",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 5,
+        "base_version": "",
+        "desc": "",
+        "file_name": "D1406_ota_V02.76_95d0a5f-7813c644-dirty_20261105_release.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 5,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-eu.eufylife.com",
+      "is_forced": true,
+      "queried_version": "0.00",
+      "update_time": 1794476169,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1793880253501959_D1406_ota_V02.76_95d0a5f-7813c644-dirty_20261105_release.bin",
+      "version": "10.76"
+    },
+    {
+      "change_log": "V02.76：This upgrade optimizes sound quality. After upgrading, long press Power / Volume+ for 5s to factory reset and activate the latest parameter configuration",
+      "env": "global",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 5,
+        "base_version": "",
+        "desc": "",
+        "file_name": "D1406_ota_V02.76_95d0a5f-7813c644-dirty_20261105_release.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 5,
+        "require_box_version": ""
+      },
+      "host": "https://speaker.eufylife.com",
+      "is_forced": true,
+      "queried_version": "0.00",
+      "update_time": 1794476104,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1793876909177366_D1406_ota_V02.76_95d0a5f-7813c644-dirty_20261105_release.bin",
+      "version": "10.76"
+    }
+  ],
+  "urls": [
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1793880253501959_D1406_ota_V02.76_95d0a5f-7813c644-dirty_20261105_release.bin",
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1793876909177366_D1406_ota_V02.76_95d0a5f-7813c644-dirty_20261105_release.bin"
+  ],
+  "versions_seen": [
+    "10.76"
+  ]
+}

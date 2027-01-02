@@ -1,0 +1,68 @@
+{
+  "envs_seen": [
+    "eu",
+    "global"
+  ],
+  "file_name": "A3958_Japan_20241203_8364-d151ae56_V1.70.ufw",
+  "latest_update_time": 1736819065,
+  "md5": "f831041151e64a3ae22a19cb1de4d317",
+  "primary_version": "1.70",
+  "product_code": "A3958",
+  "product_component": "ALL",
+  "product_names": [
+    "soundcore A30i"
+  ],
+  "rel_path": "A3958/A3958_Japan_20241203_8364-d151ae56_V1.70.ufw",
+  "sha256": "26aa56f395b95c129830ae06fcc70f4e58e60be7786bda01c82564dded9d542b",
+  "size": 1943744,
+  "sources": [
+    {
+      "change_log": "Bug Fix",
+      "env": "eu",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 10,
+        "base_version": "",
+        "desc": "",
+        "file_name": "A3958_Japan_20241203_8364-d151ae56_V1.70.ufw",
+        "instruction_set": [],
+        "ios_upgrade_time": 10,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-eu.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1736819065,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1736146388105732_A3958_Japan_20241203_8364-d151ae56_V1.70.ufw",
+      "version": "1.70"
+    },
+    {
+      "change_log": "Bug Fix",
+      "env": "global",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 10,
+        "base_version": "",
+        "desc": "",
+        "file_name": "A3958_Japan_20241203_8364-d151ae56_V1.70.ufw",
+        "instruction_set": [],
+        "ios_upgrade_time": 10,
+        "require_box_version": ""
+      },
+      "host": "https://speaker.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1736819065,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1736146388105732_A3958_Japan_20241203_8364-d151ae56_V1.70.ufw",
+      "version": "1.70"
+    }
+  ],
+  "urls": [
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1736146388105732_A3958_Japan_20241203_8364-d151ae56_V1.70.ufw"
+  ],
+  "versions_seen": [
+    "1.70"
+  ]
+}

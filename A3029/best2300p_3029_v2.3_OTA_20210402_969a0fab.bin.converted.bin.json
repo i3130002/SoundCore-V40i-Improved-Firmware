@@ -1,0 +1,68 @@
+{
+  "envs_seen": [
+    "cn-ci",
+    "cn-beta"
+  ],
+  "file_name": "best2300p_3029_v2.3_OTA_20210402_969a0fab.bin.converted.bin",
+  "latest_update_time": 1617340745,
+  "md5": "630afb5f8901a09d243c47148df84b28",
+  "primary_version": "10.3",
+  "product_code": "A3029",
+  "product_component": "ALL",
+  "product_names": [
+    "Life Tune"
+  ],
+  "rel_path": "A3029/best2300p_3029_v2.3_OTA_20210402_969a0fab.bin.converted.bin",
+  "sha256": "d3597093404b01a4118014d20943595bb1d8df37aabb3c80882ca82eb8c7e898",
+  "size": 1051112,
+  "sources": [
+    {
+      "change_log": "1124-v2.3(无log）。",
+      "env": "cn-ci",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 5,
+        "base_version": "",
+        "desc": "",
+        "file_name": "best2300p_3029_v2.3_OTA_20210402_969a0fab.bin.converted.bin",
+        "instruction_set": null,
+        "ios_upgrade_time": 10,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-api-ci.anker-in.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1617340745,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1617340738789748_best2300p_3029_v2.3_OTA_20210402_969a0fab.bin.converted.bin",
+      "version": "10.3"
+    },
+    {
+      "change_log": "1124-v2.3(无log）。",
+      "env": "cn-beta",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 5,
+        "base_version": "",
+        "desc": "",
+        "file_name": "best2300p_3029_v2.3_OTA_20210402_969a0fab.bin.converted.bin",
+        "instruction_set": null,
+        "ios_upgrade_time": 10,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-api-beta.anker-in.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1617340745,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1617340738789748_best2300p_3029_v2.3_OTA_20210402_969a0fab.bin.converted.bin",
+      "version": "10.3"
+    }
+  ],
+  "urls": [
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1617340738789748_best2300p_3029_v2.3_OTA_20210402_969a0fab.bin.converted.bin"
+  ],
+  "versions_seen": [
+    "10.3"
+  ]
+}

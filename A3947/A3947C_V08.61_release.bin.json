@@ -1,0 +1,92 @@
+{
+  "envs_seen": [
+    "eu",
+    "global",
+    "ci"
+  ],
+  "file_name": "A3947C_V08.61_release.bin",
+  "latest_update_time": 1773987425,
+  "md5": "3db673977aa89d201bdd0060b9f26240",
+  "primary_version": "8.61",
+  "product_code": "A3947",
+  "product_component": "ALL",
+  "product_names": [
+    "Liberty 4 NC"
+  ],
+  "rel_path": "A3947/A3947C_V08.61_release.bin",
+  "sha256": "4119a99bf46e6848b013beca81c75088168a366490df9be8360c2e2d8afc6eda",
+  "size": 894715,
+  "sources": [
+    {
+      "change_log": "Version Upgrade",
+      "env": "eu",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 5,
+        "base_version": "",
+        "desc": "",
+        "file_name": "A3947C_V08.61_release.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 5,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-eu.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1773987425,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1770704850877683_A3947C_V08.61_release.bin",
+      "version": "8.61"
+    },
+    {
+      "change_log": "Version Upgrade",
+      "env": "global",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 5,
+        "base_version": "",
+        "desc": "",
+        "file_name": "A3947C_V08.61_release.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 5,
+        "require_box_version": ""
+      },
+      "host": "https://speaker.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1773987425,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1770704850877683_A3947C_V08.61_release.bin",
+      "version": "8.61"
+    },
+    {
+      "change_log": "【Test】V8.61_release_JH测试版本",
+      "env": "ci",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 5,
+        "base_version": "",
+        "desc": "",
+        "file_name": "A3947C_V08.61_release.bin",
+        "instruction_set": null,
+        "ios_upgrade_time": 5,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-ci.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1769571625,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1769571591344289_A3947C_V08.61_release.bin",
+      "version": "8.62"
+    }
+  ],
+  "urls": [
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1770704850877683_A3947C_V08.61_release.bin",
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1769571591344289_A3947C_V08.61_release.bin"
+  ],
+  "versions_seen": [
+    "8.61",
+    "8.62"
+  ]
+}

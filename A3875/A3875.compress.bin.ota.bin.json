@@ -1,0 +1,46 @@
+{
+  "envs_seen": [
+    "cn-ci"
+  ],
+  "file_name": "A3875.compress.bin.ota.bin",
+  "latest_update_time": 1749722414,
+  "md5": "05d57673a545948d4d37640f79897b18",
+  "primary_version": "0.92",
+  "product_code": "A3875",
+  "product_component": "ALL",
+  "product_names": [
+    "AeroFit 2 Pro"
+  ],
+  "rel_path": "A3875/A3875.compress.bin.ota.bin",
+  "sha256": "075d1e3815e900b9c312cd97112bb59ddaae27066461e0556ef1691d79eaed16",
+  "size": 1447324,
+  "sources": [
+    {
+      "change_log": "BES_A3875.V0.02",
+      "env": "cn-ci",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 5,
+        "base_version": "",
+        "desc": "",
+        "file_name": "A3875.compress.bin.ota.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 5,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-api-ci.anker-in.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1749722414,
+      "url": "https://cn-soundcore.oss-cn-shenzhen.aliyuncs.com/upgrade/ci/1749722394358344_A3875.compress.bin.ota.bin",
+      "version": "0.92"
+    }
+  ],
+  "urls": [
+    "https://cn-soundcore.oss-cn-shenzhen.aliyuncs.com/upgrade/ci/1749722394358344_A3875.compress.bin.ota.bin"
+  ],
+  "versions_seen": [
+    "0.92"
+  ]
+}

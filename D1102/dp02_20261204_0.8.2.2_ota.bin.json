@@ -1,0 +1,69 @@
+{
+  "envs_seen": [
+    "global",
+    "eu"
+  ],
+  "file_name": "dp02_20261204_0.8.2.2_ota.bin",
+  "latest_update_time": 1796713674,
+  "md5": "6ef5ceddcf225746b8d4bc076e561d14",
+  "primary_version": "8.22",
+  "product_code": "D1102",
+  "product_component": "D1102-DP02",
+  "product_names": [
+    "Anker AeroClip 2 Pro"
+  ],
+  "rel_path": "D1102/dp02_20261204_0.8.2.2_ota.bin",
+  "sha256": "0ff1a019b69f8efcccd3880021c201d43cf43612ac38178f7529daeaa73f7792",
+  "size": 803090,
+  "sources": [
+    {
+      "change_log": "V08.22",
+      "env": "global",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 5,
+        "base_version": "",
+        "desc": "",
+        "file_name": "dp02_20261204_0.8.2.2_ota.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 5,
+        "require_box_version": ""
+      },
+      "host": "https://speaker.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1796713643,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1796699644065619_dp02_20261204_0.8.2.2_ota.bin",
+      "version": "8.22"
+    },
+    {
+      "change_log": "V08.22",
+      "env": "eu",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 5,
+        "base_version": "",
+        "desc": "",
+        "file_name": "dp02_20261204_0.8.2.2_ota.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 5,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-eu.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1796713674,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1796699242719047_dp02_20261204_0.8.2.2_ota.bin",
+      "version": "8.22"
+    }
+  ],
+  "urls": [
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1796699644065619_dp02_20261204_0.8.2.2_ota.bin",
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1796699242719047_dp02_20261204_0.8.2.2_ota.bin"
+  ],
+  "versions_seen": [
+    "8.22"
+  ]
+}

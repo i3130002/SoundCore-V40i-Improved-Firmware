@@ -1,0 +1,68 @@
+{
+  "envs_seen": [
+    "global",
+    "eu"
+  ],
+  "file_name": "A3005_V01.21_20250228_8423-25741C05.ufw",
+  "latest_update_time": 1742373184,
+  "md5": "af4640f1e5983cf52619d4d1540aa034",
+  "primary_version": "1.21",
+  "product_code": "A3005",
+  "product_component": "ALL",
+  "product_names": [
+    "Soundcore q11i"
+  ],
+  "rel_path": "A3005/A3005_V01.21_20250228_8423-25741C05.ufw",
+  "sha256": "6c964da05d1a80c1acc00a59d03512a045290d365c075aa47d31f04d5e780c95",
+  "size": 1695264,
+  "sources": [
+    {
+      "change_log": "Please upgrade the firmware for an enhanced user experience.",
+      "env": "global",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 5,
+        "base_version": "",
+        "desc": "",
+        "file_name": "A3005_V01.21_20250228_8423-25741C05.ufw",
+        "instruction_set": [],
+        "ios_upgrade_time": 5,
+        "require_box_version": ""
+      },
+      "host": "https://speaker.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1742373184,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1741680007557580_A3005_V01.21_20250228_8423-25741C05.ufw",
+      "version": "1.21"
+    },
+    {
+      "change_log": "Please upgrade the firmware for an enhanced user experience.",
+      "env": "eu",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 5,
+        "base_version": "",
+        "desc": "",
+        "file_name": "A3005_V01.21_20250228_8423-25741C05.ufw",
+        "instruction_set": [],
+        "ios_upgrade_time": 5,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-eu.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1742373184,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1741680007557580_A3005_V01.21_20250228_8423-25741C05.ufw",
+      "version": "1.21"
+    }
+  ],
+  "urls": [
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1741680007557580_A3005_V01.21_20250228_8423-25741C05.ufw"
+  ],
+  "versions_seen": [
+    "1.21"
+  ]
+}

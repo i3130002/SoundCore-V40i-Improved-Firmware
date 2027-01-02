@@ -1,0 +1,138 @@
+{
+  "envs_seen": [
+    "global",
+    "cn",
+    "eu",
+    "cn-ci",
+    "ci"
+  ],
+  "file_name": "209OTA.bin",
+  "latest_update_time": 1647932713,
+  "md5": "4682be006c35a722e88ead56f8b9966b",
+  "primary_version": "2.09",
+  "product_code": "A3396",
+  "product_component": "ALL",
+  "product_names": [
+    "Trance Go"
+  ],
+  "rel_path": "A3396/209OTA.bin",
+  "sha256": "404cc9304f2e75d5ca9adc3cf6064264d82c5caadbaada137f02d97192a25130",
+  "size": 3747328,
+  "sources": [
+    {
+      "change_log": "Fix bugs.",
+      "env": "global",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 10,
+        "base_version": "",
+        "desc": "",
+        "file_name": "209OTA.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 15,
+        "require_box_version": ""
+      },
+      "host": "https://speaker.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1647932713,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1644390988149746_209OTA.bin",
+      "version": "2.09"
+    },
+    {
+      "change_log": "Fix bugs.",
+      "env": "cn",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 10,
+        "base_version": "",
+        "desc": "",
+        "file_name": "209OTA.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 15,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-api.anker-in.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1647932692,
+      "url": "https://cn-soundcore.oss-accelerate.aliyuncs.com/upgrade/prod/1644391298110_209OTA.bin",
+      "version": "2.09"
+    },
+    {
+      "change_log": "Fix bugs.",
+      "env": "eu",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 10,
+        "base_version": "",
+        "desc": "",
+        "file_name": "209OTA.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 15,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-eu.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1647932713,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1644390988149746_209OTA.bin",
+      "version": "2.09"
+    },
+    {
+      "change_log": "测试V2.09",
+      "env": "cn-ci",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 15,
+        "base_version": "",
+        "desc": "",
+        "file_name": "ota_A3396_PVT_2.09.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 15,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-api-ci.anker-in.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1643355267,
+      "url": "https://soundcore.oss-accelerate.aliyuncs.com/upgrade/ci/1643355264938_ota_A3396_PVT_2.09.bin",
+      "version": "2.10"
+    },
+    {
+      "change_log": "V2.09",
+      "env": "ci",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 15,
+        "base_version": "",
+        "desc": "",
+        "file_name": "209OTA.bin",
+        "instruction_set": null,
+        "ios_upgrade_time": 15,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-ci.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1643161646,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1643161639521301_209OTA.bin",
+      "version": "2.10"
+    }
+  ],
+  "urls": [
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1644390988149746_209OTA.bin",
+    "https://cn-soundcore.oss-accelerate.aliyuncs.com/upgrade/prod/1644391298110_209OTA.bin",
+    "https://soundcore.oss-accelerate.aliyuncs.com/upgrade/ci/1643355264938_ota_A3396_PVT_2.09.bin",
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1643161639521301_209OTA.bin"
+  ],
+  "versions_seen": [
+    "2.09",
+    "2.10"
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "envs_seen": [
+    "beta"
+  ],
+  "file_name": "DVT_V2.28_LOG.bin",
+  "latest_update_time": 1663660827,
+  "md5": "1ef76ceb4d6c04785aa4fae5cc28f940",
+  "primary_version": "2.28",
+  "product_code": "A6610",
+  "product_component": "ALL",
+  "product_names": [
+    "Sleep A10"
+  ],
+  "rel_path": "A6610/DVT_V2.28_LOG.bin",
+  "sha256": "ce52c6e4744b49877817ed10d58798647961e3cbe605ef46782098a389db8478",
+  "size": 678889,
+  "sources": [
+    {
+      "change_log": "【Beta】v2.28",
+      "env": "beta",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 0,
+        "base_version": "",
+        "desc": "",
+        "file_name": "DVT_V2.28_LOG.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 0,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-beta.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1663660827,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/dev/1663660813755152_DVT_V2.28_LOG.bin",
+      "version": "2.28"
+    }
+  ],
+  "urls": [
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/dev/1663660813755152_DVT_V2.28_LOG.bin"
+  ],
+  "versions_seen": [
+    "2.28"
+  ]
+}

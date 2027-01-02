@@ -1,0 +1,91 @@
+{
+  "envs_seen": [
+    "eu",
+    "global",
+    "cn"
+  ],
+  "file_name": "img_proj_cc_tws_1123_v11.65.bin",
+  "latest_update_time": 1703729753,
+  "md5": "6f035f8bec82da444fb66a38289ca895",
+  "primary_version": "11.65",
+  "product_code": "A3850",
+  "product_component": "ALL",
+  "product_names": [
+    "VR P10"
+  ],
+  "rel_path": "A3850/img_proj_cc_tws_1123_v11.65.bin",
+  "sha256": "9238277be49f95cb728e28115b30b47b16e3ad5741d1a752f52253113006ee6e",
+  "size": 701648,
+  "sources": [
+    {
+      "change_log": "Dongle Firmware Update: Ensure that the earbuds are connected to your phone and the dongle simultaneously.\n1.Improves volume adjustment for the dongle\n2.Optimize the problem of low battery warning tone\n3.Optimize the low-probability freeze problem of dongle connection\n4.Optimize the call effect\n5.Optimize some product experience related issues",
+      "env": "eu",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 5,
+        "base_version": "",
+        "desc": "",
+        "file_name": "_img_proj_cc_tws_1123_v11.65.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 5,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-eu.eufylife.com",
+      "is_forced": true,
+      "queried_version": "0.00",
+      "update_time": 1703729753,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1670812665733907__img_proj_cc_tws_1123_v11.65.bin",
+      "version": "11.65"
+    },
+    {
+      "change_log": "Dongle Firmware Update: Ensure that the earbuds are connected to your phone and the dongle simultaneously.\n1.Improves volume adjustment for the dongle\n2.Optimize the problem of low battery warning tone\n3.Optimize the low-probability freeze problem of dongle connection\n4.Optimize the call effect\n5.Optimize some product experience related issues",
+      "env": "global",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 5,
+        "base_version": "",
+        "desc": "",
+        "file_name": "_img_proj_cc_tws_1123_v11.65.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 5,
+        "require_box_version": ""
+      },
+      "host": "https://speaker.eufylife.com",
+      "is_forced": true,
+      "queried_version": "0.00",
+      "update_time": 1703729753,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1670812665733907__img_proj_cc_tws_1123_v11.65.bin",
+      "version": "11.65"
+    },
+    {
+      "change_log": "Dongle Firmware Update: Ensure that the earbuds are connected to your phone and the dongle simultaneously.\n1.Improves volume adjustment for the dongle\n2.Optimize the problem of low battery warning tone\n3.Optimize the low-probability freeze problem of dongle connection\n4.Optimize the call effect\n5.Optimize some product experience related issues",
+      "env": "cn",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 3,
+        "base_version": "",
+        "desc": "",
+        "file_name": "_img_proj_cc_tws_1123_v11.65.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 3,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-api.anker-in.com",
+      "is_forced": true,
+      "queried_version": "0.00",
+      "update_time": 1675824353,
+      "url": "https://cn-soundcore.oss-accelerate.aliyuncs.com/upgrade/prod/1675823848142__img_proj_cc_tws_1123_v11.65.bin",
+      "version": "11.65"
+    }
+  ],
+  "urls": [
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1670812665733907__img_proj_cc_tws_1123_v11.65.bin",
+    "https://cn-soundcore.oss-accelerate.aliyuncs.com/upgrade/prod/1675823848142__img_proj_cc_tws_1123_v11.65.bin"
+  ],
+  "versions_seen": [
+    "11.65"
+  ]
+}

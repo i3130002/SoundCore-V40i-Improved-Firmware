@@ -1,0 +1,46 @@
+{
+  "envs_seen": [
+    "cn-beta"
+  ],
+  "file_name": "best2300p_3028_v2.3_OTA_20210402_969a0fab.bin.converted.bin",
+  "latest_update_time": 1617340660,
+  "md5": "491ac174acb91f99084a86db55bcdafb",
+  "primary_version": "10.2",
+  "product_code": "A3028",
+  "product_component": "ALL",
+  "product_names": [
+    "Life Q30"
+  ],
+  "rel_path": "A3028/best2300p_3028_v2.3_OTA_20210402_969a0fab.bin.converted.bin",
+  "sha256": "a25e98bb571cd2323d7f83a6e5695b378ee7782645e316a1b66de851b6a33b2b",
+  "size": 1051112,
+  "sources": [
+    {
+      "change_log": "1124-v2.3(无log）。",
+      "env": "cn-beta",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 5,
+        "base_version": "",
+        "desc": "",
+        "file_name": "best2300p_3028_v2.3_OTA_20210402_969a0fab.bin.converted.bin",
+        "instruction_set": null,
+        "ios_upgrade_time": 10,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-api-beta.anker-in.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1617340660,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1617340655388889_best2300p_3028_v2.3_OTA_20210402_969a0fab.bin.converted.bin",
+      "version": "10.2"
+    }
+  ],
+  "urls": [
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1617340655388889_best2300p_3028_v2.3_OTA_20210402_969a0fab.bin.converted.bin"
+  ],
+  "versions_seen": [
+    "10.2"
+  ]
+}

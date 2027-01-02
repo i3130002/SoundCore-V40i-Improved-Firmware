@@ -1,0 +1,69 @@
+{
+  "envs_seen": [
+    "beta",
+    "cn-beta"
+  ],
+  "file_name": "Anker_D1205_v04.46_20260404_release_OTA.bin",
+  "latest_update_time": 1775650269,
+  "md5": "0f1e97d03305f480c261ae1b4ddf25b3",
+  "primary_version": "4.46",
+  "product_code": "D1205",
+  "product_component": "ALL",
+  "product_names": [
+    "P42i"
+  ],
+  "rel_path": "D1205/Anker_D1205_v04.46_20260404_release_OTA.bin",
+  "sha256": "8e65b1ae2043bdb5cf26415e02b24a88362e09ff1cffdcdfeffba6e9520f78e6",
+  "size": 509838,
+  "sources": [
+    {
+      "change_log": "【Beta】Bug fixes and user experience optimization",
+      "env": "beta",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 5,
+        "base_version": "",
+        "desc": "",
+        "file_name": "Anker_D1205_v04.46_20260404_release_OTA.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 5,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-beta.eufylife.com",
+      "is_forced": true,
+      "queried_version": "0.00",
+      "update_time": 1775650269,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/dev/1775644479149988_Anker_D1205_v04.46_20260404_release_OTA.bin",
+      "version": "4.46"
+    },
+    {
+      "change_log": "Bug fixes and user experience optimization",
+      "env": "cn-beta",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 5,
+        "base_version": "",
+        "desc": "",
+        "file_name": "1775299114318147_Anker_D1205_v04.46_20260404_release_OTA.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 5,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-api-beta.anker-in.com",
+      "is_forced": true,
+      "queried_version": "0.00",
+      "update_time": 1775647241,
+      "url": "https://cn-soundcore.oss-cn-shenzhen.aliyuncs.com/upgrade/ci/1775644872221505_1775299114318147_Anker_D1205_v04.46_20260404_release_OTA.bin",
+      "version": "4.46"
+    }
+  ],
+  "urls": [
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/dev/1775644479149988_Anker_D1205_v04.46_20260404_release_OTA.bin",
+    "https://cn-soundcore.oss-cn-shenzhen.aliyuncs.com/upgrade/ci/1775644872221505_1775299114318147_Anker_D1205_v04.46_20260404_release_OTA.bin"
+  ],
+  "versions_seen": [
+    "4.46"
+  ]
+}

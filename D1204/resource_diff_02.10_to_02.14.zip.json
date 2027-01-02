@@ -1,0 +1,46 @@
+{
+  "envs_seen": [
+    "ci"
+  ],
+  "file_name": "resource_diff_02.10_to_02.14.zip",
+  "latest_update_time": 1796786969,
+  "md5": "c283765546955fed7585ec2280b30679",
+  "primary_version": "2.14",
+  "product_code": "D1204",
+  "product_component": "D1204-BOX_RESOURCE",
+  "product_names": [
+    "Liberty 5 Pro Max"
+  ],
+  "rel_path": "D1204/resource_diff_02.10_to_02.14.zip",
+  "sha256": "8d6cbe5ed13bc2364414f8093e3a3af3940884b7e2de0f043cfcc3f487e5a73e",
+  "size": 712443,
+  "sources": [
+    {
+      "change_log": "【Test】D1204项目资源版本2.12",
+      "env": "ci",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 10,
+        "base_version": "2.10",
+        "desc": "",
+        "file_name": "resource_diff_02.10_to_02.14.zip",
+        "instruction_set": null,
+        "ios_upgrade_time": 10,
+        "require_box_version": "1.38"
+      },
+      "host": "https://speaker-ci.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1796786969,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1796786960034097_resource_diff_02.10_to_02.14.zip",
+      "version": "2.14"
+    }
+  ],
+  "urls": [
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1796786960034097_resource_diff_02.10_to_02.14.zip"
+  ],
+  "versions_seen": [
+    "2.14"
+  ]
+}

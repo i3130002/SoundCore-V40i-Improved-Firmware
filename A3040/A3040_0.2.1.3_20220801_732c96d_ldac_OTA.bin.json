@@ -1,0 +1,70 @@
+{
+  "envs_seen": [
+    "cn-beta",
+    "beta"
+  ],
+  "file_name": "A3040_0.2.1.3_20220801_732c96d_ldac_OTA.bin",
+  "latest_update_time": 1659583167,
+  "md5": "a21d79cf528c59a60728829317faaab7",
+  "primary_version": "2.13",
+  "product_code": "A3040",
+  "product_component": "ALL",
+  "product_names": [
+    "Space Q45",
+    "Soundcore Space Q45"
+  ],
+  "rel_path": "A3040/A3040_0.2.1.3_20220801_732c96d_ldac_OTA.bin",
+  "sha256": "233a11b93d4f4868b24c3088e6752fb801f8f37da5d710f9368bbeda2b1654f9",
+  "size": 2289476,
+  "sources": [
+    {
+      "change_log": "【Beta】Bug Fixs",
+      "env": "cn-beta",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 5,
+        "base_version": "",
+        "desc": "",
+        "file_name": "A3040_0.2.1.3_20220801_732c96d_ldac_OTA.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 3,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-api-beta.anker-in.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1659583167,
+      "url": "https://cn-soundcore.oss-accelerate.aliyuncs.com/upgrade/beta/1659578144966_A3040_0.2.1.3_20220801_732c96d_ldac_OTA.bin",
+      "version": "2.13"
+    },
+    {
+      "change_log": "Bug fixs",
+      "env": "beta",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 5,
+        "base_version": "",
+        "desc": "",
+        "file_name": "A3040_0.2.1.3_20220801_732c96d_ldac_OTA.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 3,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-beta.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1659583129,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/dev/1659410843058248_A3040_0.2.1.3_20220801_732c96d_ldac_OTA.bin",
+      "version": "2.13"
+    }
+  ],
+  "urls": [
+    "https://cn-soundcore.oss-accelerate.aliyuncs.com/upgrade/beta/1659578144966_A3040_0.2.1.3_20220801_732c96d_ldac_OTA.bin",
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/dev/1659410843058248_A3040_0.2.1.3_20220801_732c96d_ldac_OTA.bin"
+  ],
+  "versions_seen": [
+    "2.13"
+  ]
+}

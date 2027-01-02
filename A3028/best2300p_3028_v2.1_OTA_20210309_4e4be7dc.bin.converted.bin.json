@@ -1,0 +1,90 @@
+{
+  "envs_seen": [
+    "eu",
+    "global",
+    "cn"
+  ],
+  "file_name": "best2300p_3028_v2.1_OTA_20210309_4e4be7dc.bin.converted.bin",
+  "latest_update_time": 1617068476,
+  "md5": "540a223a2123363bc0e42e2e3aaf095d",
+  "primary_version": "2.1",
+  "product_code": "A3028",
+  "product_component": "ALL",
+  "product_names": [
+    "Life Q30"
+  ],
+  "rel_path": "A3028/best2300p_3028_v2.1_OTA_20210309_4e4be7dc.bin.converted.bin",
+  "sha256": "a6de554790d0198bfa9761a6e93f1fc24499f53b44a823b4272831c56d6b3d35",
+  "size": 1050280,
+  "sources": [
+    {
+      "change_log": "1.Reduce voice tone volume     \n2.Volume synchronization in multi-point connection   ",
+      "env": "eu",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 0,
+        "base_version": "",
+        "desc": "",
+        "file_name": "best2300p_3028_v2.1_OTA_20210309_4e4be7dc.bin.converted.bin",
+        "instruction_set": null,
+        "ios_upgrade_time": 0,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-eu.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1617068476,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1615961360484160_best2300p_3028_v2.1_OTA_20210309_4e4be7dc.bin.converted.bin",
+      "version": "2.1"
+    },
+    {
+      "change_log": "1.Reduce voice tone volume     \n2.Volume synchronization in multi-point connection   ",
+      "env": "global",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 0,
+        "base_version": "",
+        "desc": "",
+        "file_name": "best2300p_3028_v2.1_OTA_20210309_4e4be7dc.bin.converted.bin",
+        "instruction_set": null,
+        "ios_upgrade_time": 0,
+        "require_box_version": ""
+      },
+      "host": "https://speaker.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1617068476,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1615961360484160_best2300p_3028_v2.1_OTA_20210309_4e4be7dc.bin.converted.bin",
+      "version": "2.1"
+    },
+    {
+      "change_log": "1.Reduce voice tone volume     \n2.Volume synchronization in multi-point connection   ",
+      "env": "cn",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 0,
+        "base_version": "",
+        "desc": "",
+        "file_name": "best2300p_3028_v2.1_OTA_20210309_4e4be7dc.bin.converted.bin",
+        "instruction_set": null,
+        "ios_upgrade_time": 0,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-api.anker-in.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1617068476,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1615961360484160_best2300p_3028_v2.1_OTA_20210309_4e4be7dc.bin.converted.bin",
+      "version": "2.1"
+    }
+  ],
+  "urls": [
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1615961360484160_best2300p_3028_v2.1_OTA_20210309_4e4be7dc.bin.converted.bin"
+  ],
+  "versions_seen": [
+    "2.1"
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "envs_seen": [
+    "cn"
+  ],
+  "file_name": "A3878_Soundcore-v40i_release_V0.30_20250425.ufw",
+  "latest_update_time": 1746009498,
+  "md5": "da6e66428f8217751962ea6e75e1e23c",
+  "primary_version": "0.30",
+  "product_code": "A3878",
+  "product_component": "ALL",
+  "product_names": [
+    "soundcore V40i"
+  ],
+  "rel_path": "A3878/A3878_Soundcore-v40i_release_V0.30_20250425.ufw",
+  "sha256": "b4f59f8e80b02a8956d75cd8db0dcdf251c586db90725825edc0cfa15268a5ed",
+  "size": 1079872,
+  "sources": [
+    {
+      "change_log": "Optimize maximum headphone volume",
+      "env": "cn",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 10,
+        "base_version": "",
+        "desc": "",
+        "file_name": "A3878_Soundcore-v40i_release_V0.30_20250425.ufw",
+        "instruction_set": [],
+        "ios_upgrade_time": 10,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-api.anker-in.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1746009498,
+      "url": "https://cn-soundcore.oss-cn-shenzhen.aliyuncs.com/upgrade/prod/1745998278904153_A3878_Soundcore-v40i_release_V0.30_20250425.ufw",
+      "version": "0.30"
+    }
+  ],
+  "urls": [
+    "https://cn-soundcore.oss-cn-shenzhen.aliyuncs.com/upgrade/prod/1745998278904153_A3878_Soundcore-v40i_release_V0.30_20250425.ufw"
+  ],
+  "versions_seen": [
+    "0.30"
+  ]
+}

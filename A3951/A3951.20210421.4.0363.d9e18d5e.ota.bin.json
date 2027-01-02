@@ -1,0 +1,46 @@
+{
+  "envs_seen": [
+    "beta"
+  ],
+  "file_name": "A3951.20210421.4.0363.d9e18d5e.ota.bin",
+  "latest_update_time": 1654587129,
+  "md5": "78a8160c5c047b69c3c9bba9e027d57a",
+  "primary_version": "3.63",
+  "product_code": "A3951",
+  "product_component": "ALL",
+  "product_names": [
+    "Soundcore liberty Air 2 Pro"
+  ],
+  "rel_path": "A3951/A3951.20210421.4.0363.d9e18d5e.ota.bin",
+  "sha256": "8422643bbe2a878dfe019c10b6bf28b95eaabcec260a1b12d17d0ccdc3b8c868",
+  "size": 1730672,
+  "sources": [
+    {
+      "change_log": "Gaming modle",
+      "env": "beta",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 0,
+        "base_version": "",
+        "desc": "",
+        "file_name": "A3951.20210421.4.0363.d9e18d5e.ota.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 0,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-beta.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1654587129,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/dev/1618979169530609_A3951.20210421.4.0363.d9e18d5e.ota.bin",
+      "version": "3.63"
+    }
+  ],
+  "urls": [
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/dev/1618979169530609_A3951.20210421.4.0363.d9e18d5e.ota.bin"
+  ],
+  "versions_seen": [
+    "3.63"
+  ]
+}

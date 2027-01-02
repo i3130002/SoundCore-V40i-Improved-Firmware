@@ -1,0 +1,91 @@
+{
+  "envs_seen": [
+    "eu",
+    "global",
+    "cn"
+  ],
+  "file_name": "update.ufw",
+  "latest_update_time": 1732587815,
+  "md5": "9cede0eaed45acdb5140fab1184e8921",
+  "primary_version": "01.30",
+  "product_code": "A3331",
+  "product_component": "ALL",
+  "product_names": [
+    "soundcore C40i"
+  ],
+  "rel_path": "A3331/update.ufw",
+  "sha256": "5eba9cd71a11a9762084053418f0fdf7233cb0849fe4d106f69acc65fd0acf80",
+  "size": 1700416,
+  "sources": [
+    {
+      "change_log": "Upgrade the firmware for an enhanced user experience.",
+      "env": "eu",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 5,
+        "base_version": "",
+        "desc": "",
+        "file_name": "update.ufw",
+        "instruction_set": [],
+        "ios_upgrade_time": 5,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-eu.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1732587800,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1731306705936685_update.ufw",
+      "version": "01.30"
+    },
+    {
+      "change_log": "Upgrade the firmware for an enhanced user experience.",
+      "env": "global",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 5,
+        "base_version": "",
+        "desc": "",
+        "file_name": "update.ufw",
+        "instruction_set": [],
+        "ios_upgrade_time": 5,
+        "require_box_version": ""
+      },
+      "host": "https://speaker.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1732587800,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1731306705936685_update.ufw",
+      "version": "01.30"
+    },
+    {
+      "change_log": "Upgrade the firmware for an enhanced user experience.",
+      "env": "cn",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 5,
+        "base_version": "",
+        "desc": "",
+        "file_name": "update.ufw",
+        "instruction_set": [],
+        "ios_upgrade_time": 5,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-api.anker-in.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1732587815,
+      "url": "https://cn-soundcore.oss-cn-shenzhen.aliyuncs.com/upgrade/prod/1731306808138276_update.ufw",
+      "version": "01.30"
+    }
+  ],
+  "urls": [
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1731306705936685_update.ufw",
+    "https://cn-soundcore.oss-cn-shenzhen.aliyuncs.com/upgrade/prod/1731306808138276_update.ufw"
+  ],
+  "versions_seen": [
+    "01.30"
+  ]
+}

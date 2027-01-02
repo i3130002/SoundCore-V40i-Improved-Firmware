@@ -1,0 +1,68 @@
+{
+  "envs_seen": [
+    "eu",
+    "global"
+  ],
+  "file_name": "A3949_BT_FW_V4.3.0_20230612_0cc0f7db_release.ufw",
+  "latest_update_time": 1688031912,
+  "md5": "7176b8896072c0020fedc284ebe5f714",
+  "primary_version": "4.30",
+  "product_code": "A3949",
+  "product_component": "ALL",
+  "product_names": [
+    "soundcore P20i"
+  ],
+  "rel_path": "A3949/A3949_BT_FW_V4.3.0_20230612_0cc0f7db_release.ufw",
+  "sha256": "9c7796c242c271d75744e37d669a182cf1b54db6e669307578ddaf4e56d77898",
+  "size": 1221536,
+  "sources": [
+    {
+      "change_log": "Optimize known issue",
+      "env": "eu",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 3,
+        "base_version": "",
+        "desc": "",
+        "file_name": "A3949_BT_FW_V4.3.0_20230612_0cc0f7db_release.ufw",
+        "instruction_set": [],
+        "ios_upgrade_time": 3,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-eu.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1688031912,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1686878750213067_A3949_BT_FW_V4.3.0_20230612_0cc0f7db_release.ufw",
+      "version": "4.30"
+    },
+    {
+      "change_log": "Optimize known issue",
+      "env": "global",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 3,
+        "base_version": "",
+        "desc": "",
+        "file_name": "A3949_BT_FW_V4.3.0_20230612_0cc0f7db_release.ufw",
+        "instruction_set": [],
+        "ios_upgrade_time": 3,
+        "require_box_version": ""
+      },
+      "host": "https://speaker.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1688031912,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1686878750213067_A3949_BT_FW_V4.3.0_20230612_0cc0f7db_release.ufw",
+      "version": "4.30"
+    }
+  ],
+  "urls": [
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1686878750213067_A3949_BT_FW_V4.3.0_20230612_0cc0f7db_release.ufw"
+  ],
+  "versions_seen": [
+    "4.30"
+  ]
+}

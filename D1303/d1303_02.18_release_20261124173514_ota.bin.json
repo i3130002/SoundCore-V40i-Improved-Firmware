@@ -1,0 +1,93 @@
+{
+  "envs_seen": [
+    "global",
+    "cn",
+    "eu"
+  ],
+  "file_name": "d1303_02.18_release_20261124173514_ota.bin",
+  "latest_update_time": 1796637128,
+  "md5": "a39421169273dfa9798fb093edeac089",
+  "primary_version": "2.18",
+  "product_code": "D1303",
+  "product_component": "ALL",
+  "product_names": [
+    "Sleep Earbuds 4",
+    "Anker Sleep Earbuds 4"
+  ],
+  "rel_path": "D1303/d1303_02.18_release_20261124173514_ota.bin",
+  "sha256": "cd8d9886935d6ac286e1c7f2bd3da90f122635dddff2f47cd89782dd458a8e61",
+  "size": 1409505,
+  "sources": [
+    {
+      "change_log": "This is an important update. Please upgrade for a better experience.",
+      "env": "global",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 5,
+        "base_version": "",
+        "desc": "",
+        "file_name": "d1303_02.18_release_20261124173514_ota.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 5,
+        "require_box_version": ""
+      },
+      "host": "https://speaker.eufylife.com",
+      "is_forced": true,
+      "queried_version": "0.00",
+      "update_time": 1796637100,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1796443091706695_d1303_02.18_release_20261124173514_ota.bin",
+      "version": "2.18"
+    },
+    {
+      "change_log": "This is an important update. Please upgrade for a better experience.",
+      "env": "cn",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 5,
+        "base_version": "",
+        "desc": "",
+        "file_name": "d1303_02.18_release_20261124173514_ota.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 5,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-api.anker-in.com",
+      "is_forced": true,
+      "queried_version": "0.00",
+      "update_time": 1796637128,
+      "url": "https://cn-soundcore.oss-cn-shenzhen.aliyuncs.com/upgrade/prod/1796442911234627_d1303_02.18_release_20261124173514_ota.bin",
+      "version": "2.18"
+    },
+    {
+      "change_log": "This is an important update. Please upgrade for a better experience.",
+      "env": "eu",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 5,
+        "base_version": "",
+        "desc": "",
+        "file_name": "d1303_02.18_release_20261124173514_ota.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 5,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-eu.eufylife.com",
+      "is_forced": true,
+      "queried_version": "0.00",
+      "update_time": 1796637070,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1796443345966034_d1303_02.18_release_20261124173514_ota.bin",
+      "version": "2.18"
+    }
+  ],
+  "urls": [
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1796443091706695_d1303_02.18_release_20261124173514_ota.bin",
+    "https://cn-soundcore.oss-cn-shenzhen.aliyuncs.com/upgrade/prod/1796442911234627_d1303_02.18_release_20261124173514_ota.bin",
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1796443345966034_d1303_02.18_release_20261124173514_ota.bin"
+  ],
+  "versions_seen": [
+    "2.18"
+  ]
+}

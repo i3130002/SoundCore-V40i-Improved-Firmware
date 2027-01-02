@@ -1,0 +1,46 @@
+{
+  "envs_seen": [
+    "beta"
+  ],
+  "file_name": "best2300p_3029.bin.converted_1_.bin",
+  "latest_update_time": 1597628382,
+  "md5": "4f369e0815183b5ce38ca5c129d03e05",
+  "primary_version": "10.02",
+  "product_code": "A3029",
+  "product_component": "ALL",
+  "product_names": [
+    "Life Tune"
+  ],
+  "rel_path": "A3029/best2300p_3029.bin.converted_1_.bin",
+  "sha256": "27298853dfc9d7d91b36bad41cd0df7f88040af3a7fca6aae1514f547e63c43e",
+  "size": 1045688,
+  "sources": [
+    {
+      "change_log": "A3029测试new",
+      "env": "beta",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 5,
+        "base_version": "",
+        "desc": "",
+        "file_name": "best2300p_3029.bin.converted(1).bin",
+        "instruction_set": null,
+        "ios_upgrade_time": 30,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-beta.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1597628382,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/dev/1597628379148233_best2300p_3029.bin.converted(1).bin",
+      "version": "10.02"
+    }
+  ],
+  "urls": [
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/dev/1597628379148233_best2300p_3029.bin.converted(1).bin"
+  ],
+  "versions_seen": [
+    "10.02"
+  ]
+}

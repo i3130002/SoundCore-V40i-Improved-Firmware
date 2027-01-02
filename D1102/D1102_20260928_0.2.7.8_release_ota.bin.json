@@ -1,0 +1,71 @@
+{
+  "envs_seen": [
+    "beta",
+    "cn-beta"
+  ],
+  "file_name": "D1102_20260928_0.2.7.8_release_ota.bin",
+  "latest_update_time": 1793190919,
+  "md5": "535bc5956e4afc758797b7dcc0390bf8",
+  "primary_version": "2.78",
+  "product_code": "D1102",
+  "product_component": "ALL",
+  "product_names": [
+    "Aeroclip 2 Pro",
+    "AeroClip 2 Pro"
+  ],
+  "rel_path": "D1102/D1102_20260928_0.2.7.8_release_ota.bin",
+  "sha256": "d409cc3ea989dd1517afcafc5112afdcd46194eaa7b0f8bb5c01cde27f1ed390",
+  "size": 2625081,
+  "sources": [
+    {
+      "change_log": "【Beta】This update includes important improvements. Upgrade now for a better experience.",
+      "env": "beta",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 5,
+        "base_version": "",
+        "desc": "",
+        "file_name": "D1102_20260928_0.2.7.8_release_ota.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 5,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-beta.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1793190919,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/dev/1790767832858692_D1102_20260928_0.2.7.8_release_ota.bin",
+      "version": "2.78"
+    },
+    {
+      "change_log": "【Beta】v2.78（LDAC版本）",
+      "env": "cn-beta",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 5,
+        "base_version": "",
+        "desc": "",
+        "file_name": "D1102_20260928_0.2.7.8_release_ota.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 5,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-api-beta.anker-in.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1791602977,
+      "url": "https://cn-soundcore.oss-cn-shenzhen.aliyuncs.com/upgrade/ci/1791602266450172_D1102_20260928_0.2.7.8_release_ota.bin",
+      "version": "02.78"
+    }
+  ],
+  "urls": [
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/dev/1790767832858692_D1102_20260928_0.2.7.8_release_ota.bin",
+    "https://cn-soundcore.oss-cn-shenzhen.aliyuncs.com/upgrade/ci/1791602266450172_D1102_20260928_0.2.7.8_release_ota.bin"
+  ],
+  "versions_seen": [
+    "2.78",
+    "02.78"
+  ]
+}

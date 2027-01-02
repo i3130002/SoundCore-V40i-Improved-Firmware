@@ -1,0 +1,92 @@
+{
+  "envs_seen": [
+    "eu",
+    "global",
+    "cn"
+  ],
+  "file_name": "D1204_20260626_35530943_baf2b598_ebf5768_06.45_release_signed_compress_ota.bin",
+  "latest_update_time": 1784809896,
+  "md5": "52e52df562a54a90f7d8e0500fcf81d5",
+  "primary_version": "6.45",
+  "product_code": "D1204",
+  "product_component": "ALL",
+  "product_names": [
+    "Liberty 5 Pro Max"
+  ],
+  "rel_path": "D1204/D1204_20260626_35530943_baf2b598_ebf5768_06.45_release_signed_compress_ota.bin",
+  "sha256": "02d994793b7211b53b290528e8c22b0703ed37bcc36dc13a81480bc8459f3ebc",
+  "size": 2616676,
+  "sources": [
+    {
+      "change_log": " ",
+      "env": "eu",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 4,
+        "base_version": "",
+        "desc": "",
+        "file_name": "D1204_20260626_35530943_baf2b598_ebf5768_06.45_release_signed_compress_ota.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 4,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-eu.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1784717579,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1783335787194660_D1204_20260626_35530943_baf2b598_ebf5768_06.45_release_signed_compress_ota.bin",
+      "version": "6.45"
+    },
+    {
+      "change_log": " ",
+      "env": "global",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 4,
+        "base_version": "",
+        "desc": "",
+        "file_name": "D1204_20260626_35530943_baf2b598_ebf5768_06.45_release_signed_compress_ota.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 4,
+        "require_box_version": ""
+      },
+      "host": "https://speaker.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1784717579,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1783335787194660_D1204_20260626_35530943_baf2b598_ebf5768_06.45_release_signed_compress_ota.bin",
+      "version": "6.45"
+    },
+    {
+      "change_log": "IMPORTANT: Do not connect the charging cable during the update! This prevents data interference that could cause the update to fail.\nThe update may take a while. Please do not disconnect or turn off Bluetooth during the process, and wait for it to finish.\n\nBug fixes and user experience optimization",
+      "env": "cn",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 4,
+        "base_version": "",
+        "desc": "",
+        "file_name": "D1204_20260626_35530943_baf2b598_ebf5768_06.45_release_signed_compress_ota.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 4,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-api.anker-in.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1784809896,
+      "url": "https://cn-soundcore.oss-cn-shenzhen.aliyuncs.com/upgrade/prod/1784805963135295_D1204_20260626_35530943_baf2b598_ebf5768_06.45_release_signed_compress_ota.bin",
+      "version": "06.45"
+    }
+  ],
+  "urls": [
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1783335787194660_D1204_20260626_35530943_baf2b598_ebf5768_06.45_release_signed_compress_ota.bin",
+    "https://cn-soundcore.oss-cn-shenzhen.aliyuncs.com/upgrade/prod/1784805963135295_D1204_20260626_35530943_baf2b598_ebf5768_06.45_release_signed_compress_ota.bin"
+  ],
+  "versions_seen": [
+    "6.45",
+    "06.45"
+  ]
+}

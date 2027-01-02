@@ -1,0 +1,91 @@
+{
+  "envs_seen": [
+    "global",
+    "cn",
+    "eu"
+  ],
+  "file_name": "qcc3007_cchip_upg_signed_V_3_9_20200309.bin",
+  "latest_update_time": 1624239381,
+  "md5": "b0c37f28c9b468a49cade4bed4586ad0",
+  "primary_version": "00.00",
+  "product_code": "A3391",
+  "product_component": "ALL",
+  "product_names": [
+    "Rave"
+  ],
+  "rel_path": "A3391/qcc3007_cchip_upg_signed_V_3_9_20200309.bin",
+  "sha256": "442a2156641f1a98092a706b0c17d9addc6154ba9fe0c5b1a3d2c48e5e64c0f1",
+  "size": 1519738,
+  "sources": [
+    {
+      "change_log": "Fix bugs.",
+      "env": "global",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 20,
+        "base_version": "",
+        "desc": "",
+        "file_name": "qcc3007_cchip_upg_signed_V_3_9_20200309.bin",
+        "instruction_set": null,
+        "ios_upgrade_time": 20,
+        "require_box_version": ""
+      },
+      "host": "https://speaker.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1624239381,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1587363257911266_qcc3007_cchip_upg_signed_V_3_9_20200309.bin",
+      "version": "00.00"
+    },
+    {
+      "change_log": "Fix bugs.",
+      "env": "cn",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 20,
+        "base_version": "",
+        "desc": "",
+        "file_name": "qcc3007_cchip_upg_signed_V_3_9_20200309.bin",
+        "instruction_set": null,
+        "ios_upgrade_time": 20,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-api.anker-in.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1591086511,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1587363257911266_qcc3007_cchip_upg_signed_V_3_9_20200309.bin",
+      "version": "39.38"
+    },
+    {
+      "change_log": "Fix bugs.",
+      "env": "eu",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 20,
+        "base_version": "",
+        "desc": "",
+        "file_name": "qcc3007_cchip_upg_signed_V_3_9_20200309.bin",
+        "instruction_set": null,
+        "ios_upgrade_time": 20,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-eu.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1624239381,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1587363257911266_qcc3007_cchip_upg_signed_V_3_9_20200309.bin",
+      "version": "00.00"
+    }
+  ],
+  "urls": [
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1587363257911266_qcc3007_cchip_upg_signed_V_3_9_20200309.bin"
+  ],
+  "versions_seen": [
+    "00.00",
+    "39.38"
+  ]
+}

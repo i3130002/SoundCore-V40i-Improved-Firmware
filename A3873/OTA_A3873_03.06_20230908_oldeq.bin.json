@@ -1,0 +1,46 @@
+{
+  "envs_seen": [
+    "cn-ci"
+  ],
+  "file_name": "OTA_A3873_03.06_20230908_oldeq.bin",
+  "latest_update_time": 1698028391,
+  "md5": "e9ca1f1fb3d2f88328cd376511a80983",
+  "primary_version": "3.07",
+  "product_code": "A3873",
+  "product_component": "ALL",
+  "product_names": [
+    "soundcore V30i"
+  ],
+  "rel_path": "A3873/OTA_A3873_03.06_20230908_oldeq.bin",
+  "sha256": "ae0ef428fc58a943caf8d8b8947adcd46234364a343934a987376f296cd69a20",
+  "size": 876999,
+  "sources": [
+    {
+      "change_log": "【Test】OTA_A3873_03.06_20230908_oldeq --预提α版本",
+      "env": "cn-ci",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 5,
+        "base_version": "",
+        "desc": "",
+        "file_name": "OTA_A3873_03.06_20230908_oldeq.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 5,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-api-ci.anker-in.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1698028391,
+      "url": "https://cn-soundcore.oss-accelerate.aliyuncs.com/upgrade/ci/1694230597250_OTA_A3873_03.06_20230908_oldeq.bin",
+      "version": "3.07"
+    }
+  ],
+  "urls": [
+    "https://cn-soundcore.oss-accelerate.aliyuncs.com/upgrade/ci/1694230597250_OTA_A3873_03.06_20230908_oldeq.bin"
+  ],
+  "versions_seen": [
+    "3.07"
+  ]
+}

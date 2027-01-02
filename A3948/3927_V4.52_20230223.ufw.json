@@ -1,0 +1,46 @@
+{
+  "envs_seen": [
+    "cn-ci"
+  ],
+  "file_name": "3927_V4.52_20230223.ufw",
+  "latest_update_time": 1677138469,
+  "md5": "fa05288cf742c1a3c4d328e0d554a66f",
+  "primary_version": "06.66",
+  "product_code": "A3948",
+  "product_component": "ALL",
+  "product_names": [
+    "soundcore A20i"
+  ],
+  "rel_path": "A3948/3927_V4.52_20230223.ufw",
+  "sha256": "4fea66d5c0bba43257a755f5e69c7fb89179d96094f017a0b4ab67decdecc018",
+  "size": 1193792,
+  "sources": [
+    {
+      "change_log": "A3927c升级渠道！！！",
+      "env": "cn-ci",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 10,
+        "base_version": "",
+        "desc": "",
+        "file_name": "3927_V4.52_20230223.ufw",
+        "instruction_set": [],
+        "ios_upgrade_time": 10,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-api-ci.anker-in.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1677138469,
+      "url": "https://cn-soundcore.oss-accelerate.aliyuncs.com/upgrade/ci/1677138466522_3927_V4.52_20230223.ufw",
+      "version": "06.66"
+    }
+  ],
+  "urls": [
+    "https://cn-soundcore.oss-accelerate.aliyuncs.com/upgrade/ci/1677138466522_3927_V4.52_20230223.ufw"
+  ],
+  "versions_seen": [
+    "06.66"
+  ]
+}

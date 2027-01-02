@@ -1,0 +1,70 @@
+{
+  "envs_seen": [
+    "beta",
+    "cn-beta"
+  ],
+  "file_name": "BTE707_E_BES2710Y_V259_RLS_20250125_OTA.bin",
+  "latest_update_time": 1737990690,
+  "md5": "7c05cb9c2a0cf8ddf282ff7b5ba64235",
+  "primary_version": "2.59",
+  "product_code": "A3957",
+  "product_component": "ALL",
+  "product_names": [
+    "soundcore Liberty 5",
+    "Liberty 5"
+  ],
+  "rel_path": "A3957/BTE707_E_BES2710Y_V259_RLS_20250125_OTA.bin",
+  "sha256": "379cc7abb9197f0a815073adf47b690f45f25e7482b275d8eb9a4804484c4650",
+  "size": 3521620,
+  "sources": [
+    {
+      "change_log": "Improve Dolby Audio experience",
+      "env": "beta",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 0,
+        "base_version": "",
+        "desc": "",
+        "file_name": "BTE707_E_BES2710Y_V259_RLS_20250125_OTA.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 0,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-beta.eufylife.com",
+      "is_forced": true,
+      "queried_version": "0.00",
+      "update_time": 1737990690,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/dev/1737990596820023_BTE707_E_BES2710Y_V259_RLS_20250125_OTA.bin",
+      "version": "2.59"
+    },
+    {
+      "change_log": "Improve Dolby Audio experience",
+      "env": "cn-beta",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 5,
+        "base_version": "",
+        "desc": "",
+        "file_name": "BTE707_E_BES2710Y_V259_RLS_20250125_OTA.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 5,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-api-beta.anker-in.com",
+      "is_forced": true,
+      "queried_version": "0.00",
+      "update_time": 1737799873,
+      "url": "https://cn-soundcore.oss-cn-shenzhen.aliyuncs.com/upgrade/ci/1737799801509772_BTE707_E_BES2710Y_V259_RLS_20250125_OTA.bin",
+      "version": "2.59"
+    }
+  ],
+  "urls": [
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/dev/1737990596820023_BTE707_E_BES2710Y_V259_RLS_20250125_OTA.bin",
+    "https://cn-soundcore.oss-cn-shenzhen.aliyuncs.com/upgrade/ci/1737799801509772_BTE707_E_BES2710Y_V259_RLS_20250125_OTA.bin"
+  ],
+  "versions_seen": [
+    "2.59"
+  ]
+}

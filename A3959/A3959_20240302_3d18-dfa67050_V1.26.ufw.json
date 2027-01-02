@@ -1,0 +1,70 @@
+{
+  "envs_seen": [
+    "beta",
+    "cn-beta"
+  ],
+  "file_name": "A3959_20240302_3d18-dfa67050_V1.26.ufw",
+  "latest_update_time": 1709794106,
+  "md5": "d2a817d25cc64e4bdac3d627d56bac04",
+  "primary_version": "1.36",
+  "product_code": "A3959",
+  "product_component": "ALL",
+  "product_names": [
+    "soundcore P30i"
+  ],
+  "rel_path": "A3959/A3959_20240302_3d18-dfa67050_V1.26.ufw",
+  "sha256": "d5349fb211e5b72177e6ab9a55bf60a7ce73fe3754dce49d91ff7366bc925237",
+  "size": 1930368,
+  "sources": [
+    {
+      "change_log": "【BETA】A3959 v1.26版本",
+      "env": "beta",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 3,
+        "base_version": "",
+        "desc": "",
+        "file_name": "A3959_20240302_3d18-dfa67050_V1.26.ufw",
+        "instruction_set": [],
+        "ios_upgrade_time": 3,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-beta.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1709794106,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/dev/1709535446788775_A3959_20240302_3d18-dfa67050_V1.26.ufw",
+      "version": "1.36"
+    },
+    {
+      "change_log": "【beta】V1.26",
+      "env": "cn-beta",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 10,
+        "base_version": "",
+        "desc": "",
+        "file_name": "A3959_20240302_3d18-dfa67050_V1.26.ufw",
+        "instruction_set": [],
+        "ios_upgrade_time": 10,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-api-beta.anker-in.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1709698078,
+      "url": "https://cn-soundcore.oss-accelerate.aliyuncs.com/upgrade/beta/1709697998599_A3959_20240302_3d18-dfa67050_V1.26.ufw",
+      "version": "1.26"
+    }
+  ],
+  "urls": [
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/dev/1709535446788775_A3959_20240302_3d18-dfa67050_V1.26.ufw",
+    "https://cn-soundcore.oss-accelerate.aliyuncs.com/upgrade/beta/1709697998599_A3959_20240302_3d18-dfa67050_V1.26.ufw"
+  ],
+  "versions_seen": [
+    "1.36",
+    "1.26"
+  ]
+}

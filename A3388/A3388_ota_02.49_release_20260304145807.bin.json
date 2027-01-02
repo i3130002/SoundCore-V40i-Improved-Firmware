@@ -1,0 +1,91 @@
+{
+  "envs_seen": [
+    "eu",
+    "global",
+    "cn"
+  ],
+  "file_name": "A3388_ota_02.49_release_20260304145807.bin",
+  "latest_update_time": 1778221229,
+  "md5": "0623b61d15f4da8f8476c6b4aeb5c1f6",
+  "primary_version": "2.49",
+  "product_code": "A3388",
+  "product_component": "ALL",
+  "product_names": [
+    "soundcore AeroClip"
+  ],
+  "rel_path": "A3388/A3388_ota_02.49_release_20260304145807.bin",
+  "sha256": "044ee8ffa29702a6f860d06d1783c313cd1b12c4072987a4edc59cced2949891",
+  "size": 1157556,
+  "sources": [
+    {
+      "change_log": "fix bugs",
+      "env": "eu",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 5,
+        "base_version": "",
+        "desc": "",
+        "file_name": "A3388_ota_02.49_release_20260304145807.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 5,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-eu.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1778221118,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1776745460310689_A3388_ota_02.49_release_20260304145807.bin",
+      "version": "2.49"
+    },
+    {
+      "change_log": "fix bugs",
+      "env": "global",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 5,
+        "base_version": "",
+        "desc": "",
+        "file_name": "A3388_ota_02.49_release_20260304145807.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 5,
+        "require_box_version": ""
+      },
+      "host": "https://speaker.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1778221118,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1776745460310689_A3388_ota_02.49_release_20260304145807.bin",
+      "version": "2.49"
+    },
+    {
+      "change_log": "fix bugs",
+      "env": "cn",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 5,
+        "base_version": "",
+        "desc": "",
+        "file_name": "A3388_ota_02.49_release_20260304145807.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 5,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-api.anker-in.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1778221229,
+      "url": "https://cn-soundcore.oss-cn-shenzhen.aliyuncs.com/upgrade/prod/1778221017959257_A3388_ota_02.49_release_20260304145807.bin",
+      "version": "2.49"
+    }
+  ],
+  "urls": [
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1776745460310689_A3388_ota_02.49_release_20260304145807.bin",
+    "https://cn-soundcore.oss-cn-shenzhen.aliyuncs.com/upgrade/prod/1778221017959257_A3388_ota_02.49_release_20260304145807.bin"
+  ],
+  "versions_seen": [
+    "2.49"
+  ]
+}

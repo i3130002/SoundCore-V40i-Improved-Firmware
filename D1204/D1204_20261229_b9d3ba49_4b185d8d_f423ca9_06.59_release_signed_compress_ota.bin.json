@@ -1,0 +1,46 @@
+{
+  "envs_seen": [
+    "ci"
+  ],
+  "file_name": "D1204_20261229_b9d3ba49_4b185d8d_f423ca9_06.59_release_signed_compress_ota.bin",
+  "latest_update_time": 1798709457,
+  "md5": "bf37908cb8dca004e057b79f684c4670",
+  "primary_version": "6.76",
+  "product_code": "D1204",
+  "product_component": "ALL",
+  "product_names": [
+    "Liberty 5 Pro Max"
+  ],
+  "rel_path": "D1204/D1204_20261229_b9d3ba49_4b185d8d_f423ca9_06.59_release_signed_compress_ota.bin",
+  "sha256": "b2eb7ee2a26e1d9c333afac391a9bfa8d8d1137652a9a3d712b02bdaaecfadf5",
+  "size": 2427520,
+  "sources": [
+    {
+      "change_log": "【Test】CI-US，1204耳机固件06.74",
+      "env": "ci",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 3,
+        "base_version": "",
+        "desc": "",
+        "file_name": "D1204_20261229_b9d3ba49_4b185d8d_f423ca9_06.59_release_signed_compress_ota.bin",
+        "instruction_set": null,
+        "ios_upgrade_time": 3,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-ci.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1798709457,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1798709424489345_D1204_20261229_b9d3ba49_4b185d8d_f423ca9_06.59_release_signed_compress_ota.bin",
+      "version": "6.76"
+    }
+  ],
+  "urls": [
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1798709424489345_D1204_20261229_b9d3ba49_4b185d8d_f423ca9_06.59_release_signed_compress_ota.bin"
+  ],
+  "versions_seen": [
+    "6.76"
+  ]
+}

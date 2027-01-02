@@ -1,0 +1,68 @@
+{
+  "envs_seen": [
+    "eu",
+    "global"
+  ],
+  "file_name": "A3951_BT_OTA_V5.63_20210528_1d904cc1_release.bin",
+  "latest_update_time": 1630893358,
+  "md5": "214f2546907173fd2df11f6b2a80b0ba",
+  "primary_version": "5.63",
+  "product_code": "A3951",
+  "product_component": "ALL",
+  "product_names": [
+    "Soundcore liberty Air 2 Pro"
+  ],
+  "rel_path": "A3951/A3951_BT_OTA_V5.63_20210528_1d904cc1_release.bin",
+  "sha256": "faabe617f4b9ebbdbcc467140522203a985c4a7f69f13b8fe1221a10b51c89b4",
+  "size": 1861900,
+  "sources": [
+    {
+      "change_log": "Hush~The Product Manager and R&D have been “grounded” for a long time. Let's celebrate the breakthrough upgrade of LDAC！",
+      "env": "eu",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 0,
+        "base_version": "",
+        "desc": "",
+        "file_name": "A3951_BT_OTA_V5.63_20210528_1d904cc1_release.bin",
+        "instruction_set": null,
+        "ios_upgrade_time": 0,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-eu.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1630893358,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1630481747138247_A3951_BT_OTA_V5.63_20210528_1d904cc1_release.bin",
+      "version": "5.63"
+    },
+    {
+      "change_log": "Hush~The Product Manager and R&D have been “grounded” for a long time. Let's celebrate the breakthrough upgrade of LDAC！",
+      "env": "global",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 0,
+        "base_version": "",
+        "desc": "",
+        "file_name": "A3951_BT_OTA_V5.63_20210528_1d904cc1_release.bin",
+        "instruction_set": null,
+        "ios_upgrade_time": 0,
+        "require_box_version": ""
+      },
+      "host": "https://speaker.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1630893358,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1630481747138247_A3951_BT_OTA_V5.63_20210528_1d904cc1_release.bin",
+      "version": "5.63"
+    }
+  ],
+  "urls": [
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1630481747138247_A3951_BT_OTA_V5.63_20210528_1d904cc1_release.bin"
+  ],
+  "versions_seen": [
+    "5.63"
+  ]
+}

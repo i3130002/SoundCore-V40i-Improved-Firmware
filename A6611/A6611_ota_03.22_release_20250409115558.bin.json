@@ -1,0 +1,69 @@
+{
+  "envs_seen": [
+    "ci",
+    "cn-ci"
+  ],
+  "file_name": "A6611_ota_03.22_release_20250409115558.bin",
+  "latest_update_time": 1772620982,
+  "md5": "4131bad65df4f960054be598e824e27a",
+  "primary_version": "3.33",
+  "product_code": "A6611",
+  "product_component": "ALL",
+  "product_names": [
+    "Sleep A20"
+  ],
+  "rel_path": "A6611/A6611_ota_03.22_release_20250409115558.bin",
+  "sha256": "69e2c6ce2dd357cfceee52833d0946b015f4bb96c3aefac7706564aae28668b9",
+  "size": 1039640,
+  "sources": [
+    {
+      "change_log": "【Test】A6611c 的v3.22 版本测试",
+      "env": "ci",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 10,
+        "base_version": "",
+        "desc": "",
+        "file_name": "1763968588679575_A6611_ota_03.22_release_20250409115558.bin",
+        "instruction_set": null,
+        "ios_upgrade_time": 10,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-ci.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1772620982,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1772620954538160_1763968588679575_A6611_ota_03.22_release_20250409115558.bin",
+      "version": "3.33"
+    },
+    {
+      "change_log": "A6611C的v3.22 版本",
+      "env": "cn-ci",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 3,
+        "base_version": "",
+        "desc": "",
+        "file_name": "A6611_ota_03.22_release_20250409115558.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 3,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-api-ci.anker-in.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1746586780,
+      "url": "https://cn-soundcore.oss-cn-shenzhen.aliyuncs.com/upgrade/ci/1746586751601361_A6611_ota_03.22_release_20250409115558.bin",
+      "version": "3.33"
+    }
+  ],
+  "urls": [
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1772620954538160_1763968588679575_A6611_ota_03.22_release_20250409115558.bin",
+    "https://cn-soundcore.oss-cn-shenzhen.aliyuncs.com/upgrade/ci/1746586751601361_A6611_ota_03.22_release_20250409115558.bin"
+  ],
+  "versions_seen": [
+    "3.33"
+  ]
+}

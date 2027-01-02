@@ -1,0 +1,68 @@
+{
+  "envs_seen": [
+    "eu",
+    "global"
+  ],
+  "file_name": "A3982_V11.05_20220630_206B073D_release.bin",
+  "latest_update_time": 1658136703,
+  "md5": "8ec7bd1e073328cf09471abb3ef701fa",
+  "primary_version": "11.05",
+  "product_code": "A3982",
+  "product_component": "ALL",
+  "product_names": [
+    "Life Dot 3i"
+  ],
+  "rel_path": "A3982/A3982_V11.05_20220630_206B073D_release.bin",
+  "sha256": "26fbe066783bb9b5577232b008b4dfc217730c01d07d1df688ea28ff098ec19b",
+  "size": 1305324,
+  "sources": [
+    {
+      "change_log": "Optimize known issue",
+      "env": "eu",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 0,
+        "base_version": "",
+        "desc": "",
+        "file_name": "A3982_V11.05_20220630_206B073D_release.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 0,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-eu.eufylife.com",
+      "is_forced": true,
+      "queried_version": "0.00",
+      "update_time": 1658136703,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1657618426653705_A3982_V11.05_20220630_206B073D_release.bin",
+      "version": "11.05"
+    },
+    {
+      "change_log": "Optimize known issue",
+      "env": "global",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 0,
+        "base_version": "",
+        "desc": "",
+        "file_name": "A3982_V11.05_20220630_206B073D_release.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 0,
+        "require_box_version": ""
+      },
+      "host": "https://speaker.eufylife.com",
+      "is_forced": true,
+      "queried_version": "0.00",
+      "update_time": 1658136703,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1657618426653705_A3982_V11.05_20220630_206B073D_release.bin",
+      "version": "11.05"
+    }
+  ],
+  "urls": [
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1657618426653705_A3982_V11.05_20220630_206B073D_release.bin"
+  ],
+  "versions_seen": [
+    "11.05"
+  ]
+}

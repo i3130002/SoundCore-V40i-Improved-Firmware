@@ -1,0 +1,46 @@
+{
+  "envs_seen": [
+    "cn-ci"
+  ],
+  "file_name": "OTA_Soundcore_Life_Note_3i_SDK6.5.1.25_V30.12_release_20230406.bin",
+  "latest_update_time": 1681098788,
+  "md5": "904eabec0d1ba4c1a3c9908e3958ee25",
+  "primary_version": "30.99",
+  "product_code": "A3983",
+  "product_component": "ALL",
+  "product_names": [
+    "Soundcore Life Note 3i"
+  ],
+  "rel_path": "A3983/OTA_Soundcore_Life_Note_3i_SDK6.5.1.25_V30.12_release_20230406.bin",
+  "sha256": "b3e43dd5a93356a41ac22e93b2fdc639623e1e11c2d55a84b155110c3b956706",
+  "size": 647642,
+  "sources": [
+    {
+      "change_log": "3983C --带life v30.12正式版本",
+      "env": "cn-ci",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 10,
+        "base_version": "",
+        "desc": "",
+        "file_name": "OTA_Soundcore_Life_Note_3i_SDK6.5.1.25_V30.12_release_20230406.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 10,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-api-ci.anker-in.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1681098788,
+      "url": "https://cn-soundcore.oss-accelerate.aliyuncs.com/upgrade/ci/1681098761321_OTA_Soundcore_Life_Note_3i_SDK6.5.1.25_V30.12_release_20230406.bin",
+      "version": "30.99"
+    }
+  ],
+  "urls": [
+    "https://cn-soundcore.oss-accelerate.aliyuncs.com/upgrade/ci/1681098761321_OTA_Soundcore_Life_Note_3i_SDK6.5.1.25_V30.12_release_20230406.bin"
+  ],
+  "versions_seen": [
+    "30.99"
+  ]
+}

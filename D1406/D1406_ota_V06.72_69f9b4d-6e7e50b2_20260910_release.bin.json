@@ -1,0 +1,69 @@
+{
+  "envs_seen": [
+    "cn-beta",
+    "beta"
+  ],
+  "file_name": "D1406_ota_V06.72_69f9b4d-6e7e50b2_20260910_release.bin",
+  "latest_update_time": 1789025677,
+  "md5": "ce0af11569748fd058f17a78dde3a3f6",
+  "primary_version": "6.72",
+  "product_code": "D1406",
+  "product_component": "ALL",
+  "product_names": [
+    "Anker Space 2 Pro"
+  ],
+  "rel_path": "D1406/D1406_ota_V06.72_69f9b4d-6e7e50b2_20260910_release.bin",
+  "sha256": "d65843ee5b636382f1f91c72ebb71a702ce07d04ef2b516e1413c3c959bd2104",
+  "size": 2501188,
+  "sources": [
+    {
+      "change_log": "Important Update Available, we recommend upgrading for the best experience. ",
+      "env": "cn-beta",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 5,
+        "base_version": "",
+        "desc": "",
+        "file_name": "D1406_ota_V06.72_69f9b4d-6e7e50b2_20260910_release.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 5,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-api-beta.anker-in.com",
+      "is_forced": true,
+      "queried_version": "0.00",
+      "update_time": 1789025677,
+      "url": "https://cn-soundcore.oss-cn-shenzhen.aliyuncs.com/upgrade/ci/1789025670348147_D1406_ota_V06.72_69f9b4d-6e7e50b2_20260910_release.bin",
+      "version": "6.72"
+    },
+    {
+      "change_log": "Important Update Available, we recommend upgrading for the best experience. ",
+      "env": "beta",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 5,
+        "base_version": "",
+        "desc": "",
+        "file_name": "D1406_ota_V06.72_69f9b4d-6e7e50b2_20260910_release.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 5,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-beta.eufylife.com",
+      "is_forced": true,
+      "queried_version": "0.00",
+      "update_time": 1789025604,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/dev/1789025601851155_D1406_ota_V06.72_69f9b4d-6e7e50b2_20260910_release.bin",
+      "version": "6.72"
+    }
+  ],
+  "urls": [
+    "https://cn-soundcore.oss-cn-shenzhen.aliyuncs.com/upgrade/ci/1789025670348147_D1406_ota_V06.72_69f9b4d-6e7e50b2_20260910_release.bin",
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/dev/1789025601851155_D1406_ota_V06.72_69f9b4d-6e7e50b2_20260910_release.bin"
+  ],
+  "versions_seen": [
+    "6.72"
+  ]
+}

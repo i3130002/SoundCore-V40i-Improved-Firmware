@@ -1,0 +1,46 @@
+{
+  "envs_seen": [
+    "beta"
+  ],
+  "file_name": "A3062_signed_2bafb9_20240229_0929_0.4.2.0_OTA.bin",
+  "latest_update_time": 1709549048,
+  "md5": "647cc4947506382f6443abea58f53711",
+  "primary_version": "4.20",
+  "product_code": "A3062",
+  "product_component": "ALL",
+  "product_names": [
+    "Space One Pro"
+  ],
+  "rel_path": "A3062/A3062_signed_2bafb9_20240229_0929_0.4.2.0_OTA.bin",
+  "sha256": "516ca04305f441dad4f3520f05004f7d67c0dfe8ba3369456adea98185b7e7d2",
+  "size": 3066880,
+  "sources": [
+    {
+      "change_log": "【Beta】Upgrading to a better user experience for you.",
+      "env": "beta",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 10,
+        "base_version": "",
+        "desc": "",
+        "file_name": "A3062_signed_2bafb9_20240229_0929_0.4.2.0_OTA.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 10,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-beta.eufylife.com",
+      "is_forced": true,
+      "queried_version": "0.00",
+      "update_time": 1709549048,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/dev/1709547304032890_A3062_signed_2bafb9_20240229_0929_0.4.2.0_OTA.bin",
+      "version": "4.20"
+    }
+  ],
+  "urls": [
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/dev/1709547304032890_A3062_signed_2bafb9_20240229_0929_0.4.2.0_OTA.bin"
+  ],
+  "versions_seen": [
+    "4.20"
+  ]
+}

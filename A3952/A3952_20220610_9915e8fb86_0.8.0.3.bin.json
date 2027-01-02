@@ -1,0 +1,68 @@
+{
+  "envs_seen": [
+    "eu",
+    "global"
+  ],
+  "file_name": "A3952_20220610_9915e8fb86_0.8.0.3.bin",
+  "latest_update_time": 1657166603,
+  "md5": "a8c9adeac3aea62c86f5b00d264839e6",
+  "primary_version": "8.03",
+  "product_code": "A3952",
+  "product_component": "ALL",
+  "product_names": [
+    "Liberty 3 Pro"
+  ],
+  "rel_path": "A3952/A3952_20220610_9915e8fb86_0.8.0.3.bin",
+  "sha256": "5b657053b787388eaecfc469137b9cbd9132987d6d73606d7a57777e4b91a753",
+  "size": 2358908,
+  "sources": [
+    {
+      "change_log": "Improved power management \nBug fixes and other improvements",
+      "env": "eu",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 0,
+        "base_version": "",
+        "desc": "",
+        "file_name": "A3952_20220610_9915e8fb86_0.8.0.3.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 0,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-eu.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1657166603,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1655264285065802_A3952_20220610_9915e8fb86_0.8.0.3.bin",
+      "version": "8.03"
+    },
+    {
+      "change_log": "Improved power management \nBug fixes and other improvements",
+      "env": "global",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 0,
+        "base_version": "",
+        "desc": "",
+        "file_name": "A3952_20220610_9915e8fb86_0.8.0.3.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 0,
+        "require_box_version": ""
+      },
+      "host": "https://speaker.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1657166603,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1655264285065802_A3952_20220610_9915e8fb86_0.8.0.3.bin",
+      "version": "8.03"
+    }
+  ],
+  "urls": [
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1655264285065802_A3952_20220610_9915e8fb86_0.8.0.3.bin"
+  ],
+  "versions_seen": [
+    "8.03"
+  ]
+}

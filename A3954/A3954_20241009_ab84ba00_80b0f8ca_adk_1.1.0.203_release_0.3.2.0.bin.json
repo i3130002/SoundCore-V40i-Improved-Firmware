@@ -1,0 +1,46 @@
+{
+  "envs_seen": [
+    "cn-ci"
+  ],
+  "file_name": "A3954_20241009_ab84ba00_80b0f8ca_adk_1.1.0.203_release_0.3.2.0.bin",
+  "latest_update_time": 1728543927,
+  "md5": "c490dac52872f030415af70f879d1e52",
+  "primary_version": "3.20",
+  "product_code": "A3954",
+  "product_component": "ALL",
+  "product_names": [
+    "Liberty 4 Pro"
+  ],
+  "rel_path": "A3954/A3954_20241009_ab84ba00_80b0f8ca_adk_1.1.0.203_release_0.3.2.0.bin",
+  "sha256": "836fd016152048c40d74be95291beefe2d3240865988d39bb809b1965a3a45bf",
+  "size": 1825802,
+  "sources": [
+    {
+      "change_log": "【Test】v3.08--release 版本，供alpha用户整机升级",
+      "env": "cn-ci",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 5,
+        "base_version": "",
+        "desc": "",
+        "file_name": "1728484290735833_A3954_20241009_ab84ba00_80b0f8ca_adk_1.1.0.203_release_0.3.2.0.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 5,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-api-ci.anker-in.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1728543927,
+      "url": "https://cn-soundcore.oss-accelerate.aliyuncs.com/upgrade/ci/1728543923470_1728484290735833_A3954_20241009_ab84ba00_80b0f8ca_adk_1.1.0.203_release_0.3.2.0.bin",
+      "version": "3.20"
+    }
+  ],
+  "urls": [
+    "https://cn-soundcore.oss-accelerate.aliyuncs.com/upgrade/ci/1728543923470_1728484290735833_A3954_20241009_ab84ba00_80b0f8ca_adk_1.1.0.203_release_0.3.2.0.bin"
+  ],
+  "versions_seen": [
+    "3.20"
+  ]
+}

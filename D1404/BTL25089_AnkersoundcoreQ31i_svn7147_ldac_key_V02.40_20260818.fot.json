@@ -1,0 +1,138 @@
+{
+  "envs_seen": [
+    "eu",
+    "global",
+    "cn-ci",
+    "ci",
+    "cn"
+  ],
+  "file_name": "BTL25089_AnkersoundcoreQ31i_svn7147_ldac_key_V02.40_20260818.fot",
+  "latest_update_time": 1787278251,
+  "md5": "1c6e756c62ba1953c2e56591e8a94e56",
+  "primary_version": "2.40",
+  "product_code": "D1404",
+  "product_component": "ALL",
+  "product_names": [
+    "soundcore Q31i"
+  ],
+  "rel_path": "D1404/BTL25089_AnkersoundcoreQ31i_svn7147_ldac_key_V02.40_20260818.fot",
+  "sha256": "3f0ed0be824c323c97e8f0b2fadbcbae0bcc06c7c91528fa1daccb8475332664",
+  "size": 538112,
+  "sources": [
+    {
+      "change_log": "Important Update Available, we recommend upgrading for the best experience. ",
+      "env": "eu",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 5,
+        "base_version": "",
+        "desc": "",
+        "file_name": "BTL25089_AnkersoundcoreQ31i_svn7147_ldac_key_V02.40_20260818.fot",
+        "instruction_set": [],
+        "ios_upgrade_time": 5,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-eu.eufylife.com",
+      "is_forced": true,
+      "queried_version": "0.00",
+      "update_time": 1787278217,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1787221677132418_BTL25089_AnkersoundcoreQ31i_svn7147_ldac_key_V02.40_20260818.fot",
+      "version": "2.40"
+    },
+    {
+      "change_log": "Important Update Available, we recommend upgrading for the best experience. ",
+      "env": "global",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 5,
+        "base_version": "",
+        "desc": "",
+        "file_name": "BTL25089_AnkersoundcoreQ31i_svn7147_ldac_key_V02.40_20260818.fot",
+        "instruction_set": [],
+        "ios_upgrade_time": 5,
+        "require_box_version": ""
+      },
+      "host": "https://speaker.eufylife.com",
+      "is_forced": true,
+      "queried_version": "0.00",
+      "update_time": 1787278217,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1787221677132418_BTL25089_AnkersoundcoreQ31i_svn7147_ldac_key_V02.40_20260818.fot",
+      "version": "2.40"
+    },
+    {
+      "change_log": "【Test】固件测试2.40版本",
+      "env": "cn-ci",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 10,
+        "base_version": "",
+        "desc": "",
+        "file_name": "BTL25089_AnkersoundcoreQ31i_svn7147_ldac_key_V02.40_20260818.fot",
+        "instruction_set": [],
+        "ios_upgrade_time": 10,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-api-ci.anker-in.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1787056332,
+      "url": "https://cn-soundcore.oss-cn-shenzhen.aliyuncs.com/upgrade/ci/1787056274266243_BTL25089_AnkersoundcoreQ31i_svn7147_ldac_key_V02.40_20260818.fot",
+      "version": "2.41"
+    },
+    {
+      "change_log": "【Test】固件测试2.40版本",
+      "env": "ci",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 5,
+        "base_version": "",
+        "desc": "",
+        "file_name": "BTL25089_AnkersoundcoreQ31i_svn7147_ldac_key_V02.40_20260818.fot",
+        "instruction_set": null,
+        "ios_upgrade_time": 5,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-ci.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1787056072,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1787056046236019_BTL25089_AnkersoundcoreQ31i_svn7147_ldac_key_V02.40_20260818.fot",
+      "version": "2.41"
+    },
+    {
+      "change_log": "Important Update Available, we recommend upgrading for the best experience. ",
+      "env": "cn",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 5,
+        "base_version": "",
+        "desc": "",
+        "file_name": "BTL25089_AnkersoundcoreQ31i_svn7147_ldac_key_V02.40_20260818.fot",
+        "instruction_set": [],
+        "ios_upgrade_time": 5,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-api.anker-in.com",
+      "is_forced": true,
+      "queried_version": "0.00",
+      "update_time": 1787278251,
+      "url": "https://cn-soundcore.oss-cn-shenzhen.aliyuncs.com/upgrade/prod/1787222179318882_BTL25089_AnkersoundcoreQ31i_svn7147_ldac_key_V02.40_20260818.fot",
+      "version": "2.40"
+    }
+  ],
+  "urls": [
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1787221677132418_BTL25089_AnkersoundcoreQ31i_svn7147_ldac_key_V02.40_20260818.fot",
+    "https://cn-soundcore.oss-cn-shenzhen.aliyuncs.com/upgrade/ci/1787056274266243_BTL25089_AnkersoundcoreQ31i_svn7147_ldac_key_V02.40_20260818.fot",
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1787056046236019_BTL25089_AnkersoundcoreQ31i_svn7147_ldac_key_V02.40_20260818.fot",
+    "https://cn-soundcore.oss-cn-shenzhen.aliyuncs.com/upgrade/prod/1787222179318882_BTL25089_AnkersoundcoreQ31i_svn7147_ldac_key_V02.40_20260818.fot"
+  ],
+  "versions_seen": [
+    "2.40",
+    "2.41"
+  ]
+}

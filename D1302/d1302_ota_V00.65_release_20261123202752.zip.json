@@ -1,0 +1,70 @@
+{
+  "envs_seen": [
+    "beta",
+    "cn-beta"
+  ],
+  "file_name": "d1302_ota_V00.65_release_20261123202752.zip",
+  "latest_update_time": 1796987685,
+  "md5": "a7c4ba0ce48e6dd7f3ef8bccb73e0a42",
+  "primary_version": "0.65",
+  "product_code": "D1302",
+  "product_component": "D1302-Box",
+  "product_names": [
+    "Anker Sleep Earbuds 4 Pro",
+    "Anker  Sleep Earbuds 4 Pro"
+  ],
+  "rel_path": "D1302/d1302_ota_V00.65_release_20261123202752.zip",
+  "sha256": "1e56eec0ec73da49df7eebbe884d2f4368eca92370c1a5e6da35a729e69f05fe",
+  "size": 3626958,
+  "sources": [
+    {
+      "change_log": "【Beta】D1302 New Version Box Firmware V0.65",
+      "env": "beta",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 5,
+        "base_version": "",
+        "desc": "",
+        "file_name": "d1302_ota_V00.65_release_20261123202752.zip",
+        "instruction_set": [],
+        "ios_upgrade_time": 5,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-beta.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1796987685,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/dev/1796014266462770_d1302_ota_V00.65_release_20261123202752.zip",
+      "version": "0.65"
+    },
+    {
+      "change_log": "【Beta】D1302 New Version Box Firmware V0.65",
+      "env": "cn-beta",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 5,
+        "base_version": "",
+        "desc": "",
+        "file_name": "1796014266462770_d1302_ota_V00.65_release_20261123202752.zip",
+        "instruction_set": [],
+        "ios_upgrade_time": 5,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-api-beta.anker-in.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1796610644,
+      "url": "https://cn-soundcore.oss-cn-shenzhen.aliyuncs.com/upgrade/ci/1796610638294657_1796014266462770_d1302_ota_V00.65_release_20261123202752.zip",
+      "version": "0.65"
+    }
+  ],
+  "urls": [
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/dev/1796014266462770_d1302_ota_V00.65_release_20261123202752.zip",
+    "https://cn-soundcore.oss-cn-shenzhen.aliyuncs.com/upgrade/ci/1796610638294657_1796014266462770_d1302_ota_V00.65_release_20261123202752.zip"
+  ],
+  "versions_seen": [
+    "0.65"
+  ]
+}

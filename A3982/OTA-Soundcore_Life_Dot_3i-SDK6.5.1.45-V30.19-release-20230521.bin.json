@@ -1,0 +1,46 @@
+{
+  "envs_seen": [
+    "ci"
+  ],
+  "file_name": "OTA-Soundcore_Life_Dot_3i-SDK6.5.1.45-V30.19-release-20230521.bin",
+  "latest_update_time": 1684995973,
+  "md5": "14243b3ab8b751a13157436ed7d370cb",
+  "primary_version": "30.88",
+  "product_code": "A3982",
+  "product_component": "ALL",
+  "product_names": [
+    "Life Dot 3i"
+  ],
+  "rel_path": "A3982/OTA-Soundcore_Life_Dot_3i-SDK6.5.1.45-V30.19-release-20230521.bin",
+  "sha256": "ac8612d26341580971f55ba971396ba4c3cedbd6eaa2f8f040e68a9f7bc43daf",
+  "size": 649732,
+  "sources": [
+    {
+      "change_log": "【Test】A3982C_带life—v30.19正式版本ota",
+      "env": "ci",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 5,
+        "base_version": "",
+        "desc": "",
+        "file_name": "1684743899156403_OTA-Soundcore_Life_Dot_3i-SDK6.5.1.45-V30.19-release-20230521.bin",
+        "instruction_set": null,
+        "ios_upgrade_time": 5,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-ci.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1684995973,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1684836825583983_1684743899156403_OTA-Soundcore_Life_Dot_3i-SDK6.5.1.45-V30.19-release-20230521.bin",
+      "version": "30.88"
+    }
+  ],
+  "urls": [
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1684836825583983_1684743899156403_OTA-Soundcore_Life_Dot_3i-SDK6.5.1.45-V30.19-release-20230521.bin"
+  ],
+  "versions_seen": [
+    "30.88"
+  ]
+}

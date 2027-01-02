@@ -1,0 +1,46 @@
+{
+  "envs_seen": [
+    "ci"
+  ],
+  "file_name": "BTE707_E_BES2710Y_V492_RLS_20250901_OTA.bin",
+  "latest_update_time": 1778844100,
+  "md5": "b424ad06004225b254c05f618900a2c1",
+  "primary_version": "4.99",
+  "product_code": "A3957",
+  "product_component": "ALL",
+  "product_names": [
+    "soundcore Liberty 5"
+  ],
+  "rel_path": "A3957/BTE707_E_BES2710Y_V492_RLS_20250901_OTA.bin",
+  "sha256": "f05a593c9e3adb73ff8a0ca241bf8ce4385b29b7e0e2c3ead40b9810a3334772",
+  "size": 2078452,
+  "sources": [
+    {
+      "change_log": "【Test】供应商测试，勿动，V4.92最新版本--勿动",
+      "env": "ci",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 5,
+        "base_version": "",
+        "desc": "",
+        "file_name": "BTE707_E_BES2710Y_V492_RLS_20250901_OTA.bin",
+        "instruction_set": null,
+        "ios_upgrade_time": 5,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-ci.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1778844100,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1756795292724125_BTE707_E_BES2710Y_V492_RLS_20250901_OTA.bin",
+      "version": "4.99"
+    }
+  ],
+  "urls": [
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1756795292724125_BTE707_E_BES2710Y_V492_RLS_20250901_OTA.bin"
+  ],
+  "versions_seen": [
+    "4.99"
+  ]
+}

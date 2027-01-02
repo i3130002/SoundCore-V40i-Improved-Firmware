@@ -1,0 +1,71 @@
+{
+  "envs_seen": [
+    "cn-ci",
+    "cn"
+  ],
+  "file_name": "A3951_BT_OTA_V5.65_20211013_5e6362ff_release.bin",
+  "latest_update_time": 1654478569,
+  "md5": "3dcf5ce7c309f0060d9a5b795c01652d",
+  "primary_version": "5.66",
+  "product_code": "A3951",
+  "product_component": "ALL",
+  "product_names": [
+    "Liberty Air 2 Pro",
+    "Soundcore liberty Air 2 Pro"
+  ],
+  "rel_path": "A3951/A3951_BT_OTA_V5.65_20211013_5e6362ff_release.bin",
+  "sha256": "d3cb4f84f3d5506af1899f3039af646feb12873e161c8a42222812851eabde32",
+  "size": 1811628,
+  "sources": [
+    {
+      "change_log": "A3951 LDAC（180度耳机使用）",
+      "env": "cn-ci",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 0,
+        "base_version": "",
+        "desc": "",
+        "file_name": "A3951_BT_OTA_V5.65_20211013_5e6362ff_release.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 0,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-api-ci.anker-in.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1654478569,
+      "url": "https://soundcore.oss-accelerate.aliyuncs.com/upgrade/ci/1642735835714_A3951_BT_OTA_V5.65_20211013_5e6362ff_release.bin",
+      "version": "5.66"
+    },
+    {
+      "change_log": "本次升级提供了中文专属提示音，请按需选择。",
+      "env": "cn",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 0,
+        "base_version": "",
+        "desc": "",
+        "file_name": "A3951_BT_OTA_V5.65_20211013_5e6362ff_release.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 0,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-api.anker-in.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1638328973,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1637313531023084_A3951_BT_OTA_V5.65_20211013_5e6362ff_release.bin",
+      "version": "5.65"
+    }
+  ],
+  "urls": [
+    "https://soundcore.oss-accelerate.aliyuncs.com/upgrade/ci/1642735835714_A3951_BT_OTA_V5.65_20211013_5e6362ff_release.bin",
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1637313531023084_A3951_BT_OTA_V5.65_20211013_5e6362ff_release.bin"
+  ],
+  "versions_seen": [
+    "5.66",
+    "5.65"
+  ]
+}

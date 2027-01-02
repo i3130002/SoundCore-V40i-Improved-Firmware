@@ -1,0 +1,92 @@
+{
+  "envs_seen": [
+    "global",
+    "cn",
+    "eu"
+  ],
+  "file_name": "D1407_20261225_0.6.0.3_APP_ota.bin",
+  "latest_update_time": 1798516532,
+  "md5": "58e8939b952117951176f88e504436bc",
+  "primary_version": "6.03",
+  "product_code": "D1407",
+  "product_component": "ALL",
+  "product_names": [
+    "Anker Space 2 Pro Max"
+  ],
+  "rel_path": "D1407/D1407_20261225_0.6.0.3_APP_ota.bin",
+  "sha256": "67c39628529698072f18aefec86d4d986f466e5117d9fce6d106f16b1b7feca0",
+  "size": 3390702,
+  "sources": [
+    {
+      "change_log": "This update includes important improvements. Upgrade now for a better experience.",
+      "env": "global",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 5,
+        "base_version": "",
+        "desc": "",
+        "file_name": "D1407_20261225_0.6.0.3_APP_ota.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 5,
+        "require_box_version": ""
+      },
+      "host": "https://speaker.eufylife.com",
+      "is_forced": true,
+      "queried_version": "0.00",
+      "update_time": 1798516506,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1798514598337721_D1407_20261225_0.6.0.3_APP_ota.bin",
+      "version": "6.03"
+    },
+    {
+      "change_log": "This update includes important improvements. Upgrade now for a better experience.\n",
+      "env": "cn",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 5,
+        "base_version": "",
+        "desc": "",
+        "file_name": "D1407_20261225_0.6.0.3_APP_ota.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 5,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-api.anker-in.com",
+      "is_forced": true,
+      "queried_version": "0.00",
+      "update_time": 1798516532,
+      "url": "https://cn-soundcore.oss-cn-shenzhen.aliyuncs.com/upgrade/prod/1798514780239019_D1407_20261225_0.6.0.3_APP_ota.bin",
+      "version": "6.03"
+    },
+    {
+      "change_log": "This update includes important improvements. Upgrade now for a better experience.",
+      "env": "eu",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 5,
+        "base_version": "",
+        "desc": "",
+        "file_name": "D1407_20261225_0.6.0.3_APP_ota.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 5,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-eu.eufylife.com",
+      "is_forced": true,
+      "queried_version": "0.00",
+      "update_time": 1798516519,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1798514935937125_D1407_20261225_0.6.0.3_APP_ota.bin",
+      "version": "6.03"
+    }
+  ],
+  "urls": [
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1798514598337721_D1407_20261225_0.6.0.3_APP_ota.bin",
+    "https://cn-soundcore.oss-cn-shenzhen.aliyuncs.com/upgrade/prod/1798514780239019_D1407_20261225_0.6.0.3_APP_ota.bin",
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1798514935937125_D1407_20261225_0.6.0.3_APP_ota.bin"
+  ],
+  "versions_seen": [
+    "6.03"
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "envs_seen": [
+    "cn-ci"
+  ],
+  "file_name": "D1407_20260914_0.2.5.4_APP_ota.bin",
+  "latest_update_time": 1789530584,
+  "md5": "ffbf34e430d5e4c47a1e28bb93f75cd8",
+  "primary_version": "2.54",
+  "product_code": "D1407",
+  "product_component": "ALL",
+  "product_names": [
+    "Anker soundcore Space 2 Pro Max"
+  ],
+  "rel_path": "D1407/D1407_20260914_0.2.5.4_APP_ota.bin",
+  "sha256": "e5ef64e1ba025dd7f6b51e8b66f39531e4ba4d78849c591e90747eb2d7dbc655",
+  "size": 3304543,
+  "sources": [
+    {
+      "change_log": "【Test】This update includes important improvements. Upgrade now for a better experience.",
+      "env": "cn-ci",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 5,
+        "base_version": "",
+        "desc": "",
+        "file_name": "D1407_20260914_0.2.5.4_APP_ota.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 5,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-api-ci.anker-in.com",
+      "is_forced": true,
+      "queried_version": "0.00",
+      "update_time": 1789530584,
+      "url": "https://cn-soundcore.oss-cn-shenzhen.aliyuncs.com/upgrade/ci/1789529207029099_D1407_20260914_0.2.5.4_APP_ota.bin",
+      "version": "2.54"
+    }
+  ],
+  "urls": [
+    "https://cn-soundcore.oss-cn-shenzhen.aliyuncs.com/upgrade/ci/1789529207029099_D1407_20260914_0.2.5.4_APP_ota.bin"
+  ],
+  "versions_seen": [
+    "2.54"
+  ]
+}

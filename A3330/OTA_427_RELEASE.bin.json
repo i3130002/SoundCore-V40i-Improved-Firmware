@@ -1,0 +1,91 @@
+{
+  "envs_seen": [
+    "eu",
+    "global",
+    "cn"
+  ],
+  "file_name": "OTA_427_RELEASE.bin",
+  "latest_update_time": 1720405595,
+  "md5": "178812305a0c16c1711fe1899a012159",
+  "primary_version": "04.27",
+  "product_code": "A3330",
+  "product_component": "ALL",
+  "product_names": [
+    "soundcore C30i"
+  ],
+  "rel_path": "A3330/OTA_427_RELEASE.bin",
+  "sha256": "7910851d467c8883f75a022a9ddf68b280e7610bc9d0a997c607b365f5eac80d",
+  "size": 797750,
+  "sources": [
+    {
+      "change_log": "Upgrade the firmware version for a better user experience.Upgrade the firmware for an enhanced user experience.",
+      "env": "eu",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 5,
+        "base_version": "",
+        "desc": "",
+        "file_name": "OTA_427_RELEASE.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 5,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-eu.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1720405572,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1719547570812464_OTA_427_RELEASE.bin",
+      "version": "04.27"
+    },
+    {
+      "change_log": "Upgrade the firmware version for a better user experience.Upgrade the firmware for an enhanced user experience.",
+      "env": "global",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 5,
+        "base_version": "",
+        "desc": "",
+        "file_name": "OTA_427_RELEASE.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 5,
+        "require_box_version": ""
+      },
+      "host": "https://speaker.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1720405572,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1719547570812464_OTA_427_RELEASE.bin",
+      "version": "04.27"
+    },
+    {
+      "change_log": "Upgrade the firmware version for a better user experience.Upgrade the firmware for an enhanced user experience.",
+      "env": "cn",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 5,
+        "base_version": "",
+        "desc": "",
+        "file_name": "OTA_427_RELEASE.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 5,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-api.anker-in.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1720405595,
+      "url": "https://cn-soundcore.oss-accelerate.aliyuncs.com/upgrade/prod/1719555990327_OTA_427_RELEASE.bin",
+      "version": "04.27"
+    }
+  ],
+  "urls": [
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1719547570812464_OTA_427_RELEASE.bin",
+    "https://cn-soundcore.oss-accelerate.aliyuncs.com/upgrade/prod/1719555990327_OTA_427_RELEASE.bin"
+  ],
+  "versions_seen": [
+    "04.27"
+  ]
+}

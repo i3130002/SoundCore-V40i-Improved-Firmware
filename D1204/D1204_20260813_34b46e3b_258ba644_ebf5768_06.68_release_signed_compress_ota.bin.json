@@ -1,0 +1,46 @@
+{
+  "envs_seen": [
+    "cn-ci"
+  ],
+  "file_name": "D1204_20260813_34b46e3b_258ba644_ebf5768_06.68_release_signed_compress_ota.bin",
+  "latest_update_time": 1787631001,
+  "md5": "8c362e1750e1d026bcce14892b9c62ad",
+  "primary_version": "6.99",
+  "product_code": "D1204",
+  "product_component": "ALL",
+  "product_names": [
+    "Liberty 5 Pro Max"
+  ],
+  "rel_path": "D1204/D1204_20260813_34b46e3b_258ba644_ebf5768_06.68_release_signed_compress_ota.bin",
+  "sha256": "9b22432703af694cb7b73b5e748c9fe3e9a454c817cac4f41abecaa4c7b51c9f",
+  "size": 2533730,
+  "sources": [
+    {
+      "change_log": "【Test】1204 随身记版本06.68",
+      "env": "cn-ci",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 10,
+        "base_version": "",
+        "desc": "",
+        "file_name": "D1204_20260813_34b46e3b_258ba644_ebf5768_06.68_release_signed_compress_ota.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 10,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-api-ci.anker-in.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1787631001,
+      "url": "https://cn-soundcore.oss-cn-shenzhen.aliyuncs.com/upgrade/ci/1787630976744329_D1204_20260813_34b46e3b_258ba644_ebf5768_06.68_release_signed_compress_ota.bin",
+      "version": "6.99"
+    }
+  ],
+  "urls": [
+    "https://cn-soundcore.oss-cn-shenzhen.aliyuncs.com/upgrade/ci/1787630976744329_D1204_20260813_34b46e3b_258ba644_ebf5768_06.68_release_signed_compress_ota.bin"
+  ],
+  "versions_seen": [
+    "6.99"
+  ]
+}

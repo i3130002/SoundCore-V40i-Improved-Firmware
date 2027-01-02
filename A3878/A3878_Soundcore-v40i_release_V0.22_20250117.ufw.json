@@ -1,0 +1,46 @@
+{
+  "envs_seen": [
+    "beta"
+  ],
+  "file_name": "A3878_Soundcore-v40i_release_V0.22_20250117.ufw",
+  "latest_update_time": 1738810921,
+  "md5": "e346ab90a62d6b08b37643626a96341d",
+  "primary_version": "0.22",
+  "product_code": "A3878",
+  "product_component": "ALL",
+  "product_names": [
+    "soundcore V40i"
+  ],
+  "rel_path": "A3878/A3878_Soundcore-v40i_release_V0.22_20250117.ufw",
+  "sha256": "952edb7dd8b6c37ef29f1d7e194186bd7dad06eca4a4d0f467a158f3d21455ed",
+  "size": 1079872,
+  "sources": [
+    {
+      "change_log": "alpha测试版本—v0.22",
+      "env": "beta",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 5,
+        "base_version": "",
+        "desc": "",
+        "file_name": "A3878_Soundcore-v40i_release_V0.22_20250117.ufw",
+        "instruction_set": [],
+        "ios_upgrade_time": 5,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-beta.eufylife.com",
+      "is_forced": true,
+      "queried_version": "0.00",
+      "update_time": 1738810921,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/dev/1737857506060929_A3878_Soundcore-v40i_release_V0.22_20250117.ufw",
+      "version": "0.22"
+    }
+  ],
+  "urls": [
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/dev/1737857506060929_A3878_Soundcore-v40i_release_V0.22_20250117.ufw"
+  ],
+  "versions_seen": [
+    "0.22"
+  ]
+}

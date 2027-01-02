@@ -1,0 +1,69 @@
+{
+  "envs_seen": [
+    "cn-beta",
+    "beta"
+  ],
+  "file_name": "ota_tws-7035AX-SDK1.2.1.6-V02.36-soundcoreAeroFit2-20240817-1802.bin",
+  "latest_update_time": 1724835401,
+  "md5": "7c708396ec412b98338e8fc3d13bca52",
+  "primary_version": "2.36",
+  "product_code": "A3874",
+  "product_component": "ALL",
+  "product_names": [
+    "Aerofit 2"
+  ],
+  "rel_path": "A3874/ota_tws-7035AX-SDK1.2.1.6-V02.36-soundcoreAeroFit2-20240817-1802.bin",
+  "sha256": "14d85cb39a1790a1290b490e85438769fb426511a190412e0214adeeb7be60f1",
+  "size": 869732,
+  "sources": [
+    {
+      "change_log": "【Beta】Fixed some issues and optimized user experience",
+      "env": "cn-beta",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 5,
+        "base_version": "",
+        "desc": "",
+        "file_name": "ota_tws-7035AX-SDK1.2.1.6-V02.36-soundcoreAeroFit2-20240817-1802.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 5,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-api-beta.anker-in.com",
+      "is_forced": true,
+      "queried_version": "0.00",
+      "update_time": 1724835401,
+      "url": "https://cn-soundcore.oss-accelerate.aliyuncs.com/upgrade/beta/1724835397309_ota_tws-7035AX-SDK1.2.1.6-V02.36-soundcoreAeroFit2-20240817-1802.bin",
+      "version": "2.36"
+    },
+    {
+      "change_log": "Modified some issues and optimized the user experience.",
+      "env": "beta",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 5,
+        "base_version": "",
+        "desc": "",
+        "file_name": "ota_tws-7035AX-SDK1.2.1.6-V02.36-soundcore AeroFit 2-20240817-1802.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 5,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-beta.eufylife.com",
+      "is_forced": true,
+      "queried_version": "0.00",
+      "update_time": 1724245931,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/dev/1724244518786116_ota_tws-7035AX-SDK1.2.1.6-V02.36-soundcore AeroFit 2-20240817-1802.bin",
+      "version": "2.36"
+    }
+  ],
+  "urls": [
+    "https://cn-soundcore.oss-accelerate.aliyuncs.com/upgrade/beta/1724835397309_ota_tws-7035AX-SDK1.2.1.6-V02.36-soundcoreAeroFit2-20240817-1802.bin",
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/dev/1724244518786116_ota_tws-7035AX-SDK1.2.1.6-V02.36-soundcore AeroFit 2-20240817-1802.bin"
+  ],
+  "versions_seen": [
+    "2.36"
+  ]
+}

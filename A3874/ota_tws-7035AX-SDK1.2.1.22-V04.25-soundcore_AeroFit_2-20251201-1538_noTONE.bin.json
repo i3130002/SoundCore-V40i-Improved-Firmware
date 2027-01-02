@@ -1,0 +1,46 @@
+{
+  "envs_seen": [
+    "ci"
+  ],
+  "file_name": "ota_tws-7035AX-SDK1.2.1.22-V04.25-soundcore_AeroFit_2-20251201-1538_noTONE.bin",
+  "latest_update_time": 1765358043,
+  "md5": "5bbf0c31b185cdbde203031d0dcbdad8",
+  "primary_version": "04.29",
+  "product_code": "A3874",
+  "product_component": "ALL",
+  "product_names": [
+    "Aerofit 2"
+  ],
+  "rel_path": "A3874/ota_tws-7035AX-SDK1.2.1.22-V04.25-soundcore_AeroFit_2-20251201-1538_noTONE.bin",
+  "sha256": "924a43d38a2634824e7203d254eb913e470d6e3c48cec6fa32bf599dc69b41e7",
+  "size": 868891,
+  "sources": [
+    {
+      "change_log": "【Test】A3874-V4.25 noTONE",
+      "env": "ci",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 5,
+        "base_version": "",
+        "desc": "",
+        "file_name": "ota_tws-7035AX-SDK1.2.1.22-V04.25-soundcore AeroFit 2-20251201-1538_noTONE.bin",
+        "instruction_set": null,
+        "ios_upgrade_time": 5,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-ci.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1765358043,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1765356661142350_ota_tws-7035AX-SDK1.2.1.22-V04.25-soundcore AeroFit 2-20251201-1538_noTONE.bin",
+      "version": "04.29"
+    }
+  ],
+  "urls": [
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1765356661142350_ota_tws-7035AX-SDK1.2.1.22-V04.25-soundcore AeroFit 2-20251201-1538_noTONE.bin"
+  ],
+  "versions_seen": [
+    "04.29"
+  ]
+}

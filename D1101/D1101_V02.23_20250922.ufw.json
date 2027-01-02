@@ -1,0 +1,46 @@
+{
+  "envs_seen": [
+    "cn-beta"
+  ],
+  "file_name": "D1101_V02.23_20250922.ufw",
+  "latest_update_time": 1760499169,
+  "md5": "7cdf4be96ff2fe00b2617cac26d32832",
+  "primary_version": "02.23",
+  "product_code": "D1101",
+  "product_component": "ALL",
+  "product_names": [
+    "Soundcore C50i"
+  ],
+  "rel_path": "D1101/D1101_V02.23_20250922.ufw",
+  "sha256": "dab942bac17b707c84e0e2036b28c5da0dd4ef8a0b7d56ebba41475ba8ee1f7f",
+  "size": 1489152,
+  "sources": [
+    {
+      "change_log": "For LDAC",
+      "env": "cn-beta",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 5,
+        "base_version": "",
+        "desc": "",
+        "file_name": "D1101_V02.23_20250922.ufw",
+        "instruction_set": [],
+        "ios_upgrade_time": 5,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-api-beta.anker-in.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1760499169,
+      "url": "https://cn-soundcore.oss-cn-shenzhen.aliyuncs.com/upgrade/ci/1760499103323764_D1101_V02.23_20250922.ufw",
+      "version": "02.23"
+    }
+  ],
+  "urls": [
+    "https://cn-soundcore.oss-cn-shenzhen.aliyuncs.com/upgrade/ci/1760499103323764_D1101_V02.23_20250922.ufw"
+  ],
+  "versions_seen": [
+    "02.23"
+  ]
+}

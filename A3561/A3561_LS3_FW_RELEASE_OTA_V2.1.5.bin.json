@@ -1,0 +1,68 @@
+{
+  "envs_seen": [
+    "global",
+    "eu"
+  ],
+  "file_name": "A3561_LS3_FW_RELEASE_OTA_V2.1.5.bin",
+  "latest_update_time": 1642401795,
+  "md5": "2d97a018977e7ead170ccea1f622f631",
+  "primary_version": "2.1.5",
+  "product_code": "A3561",
+  "product_component": "ALL",
+  "product_names": [
+    "BeatLight B32"
+  ],
+  "rel_path": "A3561/A3561_LS3_FW_RELEASE_OTA_V2.1.5.bin",
+  "sha256": "80e608c6eea7d9c31d5124512aeffd69f69ec54e385ba3fc0fbdb9816969d259",
+  "size": 1717248,
+  "sources": [
+    {
+      "change_log": "1.BeatLight add Phone mode.  \n2.BeatLight add reset function.",
+      "env": "global",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 3,
+        "base_version": "",
+        "desc": "",
+        "file_name": "A3561_LS3_FW_RELEASE_OTA_V2.1.5.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 8,
+        "require_box_version": ""
+      },
+      "host": "https://speaker.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1642401795,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1641972152601767_A3561_LS3_FW_RELEASE_OTA_V2.1.5.bin",
+      "version": "2.1.5"
+    },
+    {
+      "change_log": "1.BeatLight add Phone mode.  \n2.BeatLight add reset function.",
+      "env": "eu",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 3,
+        "base_version": "",
+        "desc": "",
+        "file_name": "A3561_LS3_FW_RELEASE_OTA_V2.1.5.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 8,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-eu.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1642401795,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1641972152601767_A3561_LS3_FW_RELEASE_OTA_V2.1.5.bin",
+      "version": "2.1.5"
+    }
+  ],
+  "urls": [
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1641972152601767_A3561_LS3_FW_RELEASE_OTA_V2.1.5.bin"
+  ],
+  "versions_seen": [
+    "2.1.5"
+  ]
+}

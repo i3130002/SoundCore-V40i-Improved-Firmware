@@ -1,0 +1,69 @@
+{
+  "envs_seen": [
+    "beta",
+    "cn-beta"
+  ],
+  "file_name": "D1301_ota_01.29_release_20250614233252.bin",
+  "latest_update_time": 1750386907,
+  "md5": "301fcb12983c2f5b5ec41e0b758d776d",
+  "primary_version": "1.29",
+  "product_code": "D1301",
+  "product_component": "ALL",
+  "product_names": [
+    "Sleep A30"
+  ],
+  "rel_path": "D1301/D1301_ota_01.29_release_20250614233252.bin",
+  "sha256": "e8ed8e9d312572ed7da7abf546144a50ab5641fea9bf072d30eb73336d2ee53f",
+  "size": 1192913,
+  "sources": [
+    {
+      "change_log": "【Beta】We improved the interactive experience and fixed bugs.",
+      "env": "beta",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 10,
+        "base_version": "",
+        "desc": "",
+        "file_name": "D1301_ota_01.29_release_20250614233252.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 10,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-beta.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1750386907,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/dev/1750386760992952_D1301_ota_01.29_release_20250614233252.bin",
+      "version": "1.29"
+    },
+    {
+      "change_log": "我们改善了体验，修复了bug！",
+      "env": "cn-beta",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 10,
+        "base_version": "",
+        "desc": "",
+        "file_name": "D1301_ota_01.29_release_20250614233252.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 10,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-api-beta.anker-in.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1750151971,
+      "url": "https://cn-soundcore.oss-cn-shenzhen.aliyuncs.com/upgrade/ci/1750151961106316_D1301_ota_01.29_release_20250614233252.bin",
+      "version": "1.29"
+    }
+  ],
+  "urls": [
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/dev/1750386760992952_D1301_ota_01.29_release_20250614233252.bin",
+    "https://cn-soundcore.oss-cn-shenzhen.aliyuncs.com/upgrade/ci/1750151961106316_D1301_ota_01.29_release_20250614233252.bin"
+  ],
+  "versions_seen": [
+    "1.29"
+  ]
+}

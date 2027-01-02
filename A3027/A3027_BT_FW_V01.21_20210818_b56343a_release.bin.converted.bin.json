@@ -1,0 +1,91 @@
+{
+  "envs_seen": [
+    "eu",
+    "global",
+    "cn"
+  ],
+  "file_name": "A3027_BT_FW_V01.21_20210818_b56343a_release.bin.converted.bin",
+  "latest_update_time": 1631519858,
+  "md5": "a80d2427223ca31c876a7fc9b6a77c7b",
+  "primary_version": "1.21",
+  "product_code": "A3027",
+  "product_component": "ALL",
+  "product_names": [
+    "Q35"
+  ],
+  "rel_path": "A3027/A3027_BT_FW_V01.21_20210818_b56343a_release.bin.converted.bin",
+  "sha256": "221b6f944cd054b4580940de0317d387b4dadf60b7e4a1d9a371abebb1fb1927",
+  "size": 1286552,
+  "sources": [
+    {
+      "change_log": "Firmware Update: \n1. Solve the noise issue",
+      "env": "eu",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 0,
+        "base_version": "",
+        "desc": "",
+        "file_name": "A3027_BT_FW_V01.21_20210818_b56343a_release.bin.converted.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 0,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-eu.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1631519858,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1630568634710456_A3027_BT_FW_V01.21_20210818_b56343a_release.bin.converted.bin",
+      "version": "1.21"
+    },
+    {
+      "change_log": "Firmware Update: \n1. Solve the noise issue",
+      "env": "global",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 0,
+        "base_version": "",
+        "desc": "",
+        "file_name": "A3027_BT_FW_V01.21_20210818_b56343a_release.bin.converted.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 0,
+        "require_box_version": ""
+      },
+      "host": "https://speaker.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1631519858,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1630568634710456_A3027_BT_FW_V01.21_20210818_b56343a_release.bin.converted.bin",
+      "version": "1.21"
+    },
+    {
+      "change_log": "Firmware Update: \n1. Solve the noise issue",
+      "env": "cn",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 0,
+        "base_version": "",
+        "desc": "",
+        "file_name": "A3027_BT_FW_V01.21_20210818_b56343a_release.bin.converted.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 0,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-api.anker-in.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1631519530,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1629878968728793_A3027_BT_FW_V01.21_20210818_b56343a_release.bin.converted.bin",
+      "version": "1.21"
+    }
+  ],
+  "urls": [
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1630568634710456_A3027_BT_FW_V01.21_20210818_b56343a_release.bin.converted.bin",
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1629878968728793_A3027_BT_FW_V01.21_20210818_b56343a_release.bin.converted.bin"
+  ],
+  "versions_seen": [
+    "1.21"
+  ]
+}

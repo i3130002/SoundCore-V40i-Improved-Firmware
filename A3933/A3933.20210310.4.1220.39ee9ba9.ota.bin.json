@@ -1,0 +1,69 @@
+{
+  "envs_seen": [
+    "cn-ci",
+    "cn-beta"
+  ],
+  "file_name": "A3933.20210310.4.1220.39ee9ba9.ota.bin",
+  "latest_update_time": 1621245060,
+  "md5": "12115493083ab2b446eabe58b35b5620",
+  "primary_version": "1.20",
+  "product_code": "A3933",
+  "product_component": "ALL",
+  "product_names": [
+    "Soundcore Life Note 3"
+  ],
+  "rel_path": "A3933/A3933.20210310.4.1220.39ee9ba9.ota.bin",
+  "sha256": "5f3a9a1ddb21afcfbe04dc0e688656cce624de8db7c67ed2e1d9690d60e59df5",
+  "size": 1702640,
+  "sources": [
+    {
+      "change_log": "3933 ota",
+      "env": "cn-ci",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 10,
+        "base_version": "",
+        "desc": "",
+        "file_name": "A3933.20210310.4.1220.39ee9ba9.ota.bin",
+        "instruction_set": null,
+        "ios_upgrade_time": 15,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-api-ci.anker-in.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1621245060,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1615379533383959_A3933.20210310.4.1220.39ee9ba9.ota.bin",
+      "version": "1.20"
+    },
+    {
+      "change_log": "3933 ota",
+      "env": "cn-beta",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 10,
+        "base_version": "",
+        "desc": "",
+        "file_name": "A3933.20210310.4.1220.39ee9ba9.ota.bin",
+        "instruction_set": null,
+        "ios_upgrade_time": 15,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-api-beta.anker-in.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1615881155,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1615379533383959_A3933.20210310.4.1220.39ee9ba9.ota.bin",
+      "version": "13"
+    }
+  ],
+  "urls": [
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1615379533383959_A3933.20210310.4.1220.39ee9ba9.ota.bin"
+  ],
+  "versions_seen": [
+    "1.20",
+    "13"
+  ]
+}

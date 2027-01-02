@@ -1,0 +1,46 @@
+{
+  "envs_seen": [
+    "ci"
+  ],
+  "file_name": "D1101_V02.27_20251104.ufw",
+  "latest_update_time": 1788936626,
+  "md5": "12157c37465350fd5f92c9fa8408b602",
+  "primary_version": "02.27",
+  "product_code": "D1101",
+  "product_component": "ALL",
+  "product_names": [
+    "soundcore C50i"
+  ],
+  "rel_path": "D1101/D1101_V02.27_20251104.ufw",
+  "sha256": "7cae11a258530369847697e4e4b70175ba93533e9748356c040bd6a0f9d4dc6c",
+  "size": 1498400,
+  "sources": [
+    {
+      "change_log": "【Test】固件v02.27 LDAC版本升级（release）",
+      "env": "ci",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 5,
+        "base_version": "",
+        "desc": "",
+        "file_name": "D1101_V02.27_20251104.ufw",
+        "instruction_set": null,
+        "ios_upgrade_time": 5,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-ci.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1788936626,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1762222467866528_D1101_V02.27_20251104.ufw",
+      "version": "02.27"
+    }
+  ],
+  "urls": [
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1762222467866528_D1101_V02.27_20251104.ufw"
+  ],
+  "versions_seen": [
+    "02.27"
+  ]
+}

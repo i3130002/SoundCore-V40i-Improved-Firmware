@@ -1,0 +1,46 @@
+{
+  "envs_seen": [
+    "cn-ci"
+  ],
+  "file_name": "resource_diff_00.17_to_00.18.zip",
+  "latest_update_time": 1798714377,
+  "md5": "fe9e7234b21e1815482fa7bdb21ea2ec",
+  "primary_version": "00.19",
+  "product_code": "D1302",
+  "product_component": "D1302-BOX_RESOURCE",
+  "product_names": [
+    "Anker Sleep Earbuds A40 Pro"
+  ],
+  "rel_path": "D1302/resource_diff_00.17_to_00.18.zip",
+  "sha256": "70fce5704824d37dbbc40658df9dfde530db7067e68fa7df3fef2dcbdf293ea3",
+  "size": 1323051,
+  "sources": [
+    {
+      "change_log": "【Test】差分资源升级，最新0.17-0.18",
+      "env": "cn-ci",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 15,
+        "base_version": "00.01",
+        "desc": "",
+        "file_name": "resource_diff_00.17_to_00.18.zip",
+        "instruction_set": [],
+        "ios_upgrade_time": 10,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-api-ci.anker-in.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1798714377,
+      "url": "https://cn-soundcore.oss-cn-shenzhen.aliyuncs.com/upgrade/ci/1798542951736006_resource_diff_00.17_to_00.18.zip",
+      "version": "00.19"
+    }
+  ],
+  "urls": [
+    "https://cn-soundcore.oss-cn-shenzhen.aliyuncs.com/upgrade/ci/1798542951736006_resource_diff_00.17_to_00.18.zip"
+  ],
+  "versions_seen": [
+    "00.19"
+  ]
+}

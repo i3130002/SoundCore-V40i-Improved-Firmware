@@ -1,0 +1,46 @@
+{
+  "envs_seen": [
+    "cn"
+  ],
+  "file_name": "resource_diff_02.12_to_02.14.zip",
+  "latest_update_time": 1798610784,
+  "md5": "f27cedbbdff8607e81a5be0b37f70279",
+  "primary_version": "2.14",
+  "product_code": "D1204",
+  "product_component": "D1204-BOX_RESOURCE",
+  "product_names": [
+    "Liberty 5 Pro Max"
+  ],
+  "rel_path": "D1204/resource_diff_02.12_to_02.14.zip",
+  "sha256": "611be700332acfc3e2c4d76e9747b1b527c0620df35f814c7ee0b46459664c4b",
+  "size": 712443,
+  "sources": [
+    {
+      "change_log": "  ",
+      "env": "cn",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 5,
+        "base_version": "2.12",
+        "desc": "",
+        "file_name": "resource_diff_02.12_to_02.14.zip",
+        "instruction_set": [],
+        "ios_upgrade_time": 7,
+        "require_box_version": "1.48"
+      },
+      "host": "https://speaker-api.anker-in.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1798610784,
+      "url": "https://cn-soundcore.oss-cn-shenzhen.aliyuncs.com/upgrade/prod/1796351157992003_resource_diff_02.12_to_02.14.zip",
+      "version": "2.14"
+    }
+  ],
+  "urls": [
+    "https://cn-soundcore.oss-cn-shenzhen.aliyuncs.com/upgrade/prod/1796351157992003_resource_diff_02.12_to_02.14.zip"
+  ],
+  "versions_seen": [
+    "2.14"
+  ]
+}

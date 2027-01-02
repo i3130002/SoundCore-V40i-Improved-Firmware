@@ -1,0 +1,46 @@
+{
+  "envs_seen": [
+    "ci"
+  ],
+  "file_name": "d1302_01.25_release_20261201212949_ota.bin",
+  "latest_update_time": 1797472918,
+  "md5": "e2ce32c32bf962f25d70e1215e74b1c7",
+  "primary_version": "1.25",
+  "product_code": "D1302",
+  "product_component": "ALL",
+  "product_names": [
+    "Anker soundcore Sleep 4 Pro"
+  ],
+  "rel_path": "D1302/d1302_01.25_release_20261201212949_ota.bin",
+  "sha256": "21f715e7f4fb8a8067ad4e260290c6315e42e5e29a891191c1988eb2d566b6ec",
+  "size": 1505685,
+  "sources": [
+    {
+      "change_log": "【Test】1.25 Earbuds version",
+      "env": "ci",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 10,
+        "base_version": "",
+        "desc": "",
+        "file_name": "1796726355581895_d1302_01.25_release_20261201212949_ota.bin",
+        "instruction_set": null,
+        "ios_upgrade_time": 10,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-ci.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1797472918,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1797472846933508_1796726355581895_d1302_01.25_release_20261201212949_ota.bin",
+      "version": "1.25"
+    }
+  ],
+  "urls": [
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1797472846933508_1796726355581895_d1302_01.25_release_20261201212949_ota.bin"
+  ],
+  "versions_seen": [
+    "1.25"
+  ]
+}

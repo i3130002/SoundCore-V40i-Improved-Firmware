@@ -1,0 +1,46 @@
+{
+  "envs_seen": [
+    "ci"
+  ],
+  "file_name": "best2300p_3027_V3.42_ota.bin",
+  "latest_update_time": 1771919354,
+  "md5": "01842be1b56cbb325d5ca1732bf5b89d",
+  "primary_version": "03.44",
+  "product_code": "A3027",
+  "product_component": "ALL",
+  "product_names": [
+    "Life Q35"
+  ],
+  "rel_path": "A3027/best2300p_3027_V3.42_ota.bin",
+  "sha256": "f08af4779eaf00a0ab92b6c1c37d259d43a515e35710292e8037aa93aed6dee7",
+  "size": 1286620,
+  "sources": [
+    {
+      "change_log": "【Test】A3027新电池V3.42测试",
+      "env": "ci",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 10,
+        "base_version": "",
+        "desc": "",
+        "file_name": "best2300p_3027_V3.42_ota.bin",
+        "instruction_set": null,
+        "ios_upgrade_time": 10,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-ci.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1771919354,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1771919352137332_best2300p_3027_V3.42_ota.bin",
+      "version": "03.44"
+    }
+  ],
+  "urls": [
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1771919352137332_best2300p_3027_V3.42_ota.bin"
+  ],
+  "versions_seen": [
+    "03.44"
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "envs_seen": [
+    "cn-ci"
+  ],
+  "file_name": "d1303_02.17_release_20261112222432_ota.bin",
+  "latest_update_time": 1795602742,
+  "md5": "35eb575e994b18caaebac414dbc47e81",
+  "primary_version": "2.17",
+  "product_code": "D1303",
+  "product_component": "ALL",
+  "product_names": [
+    "Sleep Earbuds 4"
+  ],
+  "rel_path": "D1303/d1303_02.17_release_20261112222432_ota.bin",
+  "sha256": "ca0fac5744a7f2739cd96a16bbbcc058d15fe646deee5f5f16c7589b7f5dd32b",
+  "size": 1411767,
+  "sources": [
+    {
+      "change_log": "【Test】1303 耳机 2.17",
+      "env": "cn-ci",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 5,
+        "base_version": "",
+        "desc": "",
+        "file_name": "d1303_02.17_release_20261112222432_ota.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 5,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-api-ci.anker-in.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1795602742,
+      "url": "https://cn-soundcore.oss-cn-shenzhen.aliyuncs.com/upgrade/ci/1795602725364938_d1303_02.17_release_20261112222432_ota.bin",
+      "version": "2.17"
+    }
+  ],
+  "urls": [
+    "https://cn-soundcore.oss-cn-shenzhen.aliyuncs.com/upgrade/ci/1795602725364938_d1303_02.17_release_20261112222432_ota.bin"
+  ],
+  "versions_seen": [
+    "2.17"
+  ]
+}

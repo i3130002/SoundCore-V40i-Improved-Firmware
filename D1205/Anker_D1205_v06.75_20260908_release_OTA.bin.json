@@ -1,0 +1,46 @@
+{
+  "envs_seen": [
+    "ci"
+  ],
+  "file_name": "Anker_D1205_v06.75_20260908_release_OTA.bin",
+  "latest_update_time": 1788849391,
+  "md5": "a0929de41530c8a38a064e095ea8ea10",
+  "primary_version": "6.76",
+  "product_code": "D1205",
+  "product_component": "ALL",
+  "product_names": [
+    "P42i"
+  ],
+  "rel_path": "D1205/Anker_D1205_v06.75_20260908_release_OTA.bin",
+  "sha256": "81f945bbc4ae7fd1b4df65af7794ce5e4effc36b643f6fb102e1acb896ce1ce2",
+  "size": 527468,
+  "sources": [
+    {
+      "change_log": "【Test】耳机版本V6.75环境归一化",
+      "env": "ci",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 5,
+        "base_version": "",
+        "desc": "",
+        "file_name": "Anker_D1205_v06.75_20260908_release_OTA.bin",
+        "instruction_set": null,
+        "ios_upgrade_time": 5,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-ci.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1788849391,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1788849385995463_Anker_D1205_v06.75_20260908_release_OTA.bin",
+      "version": "6.76"
+    }
+  ],
+  "urls": [
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1788849385995463_Anker_D1205_v06.75_20260908_release_OTA.bin"
+  ],
+  "versions_seen": [
+    "6.76"
+  ]
+}

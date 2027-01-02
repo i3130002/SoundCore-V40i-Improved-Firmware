@@ -1,0 +1,92 @@
+{
+  "envs_seen": [
+    "eu",
+    "global",
+    "ci"
+  ],
+  "file_name": "update-A3948_20230504_V11.54_release.ufw",
+  "latest_update_time": 1685693677,
+  "md5": "4cc2b4224e28ab3a191032f97541d07a",
+  "primary_version": "11.54",
+  "product_code": "A3948",
+  "product_component": "ALL",
+  "product_names": [
+    "soundcore A20i"
+  ],
+  "rel_path": "A3948/update-A3948_20230504_V11.54_release.ufw",
+  "sha256": "c26b537000447d57e803978e8fbf03ed678246dd4942a1e0c6877575af63b33a",
+  "size": 1226848,
+  "sources": [
+    {
+      "change_log": "Optimize known issue",
+      "env": "eu",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 3,
+        "base_version": "",
+        "desc": "",
+        "file_name": "update-A3948_20230504_V11.54_release.ufw",
+        "instruction_set": [],
+        "ios_upgrade_time": 3,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-eu.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1685693677,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1685687412915158_update-A3948_20230504_V11.54_release.ufw",
+      "version": "11.54"
+    },
+    {
+      "change_log": "Optimize known issue",
+      "env": "global",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 3,
+        "base_version": "",
+        "desc": "",
+        "file_name": "update-A3948_20230504_V11.54_release.ufw",
+        "instruction_set": [],
+        "ios_upgrade_time": 3,
+        "require_box_version": ""
+      },
+      "host": "https://speaker.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1685693677,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1685687412915158_update-A3948_20230504_V11.54_release.ufw",
+      "version": "11.54"
+    },
+    {
+      "change_log": "【Test】0505--3948的v11.54 TEST",
+      "env": "ci",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 3,
+        "base_version": "",
+        "desc": "",
+        "file_name": "update-A3948_20230504_V11.54_release.ufw",
+        "instruction_set": null,
+        "ios_upgrade_time": 3,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-ci.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1684725936,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1683623326344647_update-A3948_20230504_V11.54_release.ufw",
+      "version": "11.58"
+    }
+  ],
+  "urls": [
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1685687412915158_update-A3948_20230504_V11.54_release.ufw",
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1683623326344647_update-A3948_20230504_V11.54_release.ufw"
+  ],
+  "versions_seen": [
+    "11.54",
+    "11.58"
+  ]
+}

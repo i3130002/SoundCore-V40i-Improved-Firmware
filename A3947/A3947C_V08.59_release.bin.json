@@ -1,0 +1,46 @@
+{
+  "envs_seen": [
+    "cn"
+  ],
+  "file_name": "A3947C_V08.59_release.bin",
+  "latest_update_time": 1753249942,
+  "md5": "179cac71ac34159be22b638c2697e3fd",
+  "primary_version": "8.59",
+  "product_code": "A3947",
+  "product_component": "ALL",
+  "product_names": [
+    "Liberty 4 NC"
+  ],
+  "rel_path": "A3947/A3947C_V08.59_release.bin",
+  "sha256": "7b56b2d507a574f0b5f2dd210af088223f5e84665ec045109848960a97b70b5b",
+  "size": 892694,
+  "sources": [
+    {
+      "change_log": "Optimize known issue",
+      "env": "cn",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 5,
+        "base_version": "",
+        "desc": "",
+        "file_name": "A3947C_V08.59_release.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 5,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-api.anker-in.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1753249942,
+      "url": "https://cn-soundcore.oss-cn-shenzhen.aliyuncs.com/upgrade/prod/1753244672870484_A3947C_V08.59_release.bin",
+      "version": "8.59"
+    }
+  ],
+  "urls": [
+    "https://cn-soundcore.oss-cn-shenzhen.aliyuncs.com/upgrade/prod/1753244672870484_A3947C_V08.59_release.bin"
+  ],
+  "versions_seen": [
+    "8.59"
+  ]
+}

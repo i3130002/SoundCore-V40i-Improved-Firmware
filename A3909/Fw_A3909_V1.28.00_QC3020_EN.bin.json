@@ -1,0 +1,90 @@
+{
+  "envs_seen": [
+    "eu",
+    "global",
+    "cn"
+  ],
+  "file_name": "Fw_A3909_V1.28.00_QC3020_EN.bin",
+  "latest_update_time": 1592538961,
+  "md5": "c5f709775b5faebf0de520814e822c30",
+  "primary_version": "1.28",
+  "product_code": "A3909",
+  "product_component": "ALL",
+  "product_names": [
+    "liberty2 Pro"
+  ],
+  "rel_path": "A3909/Fw_A3909_V1.28.00_QC3020_EN.bin",
+  "sha256": "5f86d030197247c7d1f093d1f5910c5ff6cc49ac1e020e4efaad0aa936717af8",
+  "size": 1218524,
+  "sources": [
+    {
+      "change_log": "Optimize left and right earbud pairing",
+      "env": "eu",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 0,
+        "base_version": "",
+        "desc": "",
+        "file_name": "Fw_A3909_V1.28.00_QC3020_EN.bin",
+        "instruction_set": null,
+        "ios_upgrade_time": 0,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-eu.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1592538961,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1591840578582904_Fw_A3909_V1.28.00_QC3020_EN.bin",
+      "version": "1.28"
+    },
+    {
+      "change_log": "Optimize left and right earbud pairing",
+      "env": "global",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 0,
+        "base_version": "",
+        "desc": "",
+        "file_name": "Fw_A3909_V1.28.00_QC3020_EN.bin",
+        "instruction_set": null,
+        "ios_upgrade_time": 0,
+        "require_box_version": ""
+      },
+      "host": "https://speaker.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1592538961,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1591840578582904_Fw_A3909_V1.28.00_QC3020_EN.bin",
+      "version": "1.28"
+    },
+    {
+      "change_log": "Optimize left and right earbud pairing",
+      "env": "cn",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 0,
+        "base_version": "",
+        "desc": "",
+        "file_name": "Fw_A3909_V1.28.00_QC3020_EN.bin",
+        "instruction_set": null,
+        "ios_upgrade_time": 0,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-api.anker-in.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1592538961,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1591840578582904_Fw_A3909_V1.28.00_QC3020_EN.bin",
+      "version": "1.28"
+    }
+  ],
+  "urls": [
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1591840578582904_Fw_A3909_V1.28.00_QC3020_EN.bin"
+  ],
+  "versions_seen": [
+    "1.28"
+  ]
+}

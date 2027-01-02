@@ -1,0 +1,46 @@
+{
+  "envs_seen": [
+    "cn-ci"
+  ],
+  "file_name": "A3949_BT_FW_V2.3_20230115_5CB3E266_release.ufw",
+  "latest_update_time": 1674088442,
+  "md5": "f8d3e4a945985281989099506c22de7b",
+  "primary_version": "2.60",
+  "product_code": "A3949",
+  "product_component": "ALL",
+  "product_names": [
+    "soundcore P20i"
+  ],
+  "rel_path": "A3949/A3949_BT_FW_V2.3_20230115_5CB3E266_release.ufw",
+  "sha256": "c30b1810cd7a9c2b493ad283092face84cfa29e61091d9bb6a2f3813344e72c9",
+  "size": 1229344,
+  "sources": [
+    {
+      "change_log": "2.3版本",
+      "env": "cn-ci",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 10,
+        "base_version": "",
+        "desc": "",
+        "file_name": "1673842411866921_A3949_BT_FW_V2.3_20230115_5CB3E266_release.ufw",
+        "instruction_set": [],
+        "ios_upgrade_time": 10,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-api-ci.anker-in.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1674088442,
+      "url": "https://cn-soundcore.oss-accelerate.aliyuncs.com/upgrade/ci/1674088395492_1673842411866921_A3949_BT_FW_V2.3_20230115_5CB3E266_release.ufw",
+      "version": "2.60"
+    }
+  ],
+  "urls": [
+    "https://cn-soundcore.oss-accelerate.aliyuncs.com/upgrade/ci/1674088395492_1673842411866921_A3949_BT_FW_V2.3_20230115_5CB3E266_release.ufw"
+  ],
+  "versions_seen": [
+    "2.60"
+  ]
+}

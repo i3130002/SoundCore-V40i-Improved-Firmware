@@ -1,0 +1,92 @@
+{
+  "envs_seen": [
+    "eu",
+    "global",
+    "cn"
+  ],
+  "file_name": "BTW26013_D1105_20261121_release_V08.62.bin",
+  "latest_update_time": 1797213933,
+  "md5": "72b03b3f1abca35db8261832a6108037",
+  "primary_version": "08.62",
+  "product_code": "D1105",
+  "product_component": "ALL",
+  "product_names": [
+    "AeroClip 2"
+  ],
+  "rel_path": "D1105/BTW26013_D1105_20261121_release_V08.62.bin",
+  "sha256": "c1d30ff359d55006ab305afe0d97e01e8afe3e18b0c8cdf94e5cd8b4864bec2b",
+  "size": 1124460,
+  "sources": [
+    {
+      "change_log": "Optimize known issue",
+      "env": "eu",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 5,
+        "base_version": "",
+        "desc": "",
+        "file_name": "BTW26013_D1105_20261121_release_V08.62.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 5,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-eu.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1797213900,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1795775052194311_BTW26013_D1105_20261121_release_V08.62.bin",
+      "version": "08.62"
+    },
+    {
+      "change_log": "Optimize known issue",
+      "env": "global",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 5,
+        "base_version": "",
+        "desc": "",
+        "file_name": "BTW26013_D1105_20261121_release_V08.62.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 5,
+        "require_box_version": ""
+      },
+      "host": "https://speaker.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1797213817,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1795774438161033_BTW26013_D1105_20261121_release_V08.62.bin",
+      "version": "08.62"
+    },
+    {
+      "change_log": "Optimize known issue",
+      "env": "cn",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 5,
+        "base_version": "",
+        "desc": "",
+        "file_name": "BTW26013_D1105_20261121_release_V08.62.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 5,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-api.anker-in.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1797213933,
+      "url": "https://cn-soundcore.oss-cn-shenzhen.aliyuncs.com/upgrade/prod/1795773816890565_BTW26013_D1105_20261121_release_V08.62.bin",
+      "version": "08.62"
+    }
+  ],
+  "urls": [
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1795775052194311_BTW26013_D1105_20261121_release_V08.62.bin",
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/prod/1795774438161033_BTW26013_D1105_20261121_release_V08.62.bin",
+    "https://cn-soundcore.oss-cn-shenzhen.aliyuncs.com/upgrade/prod/1795773816890565_BTW26013_D1105_20261121_release_V08.62.bin"
+  ],
+  "versions_seen": [
+    "08.62"
+  ]
+}

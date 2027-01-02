@@ -1,0 +1,70 @@
+{
+  "envs_seen": [
+    "cn-ci",
+    "ci"
+  ],
+  "file_name": "d1303_box_01.18_overseas_release_20261110213009_ota.bin",
+  "latest_update_time": 1796616608,
+  "md5": "ff8efe5a9d336ea6a029b7204d8aef68",
+  "primary_version": "1.18",
+  "product_code": "D1303",
+  "product_component": "D1303-Box",
+  "product_names": [
+    "Sleep Earbuds 4",
+    "Sleep A40"
+  ],
+  "rel_path": "D1303/d1303_box_01.18_overseas_release_20261110213009_ota.bin",
+  "sha256": "63d4d17888a92402fd5f6f8ac94a1d106f1ca4ae7bd1e3d7b500e24a959c5d80",
+  "size": 1115466,
+  "sources": [
+    {
+      "change_log": "【Test】1303 盒子 1.18",
+      "env": "cn-ci",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 5,
+        "base_version": "",
+        "desc": "",
+        "file_name": "d1303_box_01.18_overseas_release_20261110213009_ota.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 5,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-api-ci.anker-in.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1795508305,
+      "url": "https://cn-soundcore.oss-cn-shenzhen.aliyuncs.com/upgrade/ci/1794569704108317_d1303_box_01.18_overseas_release_20261110213009_ota.bin",
+      "version": "1.18"
+    },
+    {
+      "change_log": "【Test】1303盒子  正式版本V1.18（循环升级版本）",
+      "env": "ci",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 10,
+        "base_version": "",
+        "desc": "",
+        "file_name": "d1303_box_01.18_overseas_release_20261110213009_ota.bin",
+        "instruction_set": null,
+        "ios_upgrade_time": 10,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-ci.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1796616608,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1794912900364666_d1303_box_01.18_overseas_release_20261110213009_ota.bin",
+      "version": "1.18"
+    }
+  ],
+  "urls": [
+    "https://cn-soundcore.oss-cn-shenzhen.aliyuncs.com/upgrade/ci/1794569704108317_d1303_box_01.18_overseas_release_20261110213009_ota.bin",
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1794912900364666_d1303_box_01.18_overseas_release_20261110213009_ota.bin"
+  ],
+  "versions_seen": [
+    "1.18"
+  ]
+}

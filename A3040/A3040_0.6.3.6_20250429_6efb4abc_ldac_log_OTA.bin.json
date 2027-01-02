@@ -1,0 +1,46 @@
+{
+  "envs_seen": [
+    "ci"
+  ],
+  "file_name": "A3040_0.6.3.6_20250429_6efb4abc_ldac_log_OTA.bin",
+  "latest_update_time": 1747221572,
+  "md5": "c2d2ef258cd3c33ee49cb119185a8ad1",
+  "primary_version": "6.44",
+  "product_code": "A3040",
+  "product_component": "ALL",
+  "product_names": [
+    "Space Q45"
+  ],
+  "rel_path": "A3040/A3040_0.6.3.6_20250429_6efb4abc_ldac_log_OTA.bin",
+  "sha256": "63d5e75350308071b376f9f3be36b17b6d51bf713eb583c941f32e4aa36a1c0b",
+  "size": 2285132,
+  "sources": [
+    {
+      "change_log": "【Test】6.36",
+      "env": "ci",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 10,
+        "base_version": "",
+        "desc": "",
+        "file_name": "A3040_0.6.3.6_20250429_6efb4abc_ldac_log_OTA.bin",
+        "instruction_set": null,
+        "ios_upgrade_time": 10,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-ci.eufylife.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1747221572,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1747221566182660_A3040_0.6.3.6_20250429_6efb4abc_ldac_log_OTA.bin",
+      "version": "6.44"
+    }
+  ],
+  "urls": [
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1747221566182660_A3040_0.6.3.6_20250429_6efb4abc_ldac_log_OTA.bin"
+  ],
+  "versions_seen": [
+    "6.44"
+  ]
+}

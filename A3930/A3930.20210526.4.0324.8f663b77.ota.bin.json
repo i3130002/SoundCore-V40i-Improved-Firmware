@@ -1,0 +1,46 @@
+{
+  "envs_seen": [
+    "cn-ci"
+  ],
+  "file_name": "A3930.20210526.4.0324.8f663b77.ota.bin",
+  "latest_update_time": 1632296664,
+  "md5": "0dec56f018fdc53216eaddfd550f1f96",
+  "primary_version": "4.34",
+  "product_code": "A3930",
+  "product_component": "ALL",
+  "product_names": [
+    "Soundcore Liberty 2 Pro Upgraded Version"
+  ],
+  "rel_path": "A3930/A3930.20210526.4.0324.8f663b77.ota.bin",
+  "sha256": "ea4eb26cf7f3e88c5f4e17b5525498b769455f3c3717f100bd971fdcdc0fa3ec",
+  "size": 1677096,
+  "sources": [
+    {
+      "change_log": "4.34CN",
+      "env": "cn-ci",
+      "ext": {
+        "addr_begin": "",
+        "addr_offset": "",
+        "android_upgrade_time": 10,
+        "base_version": "",
+        "desc": "",
+        "file_name": "A3930.20210526.4.0324.8f663b77.ota.bin",
+        "instruction_set": [],
+        "ios_upgrade_time": 15,
+        "require_box_version": ""
+      },
+      "host": "https://speaker-api-ci.anker-in.com",
+      "is_forced": false,
+      "queried_version": "0.00",
+      "update_time": 1632296664,
+      "url": "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1622197179958517_A3930.20210526.4.0324.8f663b77.ota.bin",
+      "version": "4.34"
+    }
+  ],
+  "urls": [
+    "https://d2htfo7ft368vg.cloudfront.net/upgrade/ci/1622197179958517_A3930.20210526.4.0324.8f663b77.ota.bin"
+  ],
+  "versions_seen": [
+    "4.34"
+  ]
+}

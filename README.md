@@ -2,6 +2,9 @@
 
 Open reverse-engineering toolkit, C-compiled firmware patches, modular feature builder, and dual-bank TWS OTA flasher for the **Anker Soundcore V40i (`A3878`)** open-ear earbuds (JieLi **AC701N / BR28 / PI32v2** SoC, base firmware **`V0.30`**).
 
+> **Looking for stock firmwares for other Soundcore earbuds & headphones?**
+> Browse the [**Soundcore Stock Firmware Archive (`firmware-archive` branch)**](https://github.com/i3130002/SoundCore-V40i-Improved-Firmware/tree/firmware-archive) — 88 models and 262 verified official firmwares across International (`global`, `eu`), China (`cn`), `beta`, and `ci` servers, plus a guide and script ([`tools/archive_soundcore_fw.py`](tools/archive_soundcore_fw.py)) to download new releases yourself.
+
 > **Warning — Read Before Flashing**
 > Modifying earbud firmware carries inherent hardware risk. While the V40i uses **dual-bank TWS OTA** with multi-layer CRC-16 verification on both earbuds before switching banks, a broken image that boots into a crash loop can prevent future OTA updates and require physical disassembly for UART recovery (`PB02`/`PP00`).
 > **Only flash verified builds**, keep battery > 50%, turn off Bluetooth on other paired devices (phones/tablets) during OTA, and keep both earbuds out of the case and close to your computer.
@@ -118,6 +121,7 @@ After the update and reboot, turn Bluetooth back on and connect **both a laptop 
 │   ├── ufw_tool.py                        # Bit-exact AC701N .ufw v4 unpacker & repacker
 │   ├── jl_ota.py                          # Dual-bank TWS OTA flasher (with Bluetooth E1/SAFER+ auth)
 │   ├── avdtp_probe.py                     # Raw L2CAP PSM 25 AVDTP 1.3 live capability & delay tester
+│   ├── archive_soundcore_fw.py            # Multi-region Soundcore OTA firmware downloader & archiver
 │   └── setup_toolchain.sh                 # Downloads official JieLi Linux PI32v2 toolchain
 └── docs/
     ├── FLASHING_GUIDE.md                  # Safe flashing, verification & stock recovery
